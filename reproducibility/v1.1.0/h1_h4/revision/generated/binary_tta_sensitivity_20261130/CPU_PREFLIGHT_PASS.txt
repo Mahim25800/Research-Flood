@@ -1,0 +1,1 @@
+12 synthetic adapter checks passed; frozen SHA-256, source model immutability, updates/skips, finite parameter delta, fixed-stat inference checked. Not a GPU result.

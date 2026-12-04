@@ -1,0 +1,9 @@
+{
+  "pinned_commit": "e233cddf7ba7a9518bf1d5ecc7d410124f93f311",
+  "pinned_files_included": 144,
+  "checkpoints_omitted": 9,
+  "credential_or_excluded_name_matches": 0,
+  "files_and_nested_members_scanned": 330,
+  "nested_zips_scanned": 4,
+  "scope": "Known credential filename/token patterns, signed URL patterns, and forbidden manuscript/raw-data extensions; no absolute secret-free guarantee. Rights for checkpoints and any other third-party material still require confirmation. No publication performed."
+}

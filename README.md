@@ -44,3 +44,10 @@ The bundle includes nine source checkpoints, frozen protocols, prediction manife
 | [`docs/`](docs/) | Literature and background documentation |
 
 See [CITATION.cff](CITATION.cff) for repository citation metadata.
+
+
+## PX1 v1.1.0 reproducibility update (December 2026)
+
+The latest research title is **Dark-water pseudo-labels for test-time adaptation in SAR flood mapping: event-level gains and operating-point trade-offs**.
+
+[Full versioned reproduction materials](reproducibility/v1.1.0/README.md): 396 sensitivity, 330 schedule-matched control and 216 development evaluations (942 total), with five frozen runners, protocols, completed audit ledgers and 104 paired statistical contrasts. The new experiments are exploratory. Joint adaptation improves mean AP on ImpactMesh but does not outperform development-selected baselines on GEOID-Flood under matched schedules. Terrain reduces false alarms while increasing mean misses. The older results above remain archived and should not be confused with the matched-schedule results. Raw arrays and labels are not included; see the access conditions and verification instructions in the versioned README.

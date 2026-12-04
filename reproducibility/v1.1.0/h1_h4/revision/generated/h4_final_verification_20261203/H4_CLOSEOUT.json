@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "completed_local": "2026-12-03T02:24:47+06:00",
+  "rows": 942,
+  "max_metric_error": 7.771561172376096e-16,
+  "campaigns": {
+    "H1": {
+      "verified": 396,
+      "failed": 0,
+      "ledger_sha256": "1d46dfb0b4ed06b2c0cb9313904760c4875e9b7d22b877d235e59400d207ab85"
+    },
+    "H2": {
+      "verified": 330,
+      "failed": 0,
+      "ledger_sha256": "0d2fddf5be19547c8b9f2b1d988ce57de9924869ed15d5f2967559be2a02407d"
+    },
+    "H3": {
+      "verified": 216,
+      "failed": 0,
+      "ledger_sha256": "073b2a2c0752da8dec87590acfa08b82294a79364df87fa3dac088563e50cfe8"
+    }
+  },
+  "scope": "saved prediction metric verification, not independent end-to-end model replication"
+}

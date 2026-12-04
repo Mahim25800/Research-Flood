@@ -1,0 +1,88 @@
+{
+  "status": "completed",
+  "spec_sha256": "227f1f0ad1d3c5a6473fcdbfba3c784f1543ab311a5111c6863dcc629902dd64",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "variants": [
+    {
+      "family": "tent",
+      "id": "tent_original",
+      "method": "tent_v2",
+      "overrides": {}
+    },
+    {
+      "family": "tent",
+      "id": "tent_lr5e4",
+      "method": "tent_v2",
+      "overrides": {
+        "lr": 0.0005
+      }
+    },
+    {
+      "family": "tent",
+      "id": "tent_lr1e4",
+      "method": "tent_v2",
+      "overrides": {
+        "lr": 0.0001
+      }
+    },
+    {
+      "family": "eata",
+      "id": "eata_original",
+      "method": "eata_v2",
+      "overrides": {}
+    },
+    {
+      "family": "eata",
+      "id": "eata_div050",
+      "method": "eata_v2",
+      "overrides": {
+        "diversity_margin": 0.5
+      }
+    },
+    {
+      "family": "eata",
+      "id": "eata_div090",
+      "method": "eata_v2",
+      "overrides": {
+        "diversity_margin": 0.9
+      }
+    },
+    {
+      "family": "sar",
+      "id": "sar_original",
+      "method": "sar_v2",
+      "overrides": {}
+    },
+    {
+      "family": "sar",
+      "id": "sar_rec005",
+      "method": "sar_v2",
+      "overrides": {
+        "recovery_entropy": 0.05
+      }
+    },
+    {
+      "family": "sar",
+      "id": "sar_rec002",
+      "method": "sar_v2",
+      "overrides": {
+        "recovery_entropy": 0.02
+      }
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "analysis_status": "post-hoc development-only selection; no H1/H2 outcome accessed; previously studied Kuro Siwo, not a new blind external validation",
+  "expected_rows": 216,
+  "selection_sha256": "ae9be6abdccfe7e9bfc045954d75c98b1cf0119f55c0a5667ce69471229869ef",
+  "family_manifests": {
+    "tent": "d754e272c787248f7ed7877acf390f099928e45e498e1d51ceaecc679cee47dd",
+    "eata": "a4e69c0269d551d26ccebdd687a26d11da39021fad16565623491d4ed1233dd4",
+    "sar": "27b1950fc37bdf3c7484547c5205905e915a98d2ab643b72f21bb638821d5c6b"
+  }
+}

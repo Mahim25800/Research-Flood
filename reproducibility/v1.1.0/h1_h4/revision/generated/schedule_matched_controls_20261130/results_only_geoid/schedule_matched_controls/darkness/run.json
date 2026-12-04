@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "cohort": "geoid",
+  "arm": "darkness",
+  "spec_sha256": "d6f55f0f74e0a44fe466a4fdd14d83fc92506ea82b498b33ba41a180ead2259a",
+  "rows": 27,
+  "results_sha256": "da3316979cfa73d6b54e1b7dc48309bdbbee6d16c5ab901177ede28db7a90db3"
+}

@@ -1,0 +1,1 @@
+10 synthetic arm tests; exact H1 crop equality for 3 seeds x 4 batches per cohort; archived terrain-rule parity; finite gradients/metrics; source immutability and fixed-stat inference checked. No GPU experiment result yet.

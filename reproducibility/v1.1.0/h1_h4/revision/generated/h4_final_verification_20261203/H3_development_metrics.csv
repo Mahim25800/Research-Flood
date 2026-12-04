@@ -1,0 +1,10 @@
+family,variant,selected,ap,median_updates,median_recoveries
+tent,tent_original,False,60.617945766620174,200.0,0.0
+tent,tent_lr5e4,False,68.25378411830175,200.0,0.0
+tent,tent_lr1e4,True,82.54110738466586,200.0,0.0
+eata,eata_original,False,81.75476360792567,1.5,0.0
+eata,eata_div050,True,82.87211252114236,6.0,0.0
+eata,eata_div090,False,59.03822436519436,200.0,0.0
+sar,sar_original,False,80.5875591180235,200.0,200.0
+sar,sar_rec005,False,81.83930700621109,200.0,9.5
+sar,sar_rec002,True,83.70831252368384,200.0,4.0

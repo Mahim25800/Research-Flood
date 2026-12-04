@@ -1,0 +1,2 @@
+All input hashes and scored support verified; 9 synthetic arm tests passed; native 224 crops verified; source model immutability and fixed-stat inference checked. No GPU results yet.
+Kaggle extracted ZIP mount branch locally tested against all 156 member hashes.

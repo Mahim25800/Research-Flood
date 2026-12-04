@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "prior_release_sha256": "d590b4adb1b3cc5ee841c15cf6016c7c89b1b70baa0c86ecd9cded650e824d50",
+  "new_records": 942,
+  "historical_comparator_rows": 330,
+  "paired_contrasts": 104,
+  "original_raw_audit_failures": 0,
+  "raw_arrays_included": false,
+  "raw_scores_omitted_bytes": 11025651171,
+  "files_and_nested_members_scanned": 434,
+  "nested_zips_scanned": 4,
+  "credential_or_excluded_name_matches": 0,
+  "scope": "Known token, credential filename, signed URL and excluded file patterns; not proof of absence of all secrets or third-party rights. Only packaged contents inspected. Author approval and rights confirmation remain required.",
+  "release_status": "local candidate; not published"
+}

@@ -1,0 +1,32 @@
+{
+  "cohort": "geoid",
+  "family": "sar",
+  "variants": [
+    {
+      "family": "sar",
+      "id": "sar_rec005",
+      "method": "sar_v2",
+      "overrides": {
+        "recovery_entropy": 0.05
+      }
+    },
+    {
+      "family": "sar",
+      "id": "sar_rec002",
+      "method": "sar_v2",
+      "overrides": {
+        "recovery_entropy": 0.02
+      }
+    }
+  ],
+  "status": "completed",
+  "spec_sha256": "703726ad72a901e7e9084d11894c6771033cd5f510832aa3c8e2a09e98946abd",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "threshold": 0.43,
+  "expected_rows": 54,
+  "results_sha256": "cdedd5c1564893edab94bcf0c90f1f4ce66dd28e0a4096fb7d720e0251d5fd02"
+}

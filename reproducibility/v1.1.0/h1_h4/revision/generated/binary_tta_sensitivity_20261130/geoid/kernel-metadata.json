@@ -1,0 +1,15 @@
+{
+  "id": "mostofaseum/px1-geoid-binary-tta-sensitivity",
+  "title": "PX1 geoid binary TTA sensitivity",
+  "code_file": "run.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "mostofaseum/px1-impactmesh-ablation-crossover-inputs"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

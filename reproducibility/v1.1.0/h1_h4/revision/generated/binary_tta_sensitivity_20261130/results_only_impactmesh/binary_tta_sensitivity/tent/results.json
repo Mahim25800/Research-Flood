@@ -1,0 +1,4812 @@
+{
+  "EMSR788": {
+    "support": [
+      147532,
+      2667081
+    ],
+    "truth_file": "../truth/EMSR788_truth.npy",
+    "truth_sha256": "2ab44dab26fa5db68983e6c33538e985a74332e138cf2291f2272c9942d4e1d5",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.8176627267236762,
+        "iou": 0.49441823210642905,
+        "miss": 0.46444839085757667,
+        "fpr": 0.0046020349588182735,
+        "matched_recall": [
+          0.8375538866144294,
+          0.9154081826315646
+        ],
+        "tp": 79011,
+        "fp": 12274,
+        "fn": 68521,
+        "tn": 2654807,
+        "fdp": 0.1344580161034124,
+        "predicted_flood_fraction": 0.032432522694949534,
+        "mean_scored_entropy": 0.010722436819138223,
+        "parameter_delta_l2": 7.393117904663086,
+        "parameter_relative_l2": 0.1956420352950048,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "4b674e4be084fa3108827a28e1977e62d69347fcb5a04acd5a4d3245a0d4209d"
+        ],
+        "score_file": "EMSR788_0_tent_lr5e4.npz",
+        "score_sha256": "831a7a2b754ffb9c9125a12e39ac4d3bbcc1791c584c8366f6e2e727d0ab28cc",
+        "seconds": 24.195906526999977,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.9001541584221519,
+        "iou": 0.6932588501129802,
+        "miss": 0.10161863189003063,
+        "fpr": 0.0163669569840586,
+        "matched_recall": [
+          0.9232437708429357,
+          0.9867689721551934
+        ],
+        "tp": 132540,
+        "fp": 43652,
+        "fn": 14992,
+        "tn": 2623429,
+        "fdp": 0.24775245187068654,
+        "predicted_flood_fraction": 0.0625990145003949,
+        "mean_scored_entropy": 0.049555818423913184,
+        "parameter_delta_l2": 2.6876842975616455,
+        "parameter_relative_l2": 0.07112344656017604,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c959cedfedad1dd25a161e526223ab276c0ceecffc725efa7ff0fc18d5f20ca7"
+        ],
+        "score_file": "EMSR788_0_tent_lr1e4.npz",
+        "score_sha256": "ba15a6952b7e8d91603073fdcde6eec1b5e3f007cc9b4273f99b30cd8e1b3692",
+        "seconds": 25.090711908000003,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.8558323207145109,
+        "iou": 0.6472823024155152,
+        "miss": 0.09691456768701028,
+        "fpr": 0.021860603408745367,
+        "matched_recall": [
+          0.8886817775126752,
+          0.9814142016647236
+        ],
+        "tp": 133234,
+        "fp": 58304,
+        "fn": 14298,
+        "tn": 2608777,
+        "fdp": 0.3043991270661696,
+        "predicted_flood_fraction": 0.0680512738340937,
+        "mean_scored_entropy": 0.01616937022982499,
+        "parameter_delta_l2": 8.55286979675293,
+        "parameter_relative_l2": 0.22631950359342015,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "8689134befcd1499c54e008d83318ef7204b22fd0bf49d5c26ce30645635d338"
+        ],
+        "score_file": "EMSR788_1_tent_lr5e4.npz",
+        "score_sha256": "3d7c561cdb7824ab64529106f0502d82164edd249ca1b1d192ef09e5cd319d23",
+        "seconds": 24.628833488999987,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.9001530901703697,
+        "iou": 0.6701478210789019,
+        "miss": 0.053547704904698644,
+        "fpr": 0.02280695636915414,
+        "matched_recall": [
+          0.9311539191497438,
+          0.990280074831223
+        ],
+        "tp": 139632,
+        "fp": 60828,
+        "fn": 7900,
+        "tn": 2606253,
+        "fdp": 0.30344208320862015,
+        "predicted_flood_fraction": 0.07122115900125524,
+        "mean_scored_entropy": 0.06260981337673517,
+        "parameter_delta_l2": 2.9976601600646973,
+        "parameter_relative_l2": 0.0793217920405123,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d8dcdb5a327dde2bf2c6028d9ad0814a9fa66f2b5ed8e20b1a0918b7e8c267ce"
+        ],
+        "score_file": "EMSR788_1_tent_lr1e4.npz",
+        "score_sha256": "25d0b67a2f5be54c37b2e7cfecc5d7e06332e9c607e95af50bd6b09fe3f150bf",
+        "seconds": 24.177892570999973,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.23708331624534942,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.2084835832226229,
+          0.3321313342190169
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 147532,
+        "tn": 2667081,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.00296815907924786,
+        "parameter_delta_l2": 7.876955032348633,
+        "parameter_relative_l2": 0.20851114469672025,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "52c66c4ff70339384a1cbe482d8f3a0fce88030e50cc1b69a28ddf1ba5c1fb8b"
+        ],
+        "score_file": "EMSR788_2_tent_lr5e4.npz",
+        "score_sha256": "5cbc9821d6e0cbb19de753a718a0c83ad12664802f8f1561aa69381d4b4d776f",
+        "seconds": 24.558833314000026,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.824395900119406,
+        "iou": 0.5489356276406461,
+        "miss": 0.3580036873356289,
+        "fpr": 0.00937766794484307,
+        "matched_recall": [
+          0.8097904183499173,
+          0.9650652061925549
+        ],
+        "tp": 94715,
+        "fp": 25011,
+        "fn": 52817,
+        "tn": 2642070,
+        "fdp": 0.20890199288375122,
+        "predicted_flood_fraction": 0.0425372866536181,
+        "mean_scored_entropy": 0.0633648342076368,
+        "parameter_delta_l2": 3.0145227909088135,
+        "parameter_relative_l2": 0.079797535375714,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c61fee207f6e3795aecdfec60848ec984cea8821a818899907145ffdb26936a9"
+        ],
+        "score_file": "EMSR788_2_tent_lr1e4.npz",
+        "score_sha256": "76966cde3b12e21113b3a8901e52a6710851c9a75d219259a7dec5bf6912222b",
+        "seconds": 24.865890653999998,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR789": {
+    "support": [
+      264847,
+      2774811
+    ],
+    "truth_file": "../truth/EMSR789_truth.npy",
+    "truth_sha256": "bfe830027c8c1d02306dbbec982bc02965cffa09d29600e4ec295890655ad794",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.07995753244496706,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.02723459204748402,
+          0.05270212613320143
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 264847,
+        "tn": 2774811,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0017324171350569589,
+        "parameter_delta_l2": 6.5916218757629395,
+        "parameter_relative_l2": 0.1744322674545669,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b34e821cd97080634e3ab81ed8a212b0327d8ecbf0d8230635f6f75170ee8ffe"
+        ],
+        "score_file": "EMSR789_0_tent_lr5e4.npz",
+        "score_sha256": "3d2540eb27bcc0bc02b2546eb5dd732606d792f2cb2bd4040f3098ee75edce4b",
+        "seconds": 24.597437391000028,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.5356413669775699,
+        "iou": 0.29660451791668624,
+        "miss": 0.642306690277783,
+        "fpr": 0.019658275824912037,
+        "matched_recall": [
+          0.3617484811985788,
+          0.6151023043493036
+        ],
+        "tp": 94734,
+        "fp": 54548,
+        "fn": 170113,
+        "tn": 2720263,
+        "fdp": 0.3654023927868062,
+        "predicted_flood_fraction": 0.049111446090316736,
+        "mean_scored_entropy": 0.05487750138781105,
+        "parameter_delta_l2": 2.8790082931518555,
+        "parameter_relative_l2": 0.07618640056425491,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "502e1002634e620a28ef87b6a0f1f83ad0018facabb46e436a921965e7ebdf62"
+        ],
+        "score_file": "EMSR789_0_tent_lr1e4.npz",
+        "score_sha256": "f0de1a22eb5a82cdec8063bd72a400e444f5497639f5094fc6376951b409baa3",
+        "seconds": 25.24329863600002,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.31112804987845954,
+        "iou": 0.07852923782855596,
+        "miss": 0.9167708148478177,
+        "fpr": 0.005712461136992753,
+        "matched_recall": [
+          0.22206028386200335,
+          0.34234860126790184
+        ],
+        "tp": 22043,
+        "fp": 15851,
+        "fn": 242804,
+        "tn": 2758960,
+        "fdp": 0.4182984113579986,
+        "predicted_flood_fraction": 0.012466534064029571,
+        "mean_scored_entropy": 0.009173375635256008,
+        "parameter_delta_l2": 8.897235870361328,
+        "parameter_relative_l2": 0.2354318554338581,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "040c7edcc601099f11858b2c1d3c710d26d65564c49893a063ba888ac72b9d44"
+        ],
+        "score_file": "EMSR789_1_tent_lr5e4.npz",
+        "score_sha256": "8972a3377807ee6dab02e8dcc23c2644b71b84f0ce15a64697a842332ff6a1da",
+        "seconds": 24.495578199000022,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.5812343690202307,
+        "iou": 0.3785194412724777,
+        "miss": 0.5043704478434718,
+        "fpr": 0.0295302995411219,
+        "matched_recall": [
+          0.37217336802002665,
+          0.6750652263382255
+        ],
+        "tp": 131266,
+        "fp": 81941,
+        "fn": 133581,
+        "tn": 2692870,
+        "fdp": 0.3843260305712289,
+        "predicted_flood_fraction": 0.07014177252835681,
+        "mean_scored_entropy": 0.08729288067962948,
+        "parameter_delta_l2": 2.9804742336273193,
+        "parameter_relative_l2": 0.07886703119034982,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "977dfff9524a766e878dccaa60ed64ae94e188e234a4495bb8fe103bc33cecff"
+        ],
+        "score_file": "EMSR789_1_tent_lr1e4.npz",
+        "score_sha256": "2eef78e9ef57f2a2f278347296923c464fb5d5138cbcbd92143219e1484d4267",
+        "seconds": 24.54006914499996,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.11730748638836337,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.05553017402500311,
+          0.11322386132370765
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 264847,
+        "tn": 2774811,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.002847784964348632,
+        "parameter_delta_l2": 7.654671669006348,
+        "parameter_relative_l2": 0.20262707422187365,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "20a75e7ca08765d92a4aa53ff603a84c0522ec372e10ffff3fa7e6ca721a0e84"
+        ],
+        "score_file": "EMSR789_2_tent_lr5e4.npz",
+        "score_sha256": "f2c2ff11af3473c916040f4a8a3d2fa2d07fba15ad1f5b30cb3e3017f35aa08e",
+        "seconds": 24.904588294000064,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.4096179520264004,
+        "iou": 0.10178066977730789,
+        "miss": 0.8847749832922405,
+        "fpr": 0.012607705533818339,
+        "matched_recall": [
+          0.20152012293890434,
+          0.47154772378014476
+        ],
+        "tp": 30517,
+        "fp": 34984,
+        "fn": 234330,
+        "tn": 2739827,
+        "fdp": 0.5340987160501366,
+        "predicted_flood_fraction": 0.021548805819602074,
+        "mean_scored_entropy": 0.05860513075616983,
+        "parameter_delta_l2": 3.1593358516693115,
+        "parameter_relative_l2": 0.08363088683477446,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "205f7ee1aad51da6e4f38663345af29350b71441173e1f94a83b66e1319f3283"
+        ],
+        "score_file": "EMSR789_2_tent_lr1e4.npz",
+        "score_sha256": "2032f3c1ddbf3286181430f7de80e02559a121f3cfd9b3b12c8f4f27b6dd1aba",
+        "seconds": 24.78484507500002,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR795": {
+    "support": [
+      126768,
+      2805885
+    ],
+    "truth_file": "../truth/EMSR795_truth.npy",
+    "truth_sha256": "7f6007d90d7283ab6fb44ec919f626f0d2380d7c532e794bb7d033ed1e009c70",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.04855834321376085,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.0317035845008204,
+          0.06450366022971096
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 126768,
+        "tn": 2805885,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0018984022766861005,
+        "parameter_delta_l2": 6.110518932342529,
+        "parameter_relative_l2": 0.1617009732630027,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "99f488d654811600ff1b3a359dd002b43f1a02f5e3d729b6d53113d0a3d5c6f2"
+        ],
+        "score_file": "EMSR795_0_tent_lr5e4.npz",
+        "score_sha256": "261b6cf8d3da0a475ec45135bcf07d6ab1411bcd5f506907a3bb68f050e334e4",
+        "seconds": 24.61556899200002,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.0752676666877678,
+        "iou": 0.0001417825213658383,
+        "miss": 0.999858008330178,
+        "fpr": 6.664563943283491e-05,
+        "matched_recall": [
+          0.0747822794396062,
+          0.13875741512053516
+        ],
+        "tp": 18,
+        "fp": 187,
+        "fn": 126750,
+        "tn": 2805698,
+        "fdp": 0.9121951219512195,
+        "predicted_flood_fraction": 6.990257626797306e-05,
+        "mean_scored_entropy": 0.023148047751646125,
+        "parameter_delta_l2": 2.6689798831939697,
+        "parameter_relative_l2": 0.07062847681357087,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c084f741c6fc4fe49897bb4ed3ce1b1f385b9999d2488744b6d91cabeecdbbc9"
+        ],
+        "score_file": "EMSR795_0_tent_lr1e4.npz",
+        "score_sha256": "40a147d744aa21aec10059f2bbfdd3d033700637b9ca1bdb0b4a327a356c3837",
+        "seconds": 25.109383699999967,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.07482539829954547,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.053002334974125966,
+          0.11400353401489335
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 126768,
+        "tn": 2805885,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0031975162026300335,
+        "parameter_delta_l2": 7.796384811401367,
+        "parameter_relative_l2": 0.2063019760933944,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b5c8753d08b367578a6db9016b3306331213b5ab616007e9296c7be18099394f"
+        ],
+        "score_file": "EMSR795_1_tent_lr5e4.npz",
+        "score_sha256": "468af181fb29dd4bb382da18373c6bba4ca0244a9278cfc5a3feb3cf747f7adc",
+        "seconds": 24.489435922000098,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.1060498005990888,
+        "iou": 0.0018546922932448507,
+        "miss": 0.9981304430140099,
+        "fpr": 0.0003620960944586111,
+        "matched_recall": [
+          0.08494257225798309,
+          0.1847074971601666
+        ],
+        "tp": 237,
+        "fp": 1016,
+        "fn": 126531,
+        "tn": 2804869,
+        "fdp": 0.810853950518755,
+        "predicted_flood_fraction": 0.000427258185676928,
+        "mean_scored_entropy": 0.03925264006854211,
+        "parameter_delta_l2": 3.064236879348755,
+        "parameter_relative_l2": 0.08108349430154366,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a35ffe83af9d865fe56ba595712a5d1b4ea9603f7b94cf22e3e0f269323256ab"
+        ],
+        "score_file": "EMSR795_1_tent_lr1e4.npz",
+        "score_sha256": "c152ca19418e86f022bfec751c61b2a0be870c135d12c62800e02519378b4ef5",
+        "seconds": 24.442653360999998,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.0446694877074952,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.03395178593966932,
+          0.072313202069923
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 126768,
+        "tn": 2805885,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.003036869053539359,
+        "parameter_delta_l2": 7.476478576660156,
+        "parameter_relative_l2": 0.1979101188108594,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "8c35a5f9e1c5200a5b544b7ad827c618c172c7f818d96ae05a9a84e30da1d6b1"
+        ],
+        "score_file": "EMSR795_2_tent_lr5e4.npz",
+        "score_sha256": "9360764d0c084156405736252d2183d2c2aeba840726e65611a86779bfa53c36",
+        "seconds": 24.827582871000004,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.07706485032608157,
+        "iou": 0.0011337159298816244,
+        "miss": 0.9988561782153225,
+        "fpr": 0.0004027249869470773,
+        "matched_recall": [
+          0.06593146535403256,
+          0.13384292565947242
+        ],
+        "tp": 145,
+        "fp": 1130,
+        "fn": 126623,
+        "tn": 2804755,
+        "fdp": 0.8862745098039215,
+        "predicted_flood_fraction": 0.00043475992556910075,
+        "mean_scored_entropy": 0.037428864562248094,
+        "parameter_delta_l2": 3.05928635597229,
+        "parameter_relative_l2": 0.08098247322971476,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "734283ffa1126ef8e97d41baa659ca59a661bfda36efb3e627a306ea48d2322e"
+        ],
+        "score_file": "EMSR795_2_tent_lr1e4.npz",
+        "score_sha256": "c99b493d807faa897e8836374d1b2833377b5e50f5f22cbc3e44896109adec78",
+        "seconds": 24.65394407000008,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR797": {
+    "support": [
+      11187,
+      916078
+    ],
+    "truth_file": "../truth/EMSR797_truth.npy",
+    "truth_sha256": "53a9bc9da72e6d76a4c6dbe1339fdf1d049a47594c660122605131de5ee2ae0c",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.07388799075815577,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.1819969607580227,
+          0.30642710288727987
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 11187,
+        "tn": 916078,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0014242235254944143,
+        "parameter_delta_l2": 6.455267906188965,
+        "parameter_relative_l2": 0.17082397005257638,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c818611fd7819b97dfda6c6f65de6aea0953b425848ffdc0ee5fb097db55127f"
+        ],
+        "score_file": "EMSR797_0_tent_lr5e4.npz",
+        "score_sha256": "6ea706794bb70ffbd176a07e0548d6259de05d0205a3e97e6113e5b46675a27f",
+        "seconds": 22.765816679000068,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.6949443868505207,
+        "iou": 0.34364176150420583,
+        "miss": 0.6275140788415124,
+        "fpr": 0.0010250218867825665,
+        "matched_recall": [
+          0.8975596674711719,
+          0.9474389916867793
+        ],
+        "tp": 4167,
+        "fp": 939,
+        "fn": 7020,
+        "tn": 915139,
+        "fdp": 0.18390129259694477,
+        "predicted_flood_fraction": 0.005506516475872593,
+        "mean_scored_entropy": 0.0229860206741056,
+        "parameter_delta_l2": 2.8427929878234863,
+        "parameter_relative_l2": 0.07522804495101584,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "72a08f3e1244a9912bab2d51635e750643a52f9083d2a99c5e52caeb45d5faf8"
+        ],
+        "score_file": "EMSR797_0_tent_lr1e4.npz",
+        "score_sha256": "a25432870f27d0a31f10e2d26968c88fdc00ba7e6f8f9e7f78aa6ab9c1793f80",
+        "seconds": 22.946749051999973,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.28805974443078297,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.5686958076338607,
+          0.7683024939662108
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 11187,
+        "tn": 916078,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.002389886769567573,
+        "parameter_delta_l2": 7.9310078620910645,
+        "parameter_relative_l2": 0.20986426836819216,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cc57488f569ad20c40dde2431f3eae70e3fab67e1928a71cd2760822e9ad92f6"
+        ],
+        "score_file": "EMSR797_1_tent_lr5e4.npz",
+        "score_sha256": "101ebaeeccffafefeb49f927ac6c094a206b7179abf6cdd93dd625e27b38f018",
+        "seconds": 22.787351391000016,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.7211787073306722,
+        "iou": 0.48790968681718866,
+        "miss": 0.40117994100294985,
+        "fpr": 0.0027759644921065674,
+        "matched_recall": [
+          0.9262536873156342,
+          0.9814069902565478
+        ],
+        "tp": 6699,
+        "fp": 2543,
+        "fn": 4488,
+        "tn": 913535,
+        "fdp": 0.27515689244752217,
+        "predicted_flood_fraction": 0.009966945802979731,
+        "mean_scored_entropy": 0.03690547138899362,
+        "parameter_delta_l2": 3.105069398880005,
+        "parameter_relative_l2": 0.0821639732250378,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cf80368d1bddfe11c52fc7a371f2048b0e8321912089eb74009de0084ca669bf"
+        ],
+        "score_file": "EMSR797_1_tent_lr1e4.npz",
+        "score_sha256": "9971076284794176d1f4ec83077363bfa5d8b5aec0fbaf005574868d2e050f56",
+        "seconds": 22.751196064000055,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.16101043004535753,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.3624743005273979,
+          0.5324930723160811
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 11187,
+        "tn": 916078,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0028042406838687827,
+        "parameter_delta_l2": 7.593094825744629,
+        "parameter_relative_l2": 0.2009970715085684,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "86cf38d3577037d9458cf039ee136563afb7c281f28bdd798cc1e389e3c9eb60"
+        ],
+        "score_file": "EMSR797_2_tent_lr5e4.npz",
+        "score_sha256": "4a77e9c8246325f7ef6af30122a418225d7d2eaabf6f5c70e9b4269f3b3237fa",
+        "seconds": 22.76896967999994,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.6894911366010819,
+        "iou": 0.47544642857142855,
+        "miss": 0.33360150174309466,
+        "fpr": 0.0049046041930927275,
+        "matched_recall": [
+          0.9287565924734066,
+          0.9839098954143202
+        ],
+        "tp": 7455,
+        "fp": 4493,
+        "fn": 3732,
+        "tn": 911585,
+        "fdp": 0.37604620020087043,
+        "predicted_flood_fraction": 0.012885205415927485,
+        "mean_scored_entropy": 0.0425763082163161,
+        "parameter_delta_l2": 3.0198707580566406,
+        "parameter_relative_l2": 0.07993910159606368,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "82c79f457f560c0c97f9a449455c6e74c534c831503a26bd07cefade915e41e1"
+        ],
+        "score_file": "EMSR797_2_tent_lr1e4.npz",
+        "score_sha256": "9bd8f926aa1c7a74c5e9e9a21f53159fde79278b8198ebfce9a57f16019a8758",
+        "seconds": 22.820318326999995,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR799": {
+    "support": [
+      5335,
+      3088399
+    ],
+    "truth_file": "../truth/EMSR799_truth.npy",
+    "truth_sha256": "77ee2b43bf0c8efd135745779d46e950c76f0526f66b616cedb28a4ac91b2a3f",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.008153788093962657,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.18050609184629804,
+          0.2794751640112465
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 5335,
+        "tn": 3088399,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0021555793363210213,
+        "parameter_delta_l2": 6.081467151641846,
+        "parameter_relative_l2": 0.16093218402164067,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d20d925664c80f9dd089fefbee7bb55bdffbf40e9836811a48799b395fcc4759"
+        ],
+        "score_file": "EMSR799_0_tent_lr5e4.npz",
+        "score_sha256": "fef755ae232f68f7d2e1cf68ab89a6fdf28ec7e675b4b3592a4ff921486a9b9e",
+        "seconds": 24.785413760000097,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.00758677884787881,
+        "iou": 0.000726480203414457,
+        "miss": 0.9992502343017807,
+        "fpr": 5.5368493513953346e-05,
+        "matched_recall": [
+          0.13720712277413308,
+          0.2528584817244611
+        ],
+        "tp": 4,
+        "fp": 171,
+        "fn": 5331,
+        "tn": 3088228,
+        "fdp": 0.9771428571428571,
+        "predicted_flood_fraction": 5.656594910874691e-05,
+        "mean_scored_entropy": 0.02894458116750445,
+        "parameter_delta_l2": 2.6762664318084717,
+        "parameter_relative_l2": 0.07082129873520125,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e33b5b02dff533d0955ebec8b425d885abc75669b56f008605c082f82419fdf9"
+        ],
+        "score_file": "EMSR799_0_tent_lr1e4.npz",
+        "score_sha256": "3da0ff901f97d6a90a80ad72e4acbc45b8c4e5bca333fbed3e5ac607d9874a0e",
+        "seconds": 24.943434467999964,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.024285523793455676,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.3388940955951265,
+          0.46316776007497656
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 5335,
+        "tn": 3088399,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.003575688388068139,
+        "parameter_delta_l2": 7.736117839813232,
+        "parameter_relative_l2": 0.2047072375533451,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "892d4be0515ed90a84fa4cf0b5023a18110cf44cdf896bbebdc2a39580e24a2d"
+        ],
+        "score_file": "EMSR799_1_tent_lr5e4.npz",
+        "score_sha256": "d4f5100e3961e682ff277df29627863e996a320d4b1c564f362400fb132df815",
+        "seconds": 24.63575374200002,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.02401874098073519,
+        "iou": 0.024938067712634186,
+        "miss": 0.9716963448922212,
+        "fpr": 0.00023313049900611934,
+        "matched_recall": [
+          0.2717900656044986,
+          0.4384254920337395
+        ],
+        "tp": 151,
+        "fp": 720,
+        "fn": 5184,
+        "tn": 3087679,
+        "fdp": 0.8266360505166476,
+        "predicted_flood_fraction": 0.000281536809564106,
+        "mean_scored_entropy": 0.04389104694380245,
+        "parameter_delta_l2": 3.085756301879883,
+        "parameter_relative_l2": 0.08165292481324289,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "739cecb0515ff01d44734eab36fb76a4046e85df8da1f44481a8565aa8bc29a2"
+        ],
+        "score_file": "EMSR799_1_tent_lr1e4.npz",
+        "score_sha256": "fb5391eba4d7e941b84827358108c1f2c5c3ceab4b7a4cadf6080721a774e995",
+        "seconds": 24.65069628599997,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.018519711392264583,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.31415182755388943,
+          0.4262417994376757
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 5335,
+        "tn": 3088399,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0034797478464741547,
+        "parameter_delta_l2": 7.349387168884277,
+        "parameter_relative_l2": 0.1945458778309836,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "05f714bf8e2bb0a9ae5ef9fcdceb8efe5128a79dc0fff217f4c88f45cf7157a3"
+        ],
+        "score_file": "EMSR799_2_tent_lr5e4.npz",
+        "score_sha256": "a440d084b770412690ebd29518a44228493f4d6374a00dbe535d1ff237147258",
+        "seconds": 24.719291695999914,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.023448146980273095,
+        "iou": 0.022309197651663407,
+        "miss": 0.9679475164011246,
+        "fpr": 0.0007544361981725807,
+        "matched_recall": [
+          0.3626991565135895,
+          0.4967197750702905
+        ],
+        "tp": 171,
+        "fp": 2330,
+        "fn": 5164,
+        "tn": 3086069,
+        "fdp": 0.9316273490603758,
+        "predicted_flood_fraction": 0.0008084082212627201,
+        "mean_scored_entropy": 0.04467647765466226,
+        "parameter_delta_l2": 3.0476701259613037,
+        "parameter_relative_l2": 0.08067497960981923,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "07fc1c23fc409bb9ce9e065032a72de8a059db5f05a1cb8bce39134160c032ca"
+        ],
+        "score_file": "EMSR799_2_tent_lr1e4.npz",
+        "score_sha256": "abc70cba96c2af8672ecfbf03afe41c555e8164654d1a8bc738322db81002aa0",
+        "seconds": 24.664377350999985,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR802": {
+    "support": [
+      183858,
+      2527449
+    ],
+    "truth_file": "../truth/EMSR802_truth.npy",
+    "truth_sha256": "2f084e22b7c408ac58f15eb301727f5b347b21c3a6482474cced96890fe7e915",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.16733170567563652,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.10958457070130209,
+          0.20695863111749285
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 183858,
+        "tn": 2527449,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0023307641970142356,
+        "parameter_delta_l2": 6.368815898895264,
+        "parameter_relative_l2": 0.16853621448308784,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2627fc30291f3ea5b620ac01aa510669bc8d049f36919b4b95e5cf3f95b8697b"
+        ],
+        "score_file": "EMSR802_0_tent_lr5e4.npz",
+        "score_sha256": "05ba65c589f0ba33afe0e4c9b77b45b3bd7d2da7b542ea41f3f7228b689ef22b",
+        "seconds": 24.450850779999882,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.3538080671122644,
+        "iou": 0.005550225748928167,
+        "miss": 0.9944304843955661,
+        "fpr": 0.00025282409259296624,
+        "matched_recall": [
+          0.28369720110084956,
+          0.42666623154826006
+        ],
+        "tp": 1024,
+        "fp": 639,
+        "fn": 182834,
+        "tn": 2526810,
+        "fdp": 0.3842453397474444,
+        "predicted_flood_fraction": 0.0006133573217640053,
+        "mean_scored_entropy": 0.03513046648552662,
+        "parameter_delta_l2": 2.873758554458618,
+        "parameter_relative_l2": 0.07604747818049798,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "fcbe0a71d667552bfd0df9aebfa2cc707a0f03f032c2e37abd63675f2571acbd"
+        ],
+        "score_file": "EMSR802_0_tent_lr1e4.npz",
+        "score_sha256": "4afc62d90ab3b11abf31b16b1fd97decf506a6daebd13e85ec112feca186bb44",
+        "seconds": 24.893802436999977,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.21710636390689544,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.14207703771388788,
+          0.2609405084358581
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 183858,
+        "tn": 2527449,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0037091292372664177,
+        "parameter_delta_l2": 8.070690155029297,
+        "parameter_relative_l2": 0.213560434444586,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9ccbbaf0a158752e21254a3ef3019da10e964cc0a68d6ef6a1577d6fceea7b4e"
+        ],
+        "score_file": "EMSR802_1_tent_lr5e4.npz",
+        "score_sha256": "c112ae115922c64b6067d2e6b7df3a5858a3ad7bd9eb18bf576e4ef4e04fe4ee",
+        "seconds": 24.22837522100008,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.3876878272544866,
+        "iou": 0.014840779788065899,
+        "miss": 0.985031926813084,
+        "fpr": 0.0006239492864148792,
+        "matched_recall": [
+          0.29764274603226404,
+          0.4675836787085686
+        ],
+        "tp": 2752,
+        "fp": 1577,
+        "fn": 181106,
+        "tn": 2525872,
+        "fdp": 0.3642873642873643,
+        "predicted_flood_fraction": 0.0015966469307975822,
+        "mean_scored_entropy": 0.05513256707492469,
+        "parameter_delta_l2": 3.195056200027466,
+        "parameter_relative_l2": 0.08454513517998595,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "da823a40ac41edac027a813777fda0438f94c6b22e41b208b250a5be23803a32"
+        ],
+        "score_file": "EMSR802_1_tent_lr1e4.npz",
+        "score_sha256": "bc52ae08bb7bcd3612daab0b27fb80beaa3912d71e990d47d3c835c587220185",
+        "seconds": 24.228442492999875,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.18743816085895704,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.13806307041303614,
+          0.24264921841856216
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 183858,
+        "tn": 2527449,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0034953779784173953,
+        "parameter_delta_l2": 7.541147708892822,
+        "parameter_relative_l2": 0.19962197761073835,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3ad9ade5d3216578a35fc37d87387ef15565b4e1e88442799bea13638bda2646"
+        ],
+        "score_file": "EMSR802_2_tent_lr5e4.npz",
+        "score_sha256": "efcd469c711893e22f65c2bd7f908aad91c560800f878a970043574910c624c7",
+        "seconds": 24.610026484999935,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.4243401178982756,
+        "iou": 0.02843566148740383,
+        "miss": 0.9712930631248028,
+        "fpr": 0.00069398037309556,
+        "matched_recall": [
+          0.3368469144665992,
+          0.49840093985575823
+        ],
+        "tp": 5278,
+        "fp": 1754,
+        "fn": 178580,
+        "tn": 2525695,
+        "fdp": 0.2494311717861206,
+        "predicted_flood_fraction": 0.0025935830947952407,
+        "mean_scored_entropy": 0.05127007727370445,
+        "parameter_delta_l2": 3.1403450965881348,
+        "parameter_relative_l2": 0.08312818191080708,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "dce4676f07ad3da35775ee75045207a16462472e3a1880b23efa09a0841fd0ec"
+        ],
+        "score_file": "EMSR802_2_tent_lr1e4.npz",
+        "score_sha256": "2dfbfe698d8e504b011949322b414329305edf44384f0bcad28a6b0eddea7cb4",
+        "seconds": 24.464111927999966,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR838": {
+    "support": [
+      873494,
+      1953776
+    ],
+    "truth_file": "../truth/EMSR838_truth.npy",
+    "truth_sha256": "a535153d3dfa8ae83afb70186cb500b048ba24b9c7ec68029707bd5e622945a8",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.2996411704752005,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.015798620253831164,
+          0.0375388955161684
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 873494,
+        "tn": 1953776,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.002637289061710965,
+        "parameter_delta_l2": 5.950010776519775,
+        "parameter_relative_l2": 0.15745349030769842,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f4e8f538e887c966913e15fe32c6b4bc5a0085d675dacb45a02f6f1cb817b0bb"
+        ],
+        "score_file": "EMSR838_0_tent_lr5e4.npz",
+        "score_sha256": "a4220bd56ab20dca670db477e7f7cf152bbd53483e1e03dded8f47f83a32a720",
+        "seconds": 24.445010668999885,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.3179544301796551,
+        "iou": 0.004698739930049349,
+        "miss": 0.9952844553024978,
+        "fpr": 0.0015989550490946762,
+        "matched_recall": [
+          0.028340206114752936,
+          0.0603484397145258
+        ],
+        "tp": 4119,
+        "fp": 3124,
+        "fn": 869375,
+        "tn": 1950652,
+        "fdp": 0.4313129918542041,
+        "predicted_flood_fraction": 0.0025618352686513847,
+        "mean_scored_entropy": 0.042950165010417006,
+        "parameter_delta_l2": 2.755652666091919,
+        "parameter_relative_l2": 0.07292207470684153,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "16b85c35b0966ee1ccf8bf1f61c4da240166aa432fb2a675e11059e234d26855"
+        ],
+        "score_file": "EMSR838_0_tent_lr1e4.npz",
+        "score_sha256": "e14ad12e541582680439a1d0a11204d1d12714e770e936a8ea9e0a893a3855e4",
+        "seconds": 24.908689077999952,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.30675544255339343,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.009740192834753301,
+          0.02427034415805947
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 873494,
+        "tn": 1953776,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.004260024002508049,
+        "parameter_delta_l2": 7.560041427612305,
+        "parameter_relative_l2": 0.2000480381090892,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cc580cbd3f197508adff6cf985d3a555b21d66e6cebcb2aa7239a5f151c1707f"
+        ],
+        "score_file": "EMSR838_1_tent_lr5e4.npz",
+        "score_sha256": "64ac005d92256f3910d7a3eaba9ee0cace7a2555148ee42fd919c6e04d12e410",
+        "seconds": 24.316040952999856,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.27562965605938067,
+        "iou": 7.440970210934335e-05,
+        "miss": 0.9999255862089493,
+        "fpr": 2.456781125369541e-05,
+        "matched_recall": [
+          0.022562261446558304,
+          0.04628995734372531
+        ],
+        "tp": 65,
+        "fp": 48,
+        "fn": 873429,
+        "tn": 1953728,
+        "fdp": 0.4247787610619469,
+        "predicted_flood_fraction": 3.996788421339313e-05,
+        "mean_scored_entropy": 0.04741515025033375,
+        "parameter_delta_l2": 3.211548089981079,
+        "parameter_relative_l2": 0.08498153096716794,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "745702bb0f818cda5237fa0de5b2935140bfa583956906a880e53bf107300e63"
+        ],
+        "score_file": "EMSR838_1_tent_lr1e4.npz",
+        "score_sha256": "fd9ad616bf718e32fd76d057b31463a3abe6526de13b044c0c63d02ae902e854",
+        "seconds": 24.28398838499993,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.36648381651136847,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.05118752962241298,
+          0.10057081101873624
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 873494,
+        "tn": 1953776,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.004123465044099658,
+        "parameter_delta_l2": 7.246884346008301,
+        "parameter_relative_l2": 0.19183252211868848,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "abf4652b6435ae88c7662bc16616092817ff49d5920ba83f4372274223dc2ea5"
+        ],
+        "score_file": "EMSR838_2_tent_lr5e4.npz",
+        "score_sha256": "e42d609ce9f0bd09df5e955c5c217bc7008f03a60f44983087b01f58d5f05d85",
+        "seconds": 24.576778285000046,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.37876275757487693,
+        "iou": 0.00271827695319692,
+        "miss": 0.9972787449026553,
+        "fpr": 0.0004898207368705522,
+        "matched_recall": [
+          0.06074798453109008,
+          0.11983940359063715
+        ],
+        "tp": 2377,
+        "fp": 957,
+        "fn": 871117,
+        "tn": 1952819,
+        "fdp": 0.28704259148170364,
+        "predicted_flood_fraction": 0.0011792294333402894,
+        "mean_scored_entropy": 0.055562618547670056,
+        "parameter_delta_l2": 3.1612253189086914,
+        "parameter_relative_l2": 0.08368090298636248,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e95a7bd2c50c6c8d170fcf0a4d5cbd1016fe3d7e3be19d8dc02153f376083ec0"
+        ],
+        "score_file": "EMSR838_2_tent_lr1e4.npz",
+        "score_sha256": "adf10af0206a3a4bde7bf4cb2d65eba04a53a2148fcd0d07e483c2c1eb1c3231",
+        "seconds": 24.519537004999847,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR843": {
+    "support": [
+      1215,
+      796157
+    ],
+    "truth_file": "../truth/EMSR843_truth.npy",
+    "truth_sha256": "86212f57ca72a49203ad8215f2174cb558a4a6fa0f86fcbbaf80445a08cbf646",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.030898665167040935,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 1.2560336717506723e-05,
+        "matched_recall": [
+          0.2740740740740741,
+          0.3497942386831276
+        ],
+        "tp": 0,
+        "fp": 10,
+        "fn": 1215,
+        "tn": 796147,
+        "fdp": 1.0,
+        "predicted_flood_fraction": 1.2541197834887606e-05,
+        "mean_scored_entropy": 0.0014600030211585973,
+        "parameter_delta_l2": 6.266613006591797,
+        "parameter_relative_l2": 0.16583164759789387,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c3425fddea5dd590d7bf6772f0fa3955f698425f7aad753eab41f824a7aefe81"
+        ],
+        "score_file": "EMSR843_0_tent_lr5e4.npz",
+        "score_sha256": "25600ca02c3fe5a94973749a9ee9e17b23b67f302c7f74a47f26d77f709316dd",
+        "seconds": 22.633685026999956,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.10977581017676423,
+        "iou": 0.06800618238021638,
+        "miss": 0.9275720164609054,
+        "fpr": 9.922666006830312e-05,
+        "matched_recall": [
+          0.362962962962963,
+          0.43292181069958846
+        ],
+        "tp": 88,
+        "fp": 79,
+        "fn": 1127,
+        "tn": 796078,
+        "fdp": 0.47305389221556887,
+        "predicted_flood_fraction": 0.00020943800384262302,
+        "mean_scored_entropy": 0.01622472387022997,
+        "parameter_delta_l2": 2.6577467918395996,
+        "parameter_relative_l2": 0.07033121862243102,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "300df8cd67bcbb55847187427f70004d27b013d34eb53cce5e4c035d29f2fc48"
+        ],
+        "score_file": "EMSR843_0_tent_lr1e4.npz",
+        "score_sha256": "6add0f501f1ce0c11e907b960339de3c048cc80d340a547d4587e5a19a838e43",
+        "seconds": 22.83022371900006,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.017674633310755947,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.2617283950617284,
+          0.4205761316872428
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 1215,
+        "tn": 796157,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0031566197734374793,
+        "parameter_delta_l2": 7.543811321258545,
+        "parameter_relative_l2": 0.19961856943944503,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "73be0ecf0d651f2c2a9efcdb234237c64522f689d4b1a63f9a65c0df193c2054"
+        ],
+        "score_file": "EMSR843_1_tent_lr5e4.npz",
+        "score_sha256": "988a12256a739bdcdcecd56e70b7b35ed32d1370ad0e4c3b3e1135ae5a51ee56",
+        "seconds": 22.64023218400007,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.12914556974524535,
+        "iou": 0.08479755538579067,
+        "miss": 0.908641975308642,
+        "fpr": 0.00011806716514456319,
+        "matched_recall": [
+          0.3934156378600823,
+          0.5728395061728395
+        ],
+        "tp": 111,
+        "fp": 94,
+        "fn": 1104,
+        "tn": 796063,
+        "fdp": 0.4585365853658537,
+        "predicted_flood_fraction": 0.0002570945556151959,
+        "mean_scored_entropy": 0.03199267753185616,
+        "parameter_delta_l2": 3.018620491027832,
+        "parameter_relative_l2": 0.07987642829845364,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ea35b5a8ad45a9db370428fde0dfe887655fa2c7adcc70e148b5f0104568d53e"
+        ],
+        "score_file": "EMSR843_1_tent_lr1e4.npz",
+        "score_sha256": "e78cfe98b9ab86255e786f0ba7711804505f8d75d833203f32322bfee0f7a699",
+        "seconds": 22.561482539999815,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.052736293905330855,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 2.0096538748010757e-05,
+        "matched_recall": [
+          0.3325102880658436,
+          0.4469135802469136
+        ],
+        "tp": 0,
+        "fp": 16,
+        "fn": 1215,
+        "tn": 796141,
+        "fdp": 1.0,
+        "predicted_flood_fraction": 2.006591653582017e-05,
+        "mean_scored_entropy": 0.0029934319802929887,
+        "parameter_delta_l2": 7.276537895202637,
+        "parameter_relative_l2": 0.19261748222845668,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "90caa1a3ff0aa11249e5c3832ff64c0fef4ace0e2f7e2a18ae93f87bfcb6de05"
+        ],
+        "score_file": "EMSR843_2_tent_lr5e4.npz",
+        "score_sha256": "3d2ef33fd4f87dfc3e3e2dea4e123646db5dccfd503e30621221d9a7978f7c1f",
+        "seconds": 22.634322400999963,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.103756606898704,
+        "iou": 0.08431237042156185,
+        "miss": 0.8995884773662551,
+        "fpr": 0.00029139981184615597,
+        "matched_recall": [
+          0.41069958847736626,
+          0.508641975308642
+        ],
+        "tp": 122,
+        "fp": 232,
+        "fn": 1093,
+        "tn": 795925,
+        "fdp": 0.655367231638418,
+        "predicted_flood_fraction": 0.00044395840335502125,
+        "mean_scored_entropy": 0.03188789513370485,
+        "parameter_delta_l2": 2.9668807983398438,
+        "parameter_relative_l2": 0.0785364025692688,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "7b6021d86ba5f76dc01c2a17af11a31deff48fded6ac95ebbd15e9d312779743"
+        ],
+        "score_file": "EMSR843_2_tent_lr1e4.npz",
+        "score_sha256": "e58067abb9036df2a382e55ba6a9d6f5d0d3801896dad054c41c659b41de1f10",
+        "seconds": 22.7207062519999,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR845": {
+    "support": [
+      409488,
+      1429806
+    ],
+    "truth_file": "../truth/EMSR845_truth.npy",
+    "truth_sha256": "e5e103372d7a479dfcf5e058c105e24732ea85657e006d6d55562bd5b3057b9d",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.2985339217667365,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.05836312663618958,
+          0.11317791974367991
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 409488,
+        "tn": 1429806,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0021811679220993833,
+        "parameter_delta_l2": 6.226963043212891,
+        "parameter_relative_l2": 0.1647824015781694,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5fd58ae43c7a9f0f0f6618b9e0d781d8e9a22eeed061a59871214362b464fcfb"
+        ],
+        "score_file": "EMSR845_0_tent_lr5e4.npz",
+        "score_sha256": "5db97c3c23dca753895ca8fb401c67c00e8e35e71e63c1dee7308ff6820d16d4",
+        "seconds": 23.671206591999862,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.41268539767146417,
+        "iou": 0.0036273983303227067,
+        "miss": 0.9963710780291486,
+        "fpr": 0.00012029604016209192,
+        "matched_recall": [
+          0.12334183175086938,
+          0.20188381588715665
+        ],
+        "tp": 1486,
+        "fp": 172,
+        "fn": 408002,
+        "tn": 1429634,
+        "fdp": 0.1037394451145959,
+        "predicted_flood_fraction": 0.0009014328323802502,
+        "mean_scored_entropy": 0.03064874820617443,
+        "parameter_delta_l2": 2.8547720909118652,
+        "parameter_relative_l2": 0.07554504464443895,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "8cfa2b5057766382a00ff3dc024cc88b73e7ed98590aa90785c9583cea0fd50d"
+        ],
+        "score_file": "EMSR845_0_tent_lr1e4.npz",
+        "score_sha256": "73a26eb1ea8e41311799111ba5c87e974a602d698759c701d935f8fbf9375112",
+        "seconds": 23.760001111000065,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.41316041059878394,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.09092085726565857,
+          0.17039082952369788
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 409488,
+        "tn": 1429806,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0031559015979147767,
+        "parameter_delta_l2": 7.846712589263916,
+        "parameter_relative_l2": 0.20763371128561448,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "788eb67b052036c7c6804b58f48deddcb62614f8f72ffe6a1c9cce916744e54a"
+        ],
+        "score_file": "EMSR845_1_tent_lr5e4.npz",
+        "score_sha256": "3fe6f505ae11d48fdaa88106ca1d106465d7f1cbdf47a6f3bda813aca2e4fa32",
+        "seconds": 23.4122079629999,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.48132171991299744,
+        "iou": 0.0013402567726909867,
+        "miss": 0.9986593013714687,
+        "fpr": 9.44184036155954e-05,
+        "matched_recall": [
+          0.15442699175555816,
+          0.2577047434845466
+        ],
+        "tp": 549,
+        "fp": 135,
+        "fn": 408939,
+        "tn": 1429671,
+        "fdp": 0.19736842105263158,
+        "predicted_flood_fraction": 0.0003718818198721901,
+        "mean_scored_entropy": 0.04543755908570587,
+        "parameter_delta_l2": 3.2159512042999268,
+        "parameter_relative_l2": 0.08509804281296793,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "526647f147c3250653e078f6755df631032136bfe4d89368b64bec106576395c"
+        ],
+        "score_file": "EMSR845_1_tent_lr1e4.npz",
+        "score_sha256": "61ea23a2321b4adf503045c68e3be7918994df50a70b86a3df43437a452611b7",
+        "seconds": 23.512957945000153,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.30075338237510374,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.06761370296565467,
+          0.12302924627827921
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 409488,
+        "tn": 1429806,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.00318723756608495,
+        "parameter_delta_l2": 7.64796257019043,
+        "parameter_relative_l2": 0.20244947743882163,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3ea40e47dea476332146948c9f2a8492f1a79e8a3caba33ef1e9f6d4f8f95ed0"
+        ],
+        "score_file": "EMSR845_2_tent_lr5e4.npz",
+        "score_sha256": "16665d5f9a874c5fd6d0a197c186665f52e9a74f33ea751d622490d58df3730a",
+        "seconds": 23.5837557440002,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.4142165010109235,
+        "iou": 0.0060893875209063275,
+        "miss": 0.9939094674325011,
+        "fpr": 5.385345984000626e-05,
+        "matched_recall": [
+          0.12050414175751183,
+          0.21670476302113859
+        ],
+        "tp": 2494,
+        "fp": 77,
+        "fn": 406994,
+        "tn": 1429729,
+        "fdp": 0.029949436017113962,
+        "predicted_flood_fraction": 0.001397818945747662,
+        "mean_scored_entropy": 0.043192210375413306,
+        "parameter_delta_l2": 3.2459845542907715,
+        "parameter_relative_l2": 0.0859245675903315,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "02a2535e4c2797884187a9807db57362a93401f2aa1842eff1e0b92bdcde3d58"
+        ],
+        "score_file": "EMSR845_2_tent_lr1e4.npz",
+        "score_sha256": "18d0a68e61e4ae37d42d34c7804c6176f58bf2ecce3a6b4995673d581d5507ce",
+        "seconds": 23.547392314000035,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR848": {
+    "support": [
+      650325,
+      2302449
+    ],
+    "truth_file": "../truth/EMSR848_truth.npy",
+    "truth_sha256": "5f44e2a4612ebfac9caa0fd3d81595381627d1e946ee489c97b5ff455d6d19e9",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.22384572233233324,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.02824741475416138,
+          0.05536154999423365
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 650325,
+        "tn": 2302449,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.002605285997678782,
+        "parameter_delta_l2": 6.000091075897217,
+        "parameter_relative_l2": 0.15877875142550177,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "1ca5946e28ea077da48cd752284d4bb72f88bc09eb5028a627e6251d68941512"
+        ],
+        "score_file": "EMSR848_0_tent_lr5e4.npz",
+        "score_sha256": "6f5d12af66e385733f1144dd8f565711ab067743054397532158321bcf484299",
+        "seconds": 24.570805506999932,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.26164313672928086,
+        "iou": 0.009375844077759685,
+        "miss": 0.9905524160996425,
+        "fpr": 0.002161177077103554,
+        "matched_recall": [
+          0.04421481566908853,
+          0.07670164917541229
+        ],
+        "tp": 6144,
+        "fp": 4976,
+        "fn": 644181,
+        "tn": 2297473,
+        "fdp": 0.4474820143884892,
+        "predicted_flood_fraction": 0.003765950255590167,
+        "mean_scored_entropy": 0.03643290261132529,
+        "parameter_delta_l2": 2.5711426734924316,
+        "parameter_relative_l2": 0.06803943778018548,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b778b972db4d4271641136a65815785aa9b5f2c7be2ae53764629d801f27694b"
+        ],
+        "score_file": "EMSR848_0_tent_lr1e4.npz",
+        "score_sha256": "1bf21d9483bb57dfe817fd35a4adc000429f1df713c1fa3bfc2b614c8a0b5c5a",
+        "seconds": 24.953872195999793,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.3557161977369115,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.03243608964748395,
+          0.07706300695805943
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 650325,
+        "tn": 2302449,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.003546808381840517,
+        "parameter_delta_l2": 7.800014495849609,
+        "parameter_relative_l2": 0.20639802202909177,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e2400dd294e4578f2f474278caac7b2d2437cf9bf18fb1f51383befb7cb3865b"
+        ],
+        "score_file": "EMSR848_1_tent_lr5e4.npz",
+        "score_sha256": "791cb10c340727dcc2f11a9f7f8520a5a8e782e4f379a9cd78a51de3175ef9e4",
+        "seconds": 24.336721659999967,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.275340806581079,
+        "iou": 0.005852490905223011,
+        "miss": 0.9941198631453504,
+        "fpr": 0.0013342315074079817,
+        "matched_recall": [
+          0.04890324068734863,
+          0.08594779533310268
+        ],
+        "tp": 3824,
+        "fp": 3072,
+        "fn": 646501,
+        "tn": 2299377,
+        "fdp": 0.44547563805104406,
+        "predicted_flood_fraction": 0.0023354310218120316,
+        "mean_scored_entropy": 0.049450147527337916,
+        "parameter_delta_l2": 3.024542808532715,
+        "parameter_relative_l2": 0.08003314013783375,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "691c6ec7738be2f9cdebeeede96b5141a2dc48684b4f3094b035d07c5e483cd5"
+        ],
+        "score_file": "EMSR848_1_tent_lr1e4.npz",
+        "score_sha256": "a3c58b4b9cb249b8aaa89776ef15c3288b3026589a82ecf5e32db2d646354a1b",
+        "seconds": 24.42553858600013,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.23356761758423517,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.038694498904393956,
+          0.0765232768231269
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 650325,
+        "tn": 2302449,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0038205754310034453,
+        "parameter_delta_l2": 7.342472553253174,
+        "parameter_relative_l2": 0.19436284080532354,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "768f89991fe25139e0d47f703410bf4ce5d5b958f3a30f7d7fd574bb3bd22884"
+        ],
+        "score_file": "EMSR848_2_tent_lr5e4.npz",
+        "score_sha256": "f08debfaa8c0a030cd362d3ab0b88770136fb85fcf617e9b51d4a56eae7563a4",
+        "seconds": 24.636315589000105,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.29452290428936573,
+        "iou": 0.016201769485881097,
+        "miss": 0.9836312612924307,
+        "fpr": 0.002910813659716241,
+        "matched_recall": [
+          0.05714219813170338,
+          0.10857494329758198
+        ],
+        "tp": 10645,
+        "fp": 6702,
+        "fn": 639680,
+        "tn": 2295747,
+        "fdp": 0.3863492246497954,
+        "predicted_flood_fraction": 0.005874814665802395,
+        "mean_scored_entropy": 0.050867939044420815,
+        "parameter_delta_l2": 2.9674854278564453,
+        "parameter_relative_l2": 0.07855240773777697,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "6326a7449b542e092d7c14f9a508e47fcc37696583ec7fdb770ff52708c2065a"
+        ],
+        "score_file": "EMSR848_2_tent_lr1e4.npz",
+        "score_sha256": "6fc768180b836700140628eda2f7a9b2e83273c10e512e516707d029657c604e",
+        "seconds": 24.567957692000164,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR850": {
+    "support": [
+      168540,
+      2158273
+    ],
+    "truth_file": "../truth/EMSR850_truth.npy",
+    "truth_sha256": "e00fc8be9cb6264b0ccc364190cad58f70f28dcb5f49ada97c418c7ad1a00490",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.13227033864023383,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.07729322416043669,
+          0.14887267117598196
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 168540,
+        "tn": 2158273,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0015673412622102055,
+        "parameter_delta_l2": 6.277802467346191,
+        "parameter_relative_l2": 0.16612775120452816,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "411c017ce9782743f06932ed309d09e472cc0bcdff785476f3feadaf03ef03ba"
+        ],
+        "score_file": "EMSR850_0_tent_lr5e4.npz",
+        "score_sha256": "ae5efa41863bd1c8074e32a1837c1042376bdaa253b5bd2e004a439845a35ffe",
+        "seconds": 24.019326427999886,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.3567621373070798,
+        "iou": 0.047126436781609195,
+        "miss": 0.9523199240536371,
+        "fpr": 0.0009174001620740286,
+        "matched_recall": [
+          0.26319568055061116,
+          0.38761124955500176
+        ],
+        "tp": 8036,
+        "fp": 1980,
+        "fn": 160504,
+        "tn": 2156293,
+        "fdp": 0.19768370607028754,
+        "predicted_flood_fraction": 0.004304600326712976,
+        "mean_scored_entropy": 0.027338957128508982,
+        "parameter_delta_l2": 2.7560980319976807,
+        "parameter_relative_l2": 0.07293386030168499,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "42530d1ab44a1fe2248c1e2efdd4fb52a83ccae3a698f15d01f909a90d173b1e"
+        ],
+        "score_file": "EMSR850_0_tent_lr1e4.npz",
+        "score_sha256": "852e31509bd01a1d4d9be41cf31ba03ce7f9c7c39f31c136d58c8fce0ea81763",
+        "seconds": 24.43054546899998,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.1681385519509619,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.09403109054230449,
+          0.17909695027886555
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 168540,
+        "tn": 2158273,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.002686236992015307,
+        "parameter_delta_l2": 7.985622406005859,
+        "parameter_relative_l2": 0.21130943668730653,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "fee5884a7d94cb8287c8e069ac697cadb4def226edf635691eadd08c0199afc2"
+        ],
+        "score_file": "EMSR850_1_tent_lr5e4.npz",
+        "score_sha256": "5a328afed75832575dbbdcaedfe74e015fdee57f57aee40a6c2284c60e868996",
+        "seconds": 23.82547574299997,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.41166595561548497,
+        "iou": 0.047729891275740864,
+        "miss": 0.9515782603536252,
+        "fpr": 0.001131923533306491,
+        "matched_recall": [
+          0.296689213243147,
+          0.45334045330485345
+        ],
+        "tp": 8161,
+        "fp": 2443,
+        "fn": 160379,
+        "tn": 2155830,
+        "fdp": 0.23038476046774803,
+        "predicted_flood_fraction": 0.004557306496052756,
+        "mean_scored_entropy": 0.04631276878258652,
+        "parameter_delta_l2": 3.1290628910064697,
+        "parameter_relative_l2": 0.0827988706754346,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0163a11664e099a755572371cd325ad87be5d63e536ddfa795e304a2a944e8b9"
+        ],
+        "score_file": "EMSR850_1_tent_lr1e4.npz",
+        "score_sha256": "85b15f95d192833aae5cd85461e6c58718338274cadbe68e9e8fdcc5ed855eec",
+        "seconds": 23.808678351000026,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.524724785234612,
+        "iou": 0.17124553960270855,
+        "miss": 0.819188323246707,
+        "fpr": 0.004362284104003525,
+        "matched_recall": [
+          0.457375103832918,
+          0.6169692654562715
+        ],
+        "tp": 30474,
+        "fp": 9415,
+        "fn": 138066,
+        "tn": 2148858,
+        "fdp": 0.23602998320338942,
+        "predicted_flood_fraction": 0.01714319113740554,
+        "mean_scored_entropy": 0.014458697006684318,
+        "parameter_delta_l2": 8.1376314163208,
+        "parameter_relative_l2": 0.21541151812709033,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b626712ca9c66f66533cdfe59566191d916838a9188e1450d55184fbe12bfed0"
+        ],
+        "score_file": "EMSR850_2_tent_lr5e4.npz",
+        "score_sha256": "987ba8a49e5431ab20236ebd127e65d196fe1289b590130cb6c5fd8ce7615c42",
+        "seconds": 24.092804842000078,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.5797884739735052,
+        "iou": 0.20677027890142644,
+        "miss": 0.769502788655512,
+        "fpr": 0.00896086824975339,
+        "matched_recall": [
+          0.4272991574700368,
+          0.7422273644238756
+        ],
+        "tp": 38848,
+        "fp": 19340,
+        "fn": 129692,
+        "tn": 2138933,
+        "fdp": 0.3323709355880938,
+        "predicted_flood_fraction": 0.02500759622711408,
+        "mean_scored_entropy": 0.05655515650288346,
+        "parameter_delta_l2": 2.9260947704315186,
+        "parameter_relative_l2": 0.07745675423664888,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9396a44c03523c3d189510a6bb20a5c8f04ae7902f55484c827c5f04af327e89"
+        ],
+        "score_file": "EMSR850_2_tent_lr1e4.npz",
+        "score_sha256": "29b7b29f688cfaa7bb745db6bf077de395a553db2f2117a5b29e663519a66b70",
+        "seconds": 23.996444971999836,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR851": {
+    "support": [
+      258569,
+      1378671
+    ],
+    "truth_file": "../truth/EMSR851_truth.npy",
+    "truth_sha256": "e279f0b5c3143a9bb88538707496d9ddec866423cf4165c8d9ebeb05c1e070d2",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.21731074341016565,
+        "iou": 0.007076908837072975,
+        "miss": 0.9929032482625527,
+        "fpr": 0.0005258687533138798,
+        "matched_recall": [
+          0.05185463067885168,
+          0.09801252276955087
+        ],
+        "tp": 1835,
+        "fp": 725,
+        "fn": 256734,
+        "tn": 1377946,
+        "fdp": 0.283203125,
+        "predicted_flood_fraction": 0.001563607046004251,
+        "mean_scored_entropy": 0.0023097532083269394,
+        "parameter_delta_l2": 6.583843231201172,
+        "parameter_relative_l2": 0.1742264233339232,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "8afaecadd26f23042189b9da9013d9fffe9e1741c7f3f6425d28bd46c4621abb"
+        ],
+        "score_file": "EMSR851_0_tent_lr5e4.npz",
+        "score_sha256": "6d7b36b798397c205d7931a5fef06feb0ec857a82e00fda03f1c28045e0a6b16",
+        "seconds": 23.457198099999914,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.49709389993284636,
+        "iou": 0.02802654985749536,
+        "miss": 0.9716671372051561,
+        "fpr": 0.0020498001336069303,
+        "matched_recall": [
+          0.23174471804431312,
+          0.39471088954979133
+        ],
+        "tp": 7326,
+        "fp": 2826,
+        "fn": 251243,
+        "tn": 1375845,
+        "fdp": 0.2783687943262411,
+        "predicted_flood_fraction": 0.006200679191810608,
+        "mean_scored_entropy": 0.03409973683224222,
+        "parameter_delta_l2": 2.7884624004364014,
+        "parameter_relative_l2": 0.07379030963659888,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "fdcdd8661ddc9d1f4d6910ea8aa73f9c05b8a1bb715a84c5d58d638c708d16cc"
+        ],
+        "score_file": "EMSR851_0_tent_lr1e4.npz",
+        "score_sha256": "9ba47f9bc414b6e0b4762fa191813cfca2f2c7ccf5ff233ed75efc9e94f8790b",
+        "seconds": 23.742076174999966,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.3056917406873681,
+        "iou": 0.0013958056234340684,
+        "miss": 0.9986038542903442,
+        "fpr": 4.5696181322447485e-05,
+        "matched_recall": [
+          0.05218336304816123,
+          0.14805719169738057
+        ],
+        "tp": 361,
+        "fp": 63,
+        "fn": 258208,
+        "tn": 1378608,
+        "fdp": 0.14858490566037735,
+        "predicted_flood_fraction": 0.0002589724169944541,
+        "mean_scored_entropy": 0.002844634177697185,
+        "parameter_delta_l2": 8.35758113861084,
+        "parameter_relative_l2": 0.22115192438101094,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3eed415cb6a1b1e8be250ef7004f8a9846e3d83c64eb4d0db809136ceae41d40"
+        ],
+        "score_file": "EMSR851_1_tent_lr5e4.npz",
+        "score_sha256": "5637d78cbc4f11e8ea539f00208e27ccd4470432e6478cd0ecb3593710310fb1",
+        "seconds": 23.336037099000123,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.563320339011077,
+        "iou": 0.12436273463165032,
+        "miss": 0.8716010039873303,
+        "fpr": 0.006087021486634593,
+        "matched_recall": [
+          0.29613372059295584,
+          0.4598579102676655
+        ],
+        "tp": 33200,
+        "fp": 8392,
+        "fn": 225369,
+        "tn": 1370279,
+        "fdp": 0.20176957107135987,
+        "predicted_flood_fraction": 0.025403728225550315,
+        "mean_scored_entropy": 0.07356360660657477,
+        "parameter_delta_l2": 3.046599864959717,
+        "parameter_relative_l2": 0.08061679710677139,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "65e3f0546ff328d4c0bd568281b241171e53bff9b95266c65f096121e17ce7cf"
+        ],
+        "score_file": "EMSR851_1_tent_lr1e4.npz",
+        "score_sha256": "fc0f84179f3417f72c4524ea3be7db756cd92c019a0ccba1ed694e346e7fd44d",
+        "seconds": 23.341808497000102,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.20499089222994432,
+        "iou": 0.0014416238946261828,
+        "miss": 0.9985574450146769,
+        "fpr": 0.00012113114731505922,
+        "matched_recall": [
+          0.04516396010349268,
+          0.08903232792794187
+        ],
+        "tp": 373,
+        "fp": 167,
+        "fn": 258196,
+        "tn": 1378504,
+        "fdp": 0.30925925925925923,
+        "predicted_flood_fraction": 0.0003298233612665217,
+        "mean_scored_entropy": 0.0030569605262818667,
+        "parameter_delta_l2": 7.89910364151001,
+        "parameter_relative_l2": 0.20909744128349939,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9535e8cd1dfb1f8f4ff5e645c9e58df63c0960be0f1d75a7763c900db41a0ae8"
+        ],
+        "score_file": "EMSR851_2_tent_lr5e4.npz",
+        "score_sha256": "72345f255bef5aa751080cedaeaacc9dda226162b812a5957daa42804e35bef3",
+        "seconds": 23.435348105000003,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.49887619703464314,
+        "iou": 0.051051573201892984,
+        "miss": 0.9477663602365326,
+        "fpr": 0.004342587898055446,
+        "matched_recall": [
+          0.22046726405717623,
+          0.39673742792059374
+        ],
+        "tp": 13506,
+        "fp": 5987,
+        "fn": 245063,
+        "tn": 1372684,
+        "fdp": 0.30713589493664395,
+        "predicted_flood_fraction": 0.011906012557719088,
+        "mean_scored_entropy": 0.05390545137581909,
+        "parameter_delta_l2": 3.0156121253967285,
+        "parameter_relative_l2": 0.07982637118601126,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "26de11f92ac725c14e87bf0e588d68a224ef7239b20186aa29cd025fb3c3bd94"
+        ],
+        "score_file": "EMSR851_2_tent_lr1e4.npz",
+        "score_sha256": "1955d499b44d801bf1d7969b2fa1a4ee8b2c8ca2b82ed1d44dfe66d6d4c9e3be",
+        "seconds": 23.44070707800006,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR853": {
+    "support": [
+      28110,
+      3043479
+    ],
+    "truth_file": "../truth/EMSR853_truth.npy",
+    "truth_sha256": "89c1059927e2e5a35d6b4d1de12fbb28d6cfa0f27b69052c9e246053ed8b707f",
+    "methods": {
+      "0:tent_lr5e4": {
+        "ap": 0.11329232294725237,
+        "iou": 0.1248695652173913,
+        "miss": 0.8212024190679473,
+        "fpr": 0.003988856174134929,
+        "matched_recall": [
+          0.3482034863038065,
+          0.43141230878690856
+        ],
+        "tp": 5026,
+        "fp": 12140,
+        "fn": 23084,
+        "tn": 3031339,
+        "fdp": 0.7072119305604101,
+        "predicted_flood_fraction": 0.005588638323681977,
+        "mean_scored_entropy": 0.0032499295428794527,
+        "parameter_delta_l2": 6.474009990692139,
+        "parameter_relative_l2": 0.17131993665356338,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "555bb9af5e64f5556d3af3bb18b65a3169079932705a51ec3047adac156c0ea5"
+        ],
+        "score_file": "EMSR853_0_tent_lr5e4.npz",
+        "score_sha256": "63d3aecc2d1c6ba50aaeb366fe356ce8e52ae9887f1ad72ee2315bafd9440a9c",
+        "seconds": 24.704611407000357,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.15540288143236197,
+        "iou": 0.17899660759813735,
+        "miss": 0.6977943792244753,
+        "fpr": 0.006357527027457722,
+        "matched_recall": [
+          0.49388118107435075,
+          0.5764496620419779
+        ],
+        "tp": 8495,
+        "fp": 19349,
+        "fn": 19615,
+        "tn": 3024130,
+        "fdp": 0.6949073408992961,
+        "predicted_flood_fraction": 0.009065014883176101,
+        "mean_scored_entropy": 0.02284644139238096,
+        "parameter_delta_l2": 2.725003719329834,
+        "parameter_relative_l2": 0.07211102010153075,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0917a08c2bb4c89c33aec2e24105b71a74089e0df2e7db1e24a551f700a72847"
+        ],
+        "score_file": "EMSR853_0_tent_lr1e4.npz",
+        "score_sha256": "4f97e957785066de9711792fe3726d06c114eb80113861389384c5688edb6c78",
+        "seconds": 24.975638563999837,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.126576644289748,
+        "iou": 0.1160035819368044,
+        "miss": 0.8387050871575952,
+        "fpr": 0.003606070552811437,
+        "matched_recall": [
+          0.39815012451085025,
+          0.4815012451085023
+        ],
+        "tp": 4534,
+        "fp": 10975,
+        "fn": 23576,
+        "tn": 3032504,
+        "fdp": 0.7076536204784318,
+        "predicted_flood_fraction": 0.005049178128974938,
+        "mean_scored_entropy": 0.005116463638667641,
+        "parameter_delta_l2": 7.950676441192627,
+        "parameter_relative_l2": 0.21038472327566002,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "8ff3af17919de842655b1250c518d56dcfeecc528a3d206cf1bb157d158ebd37"
+        ],
+        "score_file": "EMSR853_1_tent_lr5e4.npz",
+        "score_sha256": "87de32a9ca44e001272f3a2267f57f00d54d0159747d6525da593de0fc05ef4b",
+        "seconds": 24.470358208000107,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.1609228488458158,
+        "iou": 0.1771776459569154,
+        "miss": 0.6769832799715404,
+        "fpr": 0.0076024838679682035,
+        "matched_recall": [
+          0.5020633226609748,
+          0.6419779437922447
+        ],
+        "tp": 9080,
+        "fp": 23138,
+        "fn": 19030,
+        "tn": 3020341,
+        "fdp": 0.7181699670991372,
+        "predicted_flood_fraction": 0.010489033526295348,
+        "mean_scored_entropy": 0.038185132988976,
+        "parameter_delta_l2": 3.075723648071289,
+        "parameter_relative_l2": 0.08138744839612877,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c42ea75d42b5b7f4ecb7991d94812a8c1f8b7aee6dbd42949154e26f94f9a9fd"
+        ],
+        "score_file": "EMSR853_1_tent_lr1e4.npz",
+        "score_sha256": "56f2e7305ac444b2e504989116bc195e5fcf7b62f88e7c25fbdfbe4c532bec2d",
+        "seconds": 24.588935472999765,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.11856464208896123,
+        "iou": 0.13027776431237578,
+        "miss": 0.8087869085734614,
+        "fpr": 0.004320056093700663,
+        "matched_recall": [
+          0.3845250800426894,
+          0.46438989683386694
+        ],
+        "tp": 5375,
+        "fp": 13148,
+        "fn": 22735,
+        "tn": 3030331,
+        "fdp": 0.7098202235059116,
+        "predicted_flood_fraction": 0.0060304292013026485,
+        "mean_scored_entropy": 0.0049804798324281935,
+        "parameter_delta_l2": 7.777127265930176,
+        "parameter_relative_l2": 0.20586860049493838,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "725c503b6d62db2001ca76205650b5f3ddac259623a92051240ba4da86f44481"
+        ],
+        "score_file": "EMSR853_2_tent_lr5e4.npz",
+        "score_sha256": "469652d65d187fe53f3f5d9fd0876fcf12b4582835cd9ab33cf02e30b1ccc0dc",
+        "seconds": 24.77850030599984,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.17315630772777577,
+        "iou": 0.19139713237745914,
+        "miss": 0.632443970117396,
+        "fpr": 0.0085007979355205,
+        "matched_recall": [
+          0.5334044823906083,
+          0.6745286374955531
+        ],
+        "tp": 10332,
+        "fp": 25872,
+        "fn": 17778,
+        "tn": 3017607,
+        "fdp": 0.7146171693735499,
+        "predicted_flood_fraction": 0.01178673318598289,
+        "mean_scored_entropy": 0.0398228865028078,
+        "parameter_delta_l2": 3.026805877685547,
+        "parameter_relative_l2": 0.08012268138374729,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "19134193de9c4d918a3637ab6e6039e9350061892e1a3391bd61c38d968f31a5"
+        ],
+        "score_file": "EMSR853_2_tent_lr1e4.npz",
+        "score_sha256": "bd6f32a72d194bf2ba4f179576020d83ea5abf8b61695b7e09e3963f634c9abd",
+        "seconds": 24.56611747700026,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  }
+}

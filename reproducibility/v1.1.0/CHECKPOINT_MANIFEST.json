@@ -1,0 +1,56 @@
+[
+  {
+    "path": "checkpoints/resnet50/seed0.pt",
+    "sha256": "f40b89ae719cb62e8eea9be31cf1804a7aad6a56c40fae8146547f5ae3e5e1ef",
+    "download_url": "https://github.com/Mahim25800/Research-Flood/blob/e233cddf7ba7a9518bf1d5ecc7d410124f93f311/checkpoints/resnet50/seed0.pt",
+    "reason": "Checkpoint redistribution terms not independently confirmed; binary intentionally excluded."
+  },
+  {
+    "path": "checkpoints/resnet50/seed1.pt",
+    "sha256": "33bcca905c2d8823f05890b7adc3658f2d811b111fd7700c27c6bcbe2c8fec76",
+    "download_url": "https://github.com/Mahim25800/Research-Flood/blob/e233cddf7ba7a9518bf1d5ecc7d410124f93f311/checkpoints/resnet50/seed1.pt",
+    "reason": "Checkpoint redistribution terms not independently confirmed; binary intentionally excluded."
+  },
+  {
+    "path": "checkpoints/resnet50/seed2.pt",
+    "sha256": "3c3dea77bbf41385e66d8ce3ad2f2c1ac1376571c9c22405383449f31896c452",
+    "download_url": "https://github.com/Mahim25800/Research-Flood/blob/e233cddf7ba7a9518bf1d5ecc7d410124f93f311/checkpoints/resnet50/seed2.pt",
+    "reason": "Checkpoint redistribution terms not independently confirmed; binary intentionally excluded."
+  },
+  {
+    "path": "checkpoints/stanet/seed0.pt",
+    "sha256": "e505897383e0f46556660db055699a8cd6178bad31921df53654fea63c938df8",
+    "download_url": "https://github.com/Mahim25800/Research-Flood/blob/e233cddf7ba7a9518bf1d5ecc7d410124f93f311/checkpoints/stanet/seed0.pt",
+    "reason": "Checkpoint redistribution terms not independently confirmed; binary intentionally excluded."
+  },
+  {
+    "path": "checkpoints/stanet/seed1.pt",
+    "sha256": "5237a7ecff48576503b05977a59a8f5c15361a7691a24aa8316e8028ac08faa1",
+    "download_url": "https://github.com/Mahim25800/Research-Flood/blob/e233cddf7ba7a9518bf1d5ecc7d410124f93f311/checkpoints/stanet/seed1.pt",
+    "reason": "Checkpoint redistribution terms not independently confirmed; binary intentionally excluded."
+  },
+  {
+    "path": "checkpoints/stanet/seed2.pt",
+    "sha256": "c5ca3fb1bd3c14a159d7e17de51fb61ebc29ae55940dbfd47f0f3514964c3d14",
+    "download_url": "https://github.com/Mahim25800/Research-Flood/blob/e233cddf7ba7a9518bf1d5ecc7d410124f93f311/checkpoints/stanet/seed2.pt",
+    "reason": "Checkpoint redistribution terms not independently confirmed; binary intentionally excluded."
+  },
+  {
+    "path": "checkpoints/unet/seed0.pt",
+    "sha256": "a50e379185be0a3bf4b23e290b573abd403a2ae2fbed2a61f09c9ab4d827bc9f",
+    "download_url": "https://github.com/Mahim25800/Research-Flood/blob/e233cddf7ba7a9518bf1d5ecc7d410124f93f311/checkpoints/unet/seed0.pt",
+    "reason": "Checkpoint redistribution terms not independently confirmed; binary intentionally excluded."
+  },
+  {
+    "path": "checkpoints/unet/seed1.pt",
+    "sha256": "c29837164d0ca5e24f6dd739620d5c3fd6c0709bd0a408113c452cbaced6b3df",
+    "download_url": "https://github.com/Mahim25800/Research-Flood/blob/e233cddf7ba7a9518bf1d5ecc7d410124f93f311/checkpoints/unet/seed1.pt",
+    "reason": "Checkpoint redistribution terms not independently confirmed; binary intentionally excluded."
+  },
+  {
+    "path": "checkpoints/unet/seed2.pt",
+    "sha256": "42ea4f7bd8208b1650810064cefa2d3e7b22b6b313b01c89077c39eb03b59b6f",
+    "download_url": "https://github.com/Mahim25800/Research-Flood/blob/e233cddf7ba7a9518bf1d5ecc7d410124f93f311/checkpoints/unet/seed2.pt",
+    "reason": "Checkpoint redistribution terms not independently confirmed; binary intentionally excluded."
+  }
+]

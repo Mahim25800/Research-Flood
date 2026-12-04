@@ -1,0 +1,7 @@
+{
+  "protocol_sha256": "227f1f0ad1d3c5a6473fcdbfba3c784f1543ab311a5111c6863dcc629902dd64",
+  "runner_sha256": "6a118ff1d941f166c6435a10f99fca47d84b8e36aa62b100f13dc504a7b020fe",
+  "dataset_sha256": "017148639a35803b590d220e2fc0855df60027e07b1a676d6687e06f0f662430",
+  "events": 8,
+  "expected_rows": 216
+}

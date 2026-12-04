@@ -1,0 +1,8 @@
+{
+  "parent_runner_sha256": "051c42fd31c9e4c3ae5393c18064d9104c363d6506fa52157d0f111158e18d31",
+  "parent_protocol_sha256": "b112a79a68e06d44d5f4c870daabe98139a4cbbfc1ac3c119b5bfe64514baf28",
+  "runner_sha256": "662f2cc3f13ab3df564b6795e1d0492dcda5773e4b26a7e819581db829cc2814",
+  "protocol_sha256": "703726ad72a901e7e9084d11894c6771033cd5f510832aa3c8e2a09e98946abd",
+  "events": 9,
+  "expected_rows": 162
+}

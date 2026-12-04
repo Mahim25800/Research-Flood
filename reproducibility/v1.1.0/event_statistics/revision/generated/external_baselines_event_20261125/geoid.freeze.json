@@ -1,0 +1,7 @@
+{
+  "kernel": "mostofaseum/px1-geoid-event-stat-tta-baselines",
+  "protocol_sha256": "b112a79a68e06d44d5f4c870daabe98139a4cbbfc1ac3c119b5bfe64514baf28",
+  "runner_sha256": "051c42fd31c9e4c3ae5393c18064d9104c363d6506fa52157d0f111158e18d31",
+  "events": 9,
+  "rows": 108
+}

@@ -1,0 +1,4402 @@
+{
+  "1111009": {
+    "support": [
+      216241,
+      943364
+    ],
+    "truth_sha256": "c88735604378b98cb4fe8f1252fe2e70d68ba9049f1cbf8316dac3135092ab33",
+    "truth_file": "../truth/1111009_truth.npy",
+    "methods": {
+      "0:tent_original": {
+        "ap": 0.5414811072519141,
+        "iou": 0.3418862193346974,
+        "miss": 0.625237582142147,
+        "fpr": 0.022042392968143792,
+        "matched_recall": [
+          0.36111098265361335,
+          0.4218857663440328
+        ],
+        "tp": 81039,
+        "fp": 20794,
+        "fn": 135202,
+        "tn": 922570,
+        "fdp": 0.20419706774817595,
+        "predicted_flood_fraction": 0.08781697215862298,
+        "mean_scored_entropy": 0.003159404164307464,
+        "parameter_delta_l2": 10.485934257507324,
+        "parameter_relative_l2": 0.27748637943598936,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "950b5151ac58717ce99f285099e79cff5fdb175246c83ca78bc79595722e871b"
+        ],
+        "score_file": "1111009_0_tent_original.npz",
+        "score_sha256": "22e0cee34fac9edd99cfc4f2cf3749d42138c4cae70b93b4fecd2cc1b7b48e46",
+        "seconds": 19.820323312,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr5e4": {
+        "ap": 0.5498908633862187,
+        "iou": 0.3703231204463461,
+        "miss": 0.5865446423203741,
+        "fpr": 0.02669807200613973,
+        "matched_recall": [
+          0.3209798326866783,
+          0.4803483150743846
+        ],
+        "tp": 89406,
+        "fp": 25186,
+        "fn": 126835,
+        "tn": 918178,
+        "fdp": 0.21978846690868473,
+        "predicted_flood_fraction": 0.09881985676156967,
+        "mean_scored_entropy": 0.007685982763092039,
+        "parameter_delta_l2": 7.787411689758301,
+        "parameter_relative_l2": 0.2060761227280679,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "41dca4b14cca4f6320fa416052290f5c416e224b57b5a6933d01e3dd7612fa31"
+        ],
+        "score_file": "1111009_0_tent_lr5e4.npz",
+        "score_sha256": "da5a65009bc6f1f8d06beb71efc16c7e7aba2362b3ddf61446e191aa7bbf43f8",
+        "seconds": 19.886084854000046,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.7249744138125082,
+        "iou": 0.635285104676805,
+        "miss": 0.1793508169126114,
+        "fpr": 0.06688298472275812,
+        "matched_recall": [
+          0.2960578243718814,
+          0.7682123186629732
+        ],
+        "tp": 177458,
+        "fp": 63095,
+        "fn": 38783,
+        "tn": 880269,
+        "fdp": 0.26229147007104464,
+        "predicted_flood_fraction": 0.2074439140914363,
+        "mean_scored_entropy": 0.08416049486164894,
+        "parameter_delta_l2": 2.758269786834717,
+        "parameter_relative_l2": 0.07299133084955918,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cccb0b8c3bb9430fab93e3d0e6f5c1416960ee597d9a0bcf2f4e44f9255b8b92"
+        ],
+        "score_file": "1111009_0_tent_lr1e4.npz",
+        "score_sha256": "59c4a0761eb142251cac7b271c49fa4474b3bf1b5de442652a54bba8c7708533",
+        "seconds": 20.17835157999997,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_original": {
+        "ap": 0.46318636323844836,
+        "iou": 0.3722970478556822,
+        "miss": 0.5849399512580871,
+        "fpr": 0.026329179404768466,
+        "matched_recall": [
+          0.3209695795762268,
+          0.4499840455787755
+        ],
+        "tp": 89753,
+        "fp": 24838,
+        "fn": 126488,
+        "tn": 918526,
+        "fdp": 0.2167534972205496,
+        "predicted_flood_fraction": 0.09881899439895482,
+        "mean_scored_entropy": 0.003222587818796699,
+        "parameter_delta_l2": 12.033327102661133,
+        "parameter_relative_l2": 0.3184167047048276,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "396fdd1d0fdeec180765666b3f4357c7bcc5e91919c1e46b9e4955ccfd0490ab"
+        ],
+        "score_file": "1111009_1_tent_original.npz",
+        "score_sha256": "e928f93fb88ed4afdfb558c3dc2bfa42f9d9ac8cfd71e8f705a8e55ab55efff7",
+        "seconds": 20.03474156300001,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.5211489455113035,
+        "iou": 0.3800550365943621,
+        "miss": 0.5759129859739828,
+        "fpr": 0.026557087190098413,
+        "matched_recall": [
+          0.33945588486919687,
+          0.5083171091513635
+        ],
+        "tp": 91705,
+        "fp": 25053,
+        "fn": 124536,
+        "tn": 918311,
+        "fdp": 0.21457202076089005,
+        "predicted_flood_fraction": 0.1006877341853476,
+        "mean_scored_entropy": 0.008400029289684283,
+        "parameter_delta_l2": 8.795324325561523,
+        "parameter_relative_l2": 0.232735150026477,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3960756b0c4c983c7456420f442cf03692efbd375cd6fd158296ffad73e526ac"
+        ],
+        "score_file": "1111009_1_tent_lr5e4.npz",
+        "score_sha256": "10dc6a31a5423f788ea4fe017c1b3cd690ef3427e699af42b5896a4b6b14c18b",
+        "seconds": 19.759911718000012,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.6868003275007933,
+        "iou": 0.544824658489622,
+        "miss": 0.33527869367973695,
+        "fpr": 0.05044394316509852,
+        "matched_recall": [
+          0.33151567001632437,
+          0.6629131385814901
+        ],
+        "tp": 143740,
+        "fp": 47587,
+        "fn": 72501,
+        "tn": 895777,
+        "fdp": 0.24872077647169505,
+        "predicted_flood_fraction": 0.16499325201253875,
+        "mean_scored_entropy": 0.08769153709874093,
+        "parameter_delta_l2": 2.9286491870880127,
+        "parameter_relative_l2": 0.07749567641876956,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ffaf06cc2d7767fc7585df1144dd3eaef87e3fefbee12531cb1f230e242fc93d"
+        ],
+        "score_file": "1111009_1_tent_lr1e4.npz",
+        "score_sha256": "03925cf687f5aa8c03ad8fc1cdb59f0246c20339da95b9c18cafb4c40fd0b7f4",
+        "seconds": 19.775543549999952,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_original": {
+        "ap": 0.5597638522347871,
+        "iou": 0.3811805472082102,
+        "miss": 0.5747152482646677,
+        "fpr": 0.026522105995140793,
+        "matched_recall": [
+          0.313162998691275,
+          0.5488552124712704
+        ],
+        "tp": 91964,
+        "fp": 25020,
+        "fn": 124277,
+        "tn": 918344,
+        "fdp": 0.21387540176434383,
+        "predicted_flood_fraction": 0.10088262813630504,
+        "mean_scored_entropy": 0.005923359633064506,
+        "parameter_delta_l2": 11.366890907287598,
+        "parameter_relative_l2": 0.30089335599705586,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "00d1ee278521f952086e2fd831eafaf5e177cabfebe162a2558d2638beaf7fe2"
+        ],
+        "score_file": "1111009_2_tent_original.npz",
+        "score_sha256": "8766a824225d87f99d13860021dfe37b21a3e3f6d4de7a019c3c0f29249fe5cf",
+        "seconds": 19.79041609899997,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.5954213178121207,
+        "iou": 0.39698212546831935,
+        "miss": 0.5550751245138525,
+        "fpr": 0.027682845646007266,
+        "matched_recall": [
+          0.22268801938577792,
+          0.5968017166032343
+        ],
+        "tp": 96211,
+        "fp": 26115,
+        "fn": 120030,
+        "tn": 917249,
+        "fdp": 0.21348691202197406,
+        "predicted_flood_fraction": 0.10548936922486536,
+        "mean_scored_entropy": 0.016115685402179766,
+        "parameter_delta_l2": 8.247464179992676,
+        "parameter_relative_l2": 0.2183189049516154,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d947d1eaae04bb62e5b1689c12035f88a081e488565885f5198e6d117399ad23"
+        ],
+        "score_file": "1111009_2_tent_lr5e4.npz",
+        "score_sha256": "77b7ed5c370d07b868e604dadd62fdde5095d1f68e34ba7548a053daa42b317a",
+        "seconds": 19.75186931999997,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.6924366992867248,
+        "iou": 0.5697290901296981,
+        "miss": 0.2563019963836645,
+        "fpr": 0.0699941910015646,
+        "matched_recall": [
+          0.19883037906779938,
+          0.6647120573804227
+        ],
+        "tp": 160818,
+        "fp": 66030,
+        "fn": 55423,
+        "tn": 877334,
+        "fdp": 0.2910759627592044,
+        "predicted_flood_fraction": 0.1956252344548359,
+        "mean_scored_entropy": 0.10340274818762722,
+        "parameter_delta_l2": 2.632401704788208,
+        "parameter_relative_l2": 0.06968239510227707,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "14680906f417f50c170bfdd0cd37c8653798aa4a4930836cb1bf9f8d449cc012"
+        ],
+        "score_file": "1111009_2_tent_lr1e4.npz",
+        "score_sha256": "290ed50961b0c6752d1a61d1cda74587e806cb35c862433747b000815bcbe9da",
+        "seconds": 19.707664421999993,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "492": {
+    "support": [
+      68011,
+      756750
+    ],
+    "truth_sha256": "e4da585d38c137b36f9bdeebe4706b2b24401632c76ff802ef337ef381a26aff",
+    "truth_file": "../truth/492_truth.npy",
+    "methods": {
+      "0:tent_original": {
+        "ap": 0.818243754569858,
+        "iou": 0.5308898683574702,
+        "miss": 0.4669244681007484,
+        "fpr": 0.000370003303600925,
+        "matched_recall": [
+          0.7318816073870403,
+          0.7911220243784094
+        ],
+        "tp": 36255,
+        "fp": 280,
+        "fn": 31756,
+        "tn": 756470,
+        "fdp": 0.0076638839469002325,
+        "predicted_flood_fraction": 0.04429768138891146,
+        "mean_scored_entropy": 0.005674546596318093,
+        "parameter_delta_l2": 10.445805549621582,
+        "parameter_relative_l2": 0.2764244645327287,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f9cf62eb4531ca363fb5b500a21b342ba865e7ac7e73da8623d674a6ec806eb3"
+        ],
+        "score_file": "492_0_tent_original.npz",
+        "score_sha256": "96ef5c253e3c4438af5c1a4ef0597f7f068b7d0c85b7b66bdfc646e7759522e0",
+        "seconds": 19.44606933099999,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr5e4": {
+        "ap": 0.9507228387821406,
+        "iou": 0.7617812364894077,
+        "miss": 0.17095763920542265,
+        "fpr": 0.007935249421869838,
+        "matched_recall": [
+          0.9171310523297702,
+          0.9836644072282424
+        ],
+        "tp": 56384,
+        "fp": 6005,
+        "fn": 11627,
+        "tn": 750745,
+        "fdp": 0.0962509416724102,
+        "predicted_flood_fraction": 0.0756449444142,
+        "mean_scored_entropy": 0.01516847509778,
+        "parameter_delta_l2": 7.284195899963379,
+        "parameter_relative_l2": 0.19275966239595743,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "36db4edc9835ceb1080ecf32fac567d0726367f5d6633498e28c248d1d41aa1a"
+        ],
+        "score_file": "492_0_tent_lr5e4.npz",
+        "score_sha256": "130c1f1439ac358235e74d72de10d669ae6929e3b7892c1b07e5c315be139abe",
+        "seconds": 19.40002888800001,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.9716098391750493,
+        "iou": 0.7819993995797058,
+        "miss": 0.04249312611195248,
+        "fpr": 0.020170465807730426,
+        "matched_recall": [
+          0.9571392862919234,
+          0.9874873182279337
+        ],
+        "tp": 65121,
+        "fp": 15264,
+        "fn": 2890,
+        "tn": 741486,
+        "fdp": 0.18988617279343162,
+        "predicted_flood_fraction": 0.09746459883529895,
+        "mean_scored_entropy": 0.04995714520114159,
+        "parameter_delta_l2": 2.678701639175415,
+        "parameter_relative_l2": 0.07088574095454334,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "42a0c62e2ad0ffdf18c7a957bfb4b7598a807462a3ef6ee2cfdc9c65eee4a0e7"
+        ],
+        "score_file": "492_0_tent_lr1e4.npz",
+        "score_sha256": "e93e55df8a04cc6f79bd87fb51e4b0ce3363ea2757362de8861dbc7f3d7959fb",
+        "seconds": 19.354747344999964,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_original": {
+        "ap": 0.8722222389658288,
+        "iou": 0.6358240578153797,
+        "miss": 0.35578068253664846,
+        "fpr": 0.0011866534522629666,
+        "matched_recall": [
+          0.8227492611489318,
+          0.861037185161224
+        ],
+        "tp": 43814,
+        "fp": 898,
+        "fn": 24197,
+        "tn": 755852,
+        "fdp": 0.02008409375559134,
+        "predicted_flood_fraction": 0.05421206870838946,
+        "mean_scored_entropy": 0.007276864222025138,
+        "parameter_delta_l2": 11.994219779968262,
+        "parameter_relative_l2": 0.3173818766215007,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f92f290237410071f1cac7d25f640ff4370b5befea9c8aa35aa34db6712b987d"
+        ],
+        "score_file": "492_1_tent_original.npz",
+        "score_sha256": "693c2e807b666a5ad80018935abc011be74adc1651fb885d7d4814f9ee951582",
+        "seconds": 19.370897583999977,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.9559925427300029,
+        "iou": 0.7825883548093888,
+        "miss": 0.13915396038876063,
+        "fpr": 0.008987115956392467,
+        "matched_recall": [
+          0.9282321977327197,
+          0.9816500272014821
+        ],
+        "tp": 58547,
+        "fp": 6801,
+        "fn": 9464,
+        "tn": 749949,
+        "fdp": 0.10407357531982617,
+        "predicted_flood_fraction": 0.07923265042842714,
+        "mean_scored_entropy": 0.019215728224243205,
+        "parameter_delta_l2": 8.346044540405273,
+        "parameter_relative_l2": 0.22084665173673057,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d1a6629cf13c708d26c4da0d138d498256c2580d6a415a806919209a96e62b79"
+        ],
+        "score_file": "492_1_tent_lr5e4.npz",
+        "score_sha256": "d6fbe6d33722346890946a4e962fe4026852dc039b825010638d645303059ee0",
+        "seconds": 19.326506759999972,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.9758079514786785,
+        "iou": 0.7507092398982763,
+        "miss": 0.02340797812118628,
+        "fpr": 0.027041955731747606,
+        "matched_recall": [
+          0.9670641513872756,
+          0.9902809839584773
+        ],
+        "tp": 66419,
+        "fp": 20464,
+        "fn": 1592,
+        "tn": 736286,
+        "fdp": 0.23553514496506797,
+        "predicted_flood_fraction": 0.1053432448915504,
+        "mean_scored_entropy": 0.06710183829135913,
+        "parameter_delta_l2": 2.8267080783843994,
+        "parameter_relative_l2": 0.07479818871396157,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5c3fc429cc172fcf0a3520a1585cc3570e504250802c679dbbb20ee2e151db85"
+        ],
+        "score_file": "492_1_tent_lr1e4.npz",
+        "score_sha256": "4239e6b4cd6a551cc266b4b9afc51b32ae402e0b4ac98e3be1bbbf8eaf67bd45",
+        "seconds": 19.309821262000014,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_original": {
+        "ap": 0.7873723672834168,
+        "iou": 0.5035153503632529,
+        "miss": 0.49455235182544,
+        "fpr": 0.0003448959365708622,
+        "matched_recall": [
+          0.7113555160194674,
+          0.7499522136125039
+        ],
+        "tp": 34376,
+        "fp": 261,
+        "fn": 33635,
+        "tn": 756489,
+        "fdp": 0.007535294627132835,
+        "predicted_flood_fraction": 0.04199640865656839,
+        "mean_scored_entropy": 0.006656734200911427,
+        "parameter_delta_l2": 11.780458450317383,
+        "parameter_relative_l2": 0.31184091650138934,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "778d01858c2d518d4413303b69ef067f1fa169dc1ab287654609e4937276c1a1"
+        ],
+        "score_file": "492_2_tent_original.npz",
+        "score_sha256": "ee304301df825763e1fadc2e90d3c26c7d30991743dd892dda23d1defcebf06c",
+        "seconds": 19.296472374000018,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.941631837518067,
+        "iou": 0.7311393510872087,
+        "miss": 0.21242152004822748,
+        "fpr": 0.006937561942517344,
+        "matched_recall": [
+          0.8921792063048625,
+          0.9750775609827822
+        ],
+        "tp": 53564,
+        "fp": 5250,
+        "fn": 14447,
+        "tn": 751500,
+        "fdp": 0.0892644608426565,
+        "predicted_flood_fraction": 0.0713103553635538,
+        "mean_scored_entropy": 0.018025240108677048,
+        "parameter_delta_l2": 8.179235458374023,
+        "parameter_relative_l2": 0.21651282013997505,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e5960cba39821e994620197e05a9afe43cb28cd891cc7461753e67b626aac3f8"
+        ],
+        "score_file": "492_2_tent_lr5e4.npz",
+        "score_sha256": "f9d48b54f98a734d1fcf65730ee67767a0fe306ae5589467c5a1d823af95d047",
+        "seconds": 19.309127969000087,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.9655565381397279,
+        "iou": 0.7577970808958222,
+        "miss": 0.05719662995691873,
+        "fpr": 0.021941195903534855,
+        "matched_recall": [
+          0.9371719280704592,
+          0.983870256282072
+        ],
+        "tp": 64121,
+        "fp": 16604,
+        "fn": 3890,
+        "tn": 740146,
+        "fdp": 0.20568597088882007,
+        "predicted_flood_fraction": 0.09787683947228348,
+        "mean_scored_entropy": 0.06513673005066621,
+        "parameter_delta_l2": 2.770587921142578,
+        "parameter_relative_l2": 0.07334032713756598,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "372f4c684560b6410b82748b6b155c6b139e99840614fb2633af4d7e50281012"
+        ],
+        "score_file": "492_2_tent_lr1e4.npz",
+        "score_sha256": "7c77cdc434d35ed82f91091bc0e7563c509f8d380827213e68be88e348b38d26",
+        "seconds": 19.330144280000013,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "497": {
+    "support": [
+      48317,
+      704433
+    ],
+    "truth_sha256": "ffbc770f5148620068fabdd57193aaa2014a2b455b536a8ca25c5428dab63cdd",
+    "truth_file": "../truth/497_truth.npy",
+    "methods": {
+      "0:tent_original": {
+        "ap": 0.9662266594324578,
+        "iou": 0.7911817107081606,
+        "miss": 0.01657801601920649,
+        "fpr": 0.016665885896884444,
+        "matched_recall": [
+          0.9883270898441542,
+          0.9988616842933129
+        ],
+        "tp": 47516,
+        "fp": 11740,
+        "fn": 801,
+        "tn": 692693,
+        "fdp": 0.19812339678682328,
+        "predicted_flood_fraction": 0.07871936233809365,
+        "mean_scored_entropy": 0.007637255190859011,
+        "parameter_delta_l2": 10.220112800598145,
+        "parameter_relative_l2": 0.2704520197077354,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "abe78d34810fa9fc07a1af210d91519ef9ff5ed24a5e4c8daf11bbc7a5e641f8"
+        ],
+        "score_file": "497_0_tent_original.npz",
+        "score_sha256": "fc1582e2b97c5947094f1ef77c40da4d6e0c7d91a67e412d3189bc97841738b1",
+        "seconds": 19.231929650999973,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr5e4": {
+        "ap": 0.9744686875491091,
+        "iou": 0.7544996853366898,
+        "miss": 0.007471490365709791,
+        "fpr": 0.021638679618927563,
+        "matched_recall": [
+          0.9913901939276031,
+          0.9998758201047251
+        ],
+        "tp": 47956,
+        "fp": 15243,
+        "fn": 361,
+        "tn": 689190,
+        "fdp": 0.24119052516653744,
+        "predicted_flood_fraction": 0.08395748920624377,
+        "mean_scored_entropy": 0.014900276559974383,
+        "parameter_delta_l2": 7.189939498901367,
+        "parameter_relative_l2": 0.19026538131169077,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b1bd08f722c7fb199c1078b777ff16b76992d94cca3864f98163af94558a41e3"
+        ],
+        "score_file": "497_0_tent_lr5e4.npz",
+        "score_sha256": "976a7600754a038b3bacfcd8a75906f40e2dbe6b98e7268aa7b8c4cb488caf90",
+        "seconds": 19.191048654000042,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.9781655047535848,
+        "iou": 0.5786660274465153,
+        "miss": 0.0007450793716497299,
+        "fpr": 0.04985286038558671,
+        "matched_recall": [
+          0.9894240122524164,
+          0.9992756172775628
+        ],
+        "tp": 48281,
+        "fp": 35118,
+        "fn": 36,
+        "tn": 669315,
+        "fdp": 0.4210841856616986,
+        "predicted_flood_fraction": 0.11079242776486217,
+        "mean_scored_entropy": 0.06700377505630828,
+        "parameter_delta_l2": 2.627798080444336,
+        "parameter_relative_l2": 0.06953869415205345,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "82f4c75fe7eaf1790bf5184da193f6b439ccdf3953bc536f5dbcd4d6ecfcb63b"
+        ],
+        "score_file": "497_0_tent_lr1e4.npz",
+        "score_sha256": "c2b67db88e69ef2a12e814d8427e6f6a99c5f5d48bc203a96801d725e22f1624",
+        "seconds": 19.205143030000045,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_original": {
+        "ap": 0.9690449296460724,
+        "iou": 0.7763172952735953,
+        "miss": 0.01721961214479376,
+        "fpr": 0.01824162127555069,
+        "matched_recall": [
+          0.9859262785355051,
+          0.9991307407330753
+        ],
+        "tp": 47485,
+        "fp": 12850,
+        "fn": 832,
+        "tn": 691583,
+        "fdp": 0.21297754205684927,
+        "predicted_flood_fraction": 0.08015277316506145,
+        "mean_scored_entropy": 0.008621845122700216,
+        "parameter_delta_l2": 11.905187606811523,
+        "parameter_relative_l2": 0.3150259753028198,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "95210cc27e4189b0dd843fa754dcc7bd0c10dc6ffd1689502cd40fd0ab73d061"
+        ],
+        "score_file": "497_1_tent_original.npz",
+        "score_sha256": "48a6e95ee97c924b6cb5123dac88808e6be2ac88de607abb7e788d72e1fd7492",
+        "seconds": 19.193981265000048,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.973451837583503,
+        "iou": 0.7276550680786686,
+        "miss": 0.004532566177535857,
+        "fpr": 0.025244416431371045,
+        "matched_recall": [
+          0.9913074073307532,
+          0.99991721340315
+        ],
+        "tp": 48098,
+        "fp": 17783,
+        "fn": 219,
+        "tn": 686650,
+        "fdp": 0.269926078839119,
+        "predicted_flood_fraction": 0.08752042510793756,
+        "mean_scored_entropy": 0.01966877736706631,
+        "parameter_delta_l2": 8.399703979492188,
+        "parameter_relative_l2": 0.22226654680187727,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "16a2dfefa3b244efcb792dda286e86edcc40895b77b63732adcbb3f1e3ca73e0"
+        ],
+        "score_file": "497_1_tent_lr5e4.npz",
+        "score_sha256": "04732c83dec32846c6ce4c05eef77764c2a646b743109c4f951de188c52ab77a",
+        "seconds": 19.257700067999963,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.9738539371906655,
+        "iou": 0.5508525805531793,
+        "miss": 0.00043462963346234244,
+        "fpr": 0.055871885615807325,
+        "matched_recall": [
+          0.9893412256555664,
+          0.9993377072252002
+        ],
+        "tp": 48296,
+        "fp": 39358,
+        "fn": 21,
+        "tn": 665075,
+        "fdp": 0.44901544709882035,
+        "predicted_flood_fraction": 0.1164450348721355,
+        "mean_scored_entropy": 0.0864647854053954,
+        "parameter_delta_l2": 2.738215446472168,
+        "parameter_relative_l2": 0.0724565643233208,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e763696f6af8eab38e9ac446d3b8cb7a2e85f2552b79a53f573e2ded9ee00664"
+        ],
+        "score_file": "497_1_tent_lr1e4.npz",
+        "score_sha256": "a20f4581e52a84c75e734924064a9de90cb65ce00db673d3467e734270e36f72",
+        "seconds": 19.305657707000023,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_original": {
+        "ap": 0.9687201355321104,
+        "iou": 0.7953819782879037,
+        "miss": 0.020427592772730097,
+        "fpr": 0.015883696533240208,
+        "matched_recall": [
+          0.9873129540327421,
+          0.9980545149740258
+        ],
+        "tp": 47330,
+        "fp": 11189,
+        "fn": 987,
+        "tn": 693244,
+        "fdp": 0.19120285719168134,
+        "predicted_flood_fraction": 0.07774028561939555,
+        "mean_scored_entropy": 0.008106155379807993,
+        "parameter_delta_l2": 11.301907539367676,
+        "parameter_relative_l2": 0.2991731790536068,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "903428fb886fc9beb9b69343c30889611cf95f34b423238d001f02946afe58d3"
+        ],
+        "score_file": "497_2_tent_original.npz",
+        "score_sha256": "52f0b7433c402c874d9f43eda161af39078a88acd0d7e879371142de46126906",
+        "seconds": 19.20614958400006,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.9721846899605101,
+        "iou": 0.7594781834938189,
+        "miss": 0.010762257590496099,
+        "fpr": 0.02075002164861669,
+        "matched_recall": [
+          0.9880787300536044,
+          0.9992756172775628
+        ],
+        "tp": 47797,
+        "fp": 14617,
+        "fn": 520,
+        "tn": 689816,
+        "fdp": 0.23419425128977472,
+        "predicted_flood_fraction": 0.08291464629691132,
+        "mean_scored_entropy": 0.017697292096511653,
+        "parameter_delta_l2": 7.91654634475708,
+        "parameter_relative_l2": 0.20955916767468935,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "919a5c289be3797654b0e138751257e5246cd5657376e95375dd0516ec5bec80"
+        ],
+        "score_file": "497_2_tent_lr5e4.npz",
+        "score_sha256": "8e2135c1cd7951013ea5ecc14b1c229cda57f532ae7316e783ba24f4dfceddbd",
+        "seconds": 19.21087102900003,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.970965288965266,
+        "iou": 0.6726972764386779,
+        "miss": 0.004201419790135977,
+        "fpr": 0.032944226065502326,
+        "matched_recall": [
+          0.9798828569654573,
+          0.9990065608378004
+        ],
+        "tp": 48114,
+        "fp": 23207,
+        "fn": 203,
+        "tn": 681226,
+        "fdp": 0.3253880343797759,
+        "predicted_flood_fraction": 0.09474726004649618,
+        "mean_scored_entropy": 0.06844557259755736,
+        "parameter_delta_l2": 2.6406867504119873,
+        "parameter_relative_l2": 0.06990170882690597,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d5de269fbd3421b5658336c40a7510532a996214b99aee179e4f8925f7dcad3c"
+        ],
+        "score_file": "497_2_tent_lr1e4.npz",
+        "score_sha256": "faca28cc5bcdb763d84f315714caf34f53c4d1fe7269db591df6958a679b239f",
+        "seconds": 19.173869867999997,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "498": {
+    "support": [
+      10334,
+      511888
+    ],
+    "truth_sha256": "e8c956b711be83ec4ddc341a5832da9caae68137a16da075956276182beadad0",
+    "truth_file": "../truth/498_truth.npy",
+    "methods": {
+      "0:tent_original": {
+        "ap": 0.6045557542634076,
+        "iou": 0.4238644184445974,
+        "miss": 0.5232243081091542,
+        "fpr": 0.0025200825180508235,
+        "matched_recall": [
+          0.6818269789045868,
+          0.791852138571705
+        ],
+        "tp": 4927,
+        "fp": 1290,
+        "fn": 5407,
+        "tn": 510598,
+        "fdp": 0.20749557664468393,
+        "predicted_flood_fraction": 0.01190489868293561,
+        "mean_scored_entropy": 0.00218788600709227,
+        "parameter_delta_l2": 8.908930778503418,
+        "parameter_relative_l2": 0.23575457233129968,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d160489a56edbcbf6b0c1971160b477f5be27ad1c6a4d999df49df382d377bc9"
+        ],
+        "score_file": "498_0_tent_original.npz",
+        "score_sha256": "97fbf2a0f3f0329b408cce48d7f6d1e7327cb34169d30ad706c9d6f0038a2d12",
+        "seconds": 18.937033917000008,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr5e4": {
+        "ap": 0.6821941589143985,
+        "iou": 0.4278739078293644,
+        "miss": 0.5166440874782272,
+        "fpr": 0.0026177601350295377,
+        "matched_recall": [
+          0.7920456744726146,
+          0.8902651441842462
+        ],
+        "tp": 4995,
+        "fp": 1340,
+        "fn": 5339,
+        "tn": 510548,
+        "fdp": 0.21152328334648776,
+        "predicted_flood_fraction": 0.012130856225896266,
+        "mean_scored_entropy": 0.004050968756308626,
+        "parameter_delta_l2": 6.786017894744873,
+        "parameter_relative_l2": 0.17957651556440482,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "8ff59e3e2687e6de00742b76b874528f63a06399eec3cbde8a24d9f8d1e8f574"
+        ],
+        "score_file": "498_0_tent_lr5e4.npz",
+        "score_sha256": "feb54cdf18c1afc882ab022c38e16e01ae1b2544863e5a60291e5083da0d974d",
+        "seconds": 19.024628060000055,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.8157236860655143,
+        "iou": 0.5770144905313195,
+        "miss": 0.2717244048771047,
+        "fpr": 0.0052921732879067295,
+        "matched_recall": [
+          0.9147474356493129,
+          0.9822914650667699
+        ],
+        "tp": 7526,
+        "fp": 2709,
+        "fn": 2808,
+        "tn": 509179,
+        "fdp": 0.2646800195407914,
+        "predicted_flood_fraction": 0.019598944510189155,
+        "mean_scored_entropy": 0.03172667586918951,
+        "parameter_delta_l2": 2.713974714279175,
+        "parameter_relative_l2": 0.07181916258982668,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ab41d9eb53b0b13e9ac083f478c30c0b75de8b5852a61ea73ddd9ab39de41015"
+        ],
+        "score_file": "498_0_tent_lr1e4.npz",
+        "score_sha256": "684dc3f4fd764507988eb8411883cca8b04f2411a55a574c067009a9600dcb40",
+        "seconds": 19.05826066999998,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_original": {
+        "ap": 0.6547602848536487,
+        "iou": 0.42523813685222406,
+        "miss": 0.5291271530868976,
+        "fpr": 0.0021664895445878784,
+        "matched_recall": [
+          0.7503386878265919,
+          0.8205922198567834
+        ],
+        "tp": 4866,
+        "fp": 1109,
+        "fn": 5468,
+        "tn": 510779,
+        "fdp": 0.18560669456066944,
+        "predicted_flood_fraction": 0.011441494230423076,
+        "mean_scored_entropy": 0.0027772038618193713,
+        "parameter_delta_l2": 10.860870361328125,
+        "parameter_relative_l2": 0.287392050525714,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "dff3f3a558431d389e5ad8852f034ac0994114056684d86f1cdbc68763d98ef2"
+        ],
+        "score_file": "498_1_tent_original.npz",
+        "score_sha256": "319336a1b1705790fcceba2daae27206cecbd7b2e2735e3fab8684cf9a9fa6d0",
+        "seconds": 19.054467723000016,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.7527022611313814,
+        "iou": 0.4628526371123182,
+        "miss": 0.48877491774724213,
+        "fpr": 0.0021098365267402243,
+        "matched_recall": [
+          0.8582349525837043,
+          0.9374879040061932
+        ],
+        "tp": 5283,
+        "fp": 1080,
+        "fn": 5051,
+        "tn": 510808,
+        "fdp": 0.16973125884016974,
+        "predicted_flood_fraction": 0.012184473269988625,
+        "mean_scored_entropy": 0.006937300565673045,
+        "parameter_delta_l2": 8.182074546813965,
+        "parameter_relative_l2": 0.21650780308877268,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "413dcbacf4b7fef65594198e2b172c6b417b3f688197ae0d279c971d3828fa5d"
+        ],
+        "score_file": "498_1_tent_lr5e4.npz",
+        "score_sha256": "52dbbf7c9c07fc220cb6cdb8e4b3f00014d6084eabe3f3666b17c36b55b3b7ba",
+        "seconds": 19.075141890000054,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.8601938408649198,
+        "iou": 0.6083515283842795,
+        "miss": 0.13721695374491968,
+        "fpr": 0.008443253211640047,
+        "matched_recall": [
+          0.9659376814399071,
+          0.99496806657635
+        ],
+        "tp": 8916,
+        "fp": 4322,
+        "fn": 1418,
+        "tn": 507566,
+        "fdp": 0.32648436319685753,
+        "predicted_flood_fraction": 0.025349372489094676,
+        "mean_scored_entropy": 0.04815093884354827,
+        "parameter_delta_l2": 3.0006930828094482,
+        "parameter_relative_l2": 0.07940204692411755,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "53dc62469e824f90005fa426ebe5820f6d35fefe5c0c017266dea970815f466c"
+        ],
+        "score_file": "498_1_tent_lr1e4.npz",
+        "score_sha256": "aa0393242febb4f7eb027eb056cd96b051750e84e511cc2654f7651a4dafdf2d",
+        "seconds": 19.008274610000058,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_original": {
+        "ap": 0.6085510529494501,
+        "iou": 0.4259098786828423,
+        "miss": 0.524385523514612,
+        "fpr": 0.002355984121526584,
+        "matched_recall": [
+          0.69034255854461,
+          0.772111476678924
+        ],
+        "tp": 4915,
+        "fp": 1206,
+        "fn": 5419,
+        "tn": 510682,
+        "fdp": 0.19702662963568043,
+        "predicted_flood_fraction": 0.011721068817476093,
+        "mean_scored_entropy": 0.0027593222303968538,
+        "parameter_delta_l2": 10.456157684326172,
+        "parameter_relative_l2": 0.27678530586179956,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b7460eb2524c2204126029244d0a2ca7eca9bf847f4e129efc6a97f2725e8db6"
+        ],
+        "score_file": "498_2_tent_original.npz",
+        "score_sha256": "a43200f2fc0a8b5274dedde3475aa6a3365907ab4b4c395e2504f39da519200a",
+        "seconds": 19.006255467000074,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.699737720941374,
+        "iou": 0.43464621819449284,
+        "miss": 0.5173214631314109,
+        "fpr": 0.00223095677179383,
+        "matched_recall": [
+          0.8296884071995355,
+          0.8929746467969808
+        ],
+        "tp": 4988,
+        "fp": 1142,
+        "fn": 5346,
+        "tn": 510746,
+        "fdp": 0.1862969004893964,
+        "predicted_flood_fraction": 0.011738302867362922,
+        "mean_scored_entropy": 0.005901026603113669,
+        "parameter_delta_l2": 7.866293430328369,
+        "parameter_relative_l2": 0.208228921066851,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "1559a2eab1c87c2989471fec507275d7b4150aab2715cacb0e5690478e96e51e"
+        ],
+        "score_file": "498_2_tent_lr5e4.npz",
+        "score_sha256": "e340b9bc9bbf55a80f1f5a5463bf83522c3f9aa05546d07a98635b8b4dab004a",
+        "seconds": 19.010907698999972,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.8275653622055714,
+        "iou": 0.5949488255651277,
+        "miss": 0.2181149603251403,
+        "fpr": 0.006343184446597693,
+        "matched_recall": [
+          0.9423263015289336,
+          0.9895490613508806
+        ],
+        "tp": 8080,
+        "fp": 3247,
+        "fn": 2254,
+        "tn": 508641,
+        "fdp": 0.2866601924604926,
+        "predicted_flood_fraction": 0.02169000922979116,
+        "mean_scored_entropy": 0.04321254205155051,
+        "parameter_delta_l2": 3.0049140453338623,
+        "parameter_relative_l2": 0.07954318194463504,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "bf58f20a517d4f5c7dd73ce081043ee0418904af4b0933a98c438c65bd3d1bfa"
+        ],
+        "score_file": "498_2_tent_lr1e4.npz",
+        "score_sha256": "8aeec61796d6e1bfe49c6fb42e397a2cf5dfd0a2ceda9c97d895d083d4973153",
+        "seconds": 19.033964368999932,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "502": {
+    "support": [
+      26784,
+      1086575
+    ],
+    "truth_sha256": "351555974fef52217f2b50c2b8a0c3e34d6c5afced9cc4aa067198ae9cd119d7",
+    "truth_file": "../truth/502_truth.npy",
+    "methods": {
+      "0:tent_original": {
+        "ap": 0.12157422631139768,
+        "iou": 0.06668146832445233,
+        "miss": 0.932721027479092,
+        "fpr": 0.00022087752801233234,
+        "matched_recall": [
+          0.12936827956989247,
+          0.18705197132616488
+        ],
+        "tp": 1802,
+        "fp": 240,
+        "fn": 24982,
+        "tn": 1086335,
+        "fdp": 0.11753183153770813,
+        "predicted_flood_fraction": 0.0018340894536263686,
+        "mean_scored_entropy": 0.0008445188432123163,
+        "parameter_delta_l2": 9.386238098144531,
+        "parameter_relative_l2": 0.24838542398008673,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "15d736ca82b1ebf784f3d013ce8485db8224293f02874df5d8374625952a50e3"
+        ],
+        "score_file": "502_0_tent_original.npz",
+        "score_sha256": "bb49b79db2d59e38bfd7ae64bd7ef88181baae01eec9695ef0bc89e67d0320ea",
+        "seconds": 19.459430088999966,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr5e4": {
+        "ap": 0.42336633696039844,
+        "iou": 0.1539888008144862,
+        "miss": 0.8418832138590203,
+        "fpr": 0.0006607919379702275,
+        "matched_recall": [
+          0.47853195937873355,
+          0.6140232974910395
+        ],
+        "tp": 4235,
+        "fp": 718,
+        "fn": 22549,
+        "tn": 1085857,
+        "fdp": 0.14496264889965677,
+        "predicted_flood_fraction": 0.004448699835363077,
+        "mean_scored_entropy": 0.004176489497374192,
+        "parameter_delta_l2": 6.94798469543457,
+        "parameter_relative_l2": 0.18386259823558287,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "af81d0abe34bbd564c6c421796130df0f823787107ee65f8308ae50c5c03078d"
+        ],
+        "score_file": "502_0_tent_lr5e4.npz",
+        "score_sha256": "4e7be20681bb8693fc7c7a70184bf53e964506d82506288ea12d8317bb182101",
+        "seconds": 19.474238549000006,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.7826472753431541,
+        "iou": 0.5399648231385578,
+        "miss": 0.3810483870967742,
+        "fpr": 0.003605825644801325,
+        "matched_recall": [
+          0.8581615890083633,
+          0.9375373357228196
+        ],
+        "tp": 16578,
+        "fp": 3918,
+        "fn": 10206,
+        "tn": 1082657,
+        "fdp": 0.19115925058548008,
+        "predicted_flood_fraction": 0.018409156435615106,
+        "mean_scored_entropy": 0.030300414131702813,
+        "parameter_delta_l2": 2.751424789428711,
+        "parameter_relative_l2": 0.07281019357549307,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e5eb5f6302e79d19f0ef202febd98b5d8000c8262f59d399ab941a9c9178c76a"
+        ],
+        "score_file": "502_0_tent_lr1e4.npz",
+        "score_sha256": "e940fb4bb06c514cb3c3647dcf5f3ccb75ad5e603c24c6c00f235b569791e52e",
+        "seconds": 19.523295217000054,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_original": {
+        "ap": 0.4950030273293787,
+        "iou": 0.3089879738378226,
+        "miss": 0.6719310035842294,
+        "fpr": 0.0015222142972183236,
+        "matched_recall": [
+          0.5247535842293907,
+          0.5816905615292712
+        ],
+        "tp": 8787,
+        "fp": 1654,
+        "fn": 17997,
+        "tn": 1084921,
+        "fdp": 0.15841394502442294,
+        "predicted_flood_fraction": 0.009377927514844718,
+        "mean_scored_entropy": 0.00342653907615292,
+        "parameter_delta_l2": 11.307537078857422,
+        "parameter_relative_l2": 0.29921140381708655,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cb3a133ef2b41c6cd5265f3461a6140b3109721479771c5e76ebe8c753ec34af"
+        ],
+        "score_file": "502_1_tent_original.npz",
+        "score_sha256": "24d07a69609c28cf9472c5b7523815070317a04f706c8f9f55d51cadee6152af",
+        "seconds": 19.51342820499997,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.6664514168238118,
+        "iou": 0.4123413684281206,
+        "miss": 0.5414426523297491,
+        "fpr": 0.0027628097462209233,
+        "matched_recall": [
+          0.7116188769414575,
+          0.8266875746714456
+        ],
+        "tp": 12282,
+        "fp": 3002,
+        "fn": 14502,
+        "tn": 1083573,
+        "fdp": 0.1964145511646166,
+        "predicted_flood_fraction": 0.013727827232725472,
+        "mean_scored_entropy": 0.007005513931875298,
+        "parameter_delta_l2": 8.225920677185059,
+        "parameter_relative_l2": 0.21766802587900452,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f9d54b71e1539ed5d2546170b1ef4e60433df2bf7a9992c812f96cae2d86bd92"
+        ],
+        "score_file": "502_1_tent_lr5e4.npz",
+        "score_sha256": "b2266ed17fe579f8a9cb348795470a4e4033bc0c084e0b169dc2c812e838a373",
+        "seconds": 19.538948504999894,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.7880191493898622,
+        "iou": 0.5465536690481011,
+        "miss": 0.2945041816009558,
+        "fpr": 0.007168396107033569,
+        "matched_recall": [
+          0.8740666069295101,
+          0.9655764635603346
+        ],
+        "tp": 18896,
+        "fp": 7789,
+        "fn": 7888,
+        "tn": 1078786,
+        "fdp": 0.29188682780588343,
+        "predicted_flood_fraction": 0.023968010318324996,
+        "mean_scored_entropy": 0.048745476006573384,
+        "parameter_delta_l2": 3.0075132846832275,
+        "parameter_relative_l2": 0.07958251789341333,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5602a02aad41e0501f9d15d1058ac4043f06e1394be90119f3a974af8fde4ed2"
+        ],
+        "score_file": "502_1_tent_lr1e4.npz",
+        "score_sha256": "517db97d5c2919d8c1ee7a2e1c9a9adb947f8c5a3adc26d4dccb2c139dad68ad",
+        "seconds": 19.503444054000056,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_original": {
+        "ap": 0.2677483885383839,
+        "iou": 0.12373931859023728,
+        "miss": 0.8740292712066906,
+        "fpr": 0.00044451602512481884,
+        "matched_recall": [
+          0.3092144563918757,
+          0.34535543608124253
+        ],
+        "tp": 3374,
+        "fp": 483,
+        "fn": 23410,
+        "tn": 1086092,
+        "fdp": 0.12522686025408347,
+        "predicted_flood_fraction": 0.0034642913920846733,
+        "mean_scored_entropy": 0.0029398304358025902,
+        "parameter_delta_l2": 10.743429183959961,
+        "parameter_relative_l2": 0.2843896795038216,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "974e29b679171fa41207121a1a535a3a748c44bb3aab67920322792fb3f9bca9"
+        ],
+        "score_file": "502_2_tent_original.npz",
+        "score_sha256": "fbc651fd75fba5a7972677285e5d2b3ce8b27ce2c8070d3e3c6c7577c4f6a271",
+        "seconds": 19.50089065399993,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.5299245144160217,
+        "iou": 0.29876482387303377,
+        "miss": 0.6830197132616488,
+        "fpr": 0.0015028875135172446,
+        "matched_recall": [
+          0.584005376344086,
+          0.6563620071684588
+        ],
+        "tp": 8490,
+        "fp": 1633,
+        "fn": 18294,
+        "tn": 1084942,
+        "fdp": 0.1613158154697224,
+        "predicted_flood_fraction": 0.009092305357032189,
+        "mean_scored_entropy": 0.007197377532593824,
+        "parameter_delta_l2": 7.889527320861816,
+        "parameter_relative_l2": 0.20884394617375998,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "703f68705869f3a8257de5b8e3bf70e00a25ce58bb8be1bb93a6ddc0c879d749"
+        ],
+        "score_file": "502_2_tent_lr5e4.npz",
+        "score_sha256": "bf09fe03cf31ec68c568ed8f843bddcdb40bcbcd64348c762d8842c65f80f53a",
+        "seconds": 19.494845081999983,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.7892005570700649,
+        "iou": 0.5471998501592058,
+        "miss": 0.3455421146953405,
+        "fpr": 0.00483169592526977,
+        "matched_recall": [
+          0.8605884109916367,
+          0.9297341696535245
+        ],
+        "tp": 17529,
+        "fp": 5250,
+        "fn": 9255,
+        "tn": 1081325,
+        "fdp": 0.23047543790333203,
+        "predicted_flood_fraction": 0.02045970796481638,
+        "mean_scored_entropy": 0.04531514833598425,
+        "parameter_delta_l2": 2.922650098800659,
+        "parameter_relative_l2": 0.07736557021669382,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e51a40156263d5d3f24131d9a3182e51c1e7f007cdbd1d6adf01413147a0e70f"
+        ],
+        "score_file": "502_2_tent_lr1e4.npz",
+        "score_sha256": "fcb721437725f503a78daa67556acb7ba0018d205009bb17ebb94af9ebcf21f2",
+        "seconds": 19.562775842999827,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "518": {
+    "support": [
+      9416,
+      1073209
+    ],
+    "truth_sha256": "e4320e2a7e9786fdd4b61825441ddf44ff61300dbdf0484d5f0808efb460f69e",
+    "truth_file": "../truth/518_truth.npy",
+    "methods": {
+      "0:tent_original": {
+        "ap": 0.7966636854459366,
+        "iou": 0.5468183648811921,
+        "miss": 0.4232158028887001,
+        "fpr": 0.00048080103689029816,
+        "matched_recall": [
+          0.8793542905692439,
+          0.9097281223449448
+        ],
+        "tp": 5431,
+        "fp": 516,
+        "fn": 3985,
+        "tn": 1072693,
+        "fdp": 0.08676643685892046,
+        "predicted_flood_fraction": 0.005493130123542316,
+        "mean_scored_entropy": 0.0017129909664358668,
+        "parameter_delta_l2": 9.499228477478027,
+        "parameter_relative_l2": 0.25137545715237214,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "33798e01b4281f3c5eca2678cf4521dd14e08bd25c7416557eb3ba0674601203"
+        ],
+        "score_file": "518_0_tent_original.npz",
+        "score_sha256": "9cd9ee03a85dc2ea153c7783cf4ae00e191664548326fa62fe6537aedf815367",
+        "seconds": 19.644256369000004,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr5e4": {
+        "ap": 0.8254343971022833,
+        "iou": 0.6217923095371333,
+        "miss": 0.17395921835174172,
+        "fpr": 0.0028820108664761477,
+        "matched_recall": [
+          0.9344732370433305,
+          0.9540144435004249
+        ],
+        "tp": 7778,
+        "fp": 3093,
+        "fn": 1638,
+        "tn": 1070116,
+        "fdp": 0.28451844356544936,
+        "predicted_flood_fraction": 0.010041334718854636,
+        "mean_scored_entropy": 0.004788678238918334,
+        "parameter_delta_l2": 6.7770819664001465,
+        "parameter_relative_l2": 0.179340046562942,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "54c593a4633259588b394e7c97a3a66ba9bb76899ad5ee057075b67dffbcc3f2"
+        ],
+        "score_file": "518_0_tent_lr5e4.npz",
+        "score_sha256": "e2057e71450c519d47a4caa617db780b626327ec7524544d0b9c87b93b6f0517",
+        "seconds": 19.746696247000045,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.8215993815396083,
+        "iou": 0.5335435056746533,
+        "miss": 0.10131690739167375,
+        "fpr": 0.006004422251397444,
+        "matched_recall": [
+          0.927570093457944,
+          0.9403143585386576
+        ],
+        "tp": 8462,
+        "fp": 6444,
+        "fn": 954,
+        "tn": 1066765,
+        "fdp": 0.4323091372601637,
+        "predicted_flood_fraction": 0.013768387022283802,
+        "mean_scored_entropy": 0.02581497505141135,
+        "parameter_delta_l2": 2.644474744796753,
+        "parameter_relative_l2": 0.0699800041105732,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ab9dbce30671370960b5bc9e157312662c6a320bb54452ee06a2910421f1ee73"
+        ],
+        "score_file": "518_0_tent_lr1e4.npz",
+        "score_sha256": "aeefbf863e2ca73c339b870061aeeb6eafe51bf41bb5f95f3d0909f9d6ae5041",
+        "seconds": 19.678870269000072,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_original": {
+        "ap": 0.7900562685270631,
+        "iou": 0.6435169048448937,
+        "miss": 0.215696686491079,
+        "fpr": 0.0019194770077403376,
+        "matched_recall": [
+          0.9248088360237893,
+          0.9430756159728122
+        ],
+        "tp": 7385,
+        "fp": 2060,
+        "fn": 2031,
+        "tn": 1071149,
+        "fdp": 0.21810481736368448,
+        "predicted_flood_fraction": 0.008724165800715852,
+        "mean_scored_entropy": 0.0025278109957142525,
+        "parameter_delta_l2": 11.144281387329102,
+        "parameter_relative_l2": 0.2948914564843776,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b04c2590861c83d3b46229d327cfacb19e079896824a5c1e3acf74089c1835ce"
+        ],
+        "score_file": "518_1_tent_original.npz",
+        "score_sha256": "1f075ed3619398150862235e04904ec8d4422d3a1ce22555bb4aed9b3239c77f",
+        "seconds": 19.790265125999895,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.799496303284949,
+        "iou": 0.5889654182809585,
+        "miss": 0.12818606627017842,
+        "fpr": 0.004213531567476605,
+        "matched_recall": [
+          0.9247026338147833,
+          0.9432880203908242
+        ],
+        "tp": 8209,
+        "fp": 4522,
+        "fn": 1207,
+        "tn": 1068687,
+        "fdp": 0.35519597832063465,
+        "predicted_flood_fraction": 0.011759381133818267,
+        "mean_scored_entropy": 0.007591531766928984,
+        "parameter_delta_l2": 8.01584243774414,
+        "parameter_relative_l2": 0.2121090960699598,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "600380e708297e7ebbeaad044c796c739713c9b6ae3661c684934ee37b57cca9"
+        ],
+        "score_file": "518_1_tent_lr5e4.npz",
+        "score_sha256": "355be0c90285f2e20a21b24c9015187365adc093b5850ab9abeef92047e842fd",
+        "seconds": 19.74774702600007,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.811632780414012,
+        "iou": 0.4223076165139423,
+        "miss": 0.08963466440101954,
+        "fpr": 0.010139683882636094,
+        "matched_recall": [
+          0.9227909940526763,
+          0.9325615972812235
+        ],
+        "tp": 8572,
+        "fp": 10882,
+        "fn": 844,
+        "tn": 1062327,
+        "fdp": 0.5593708234810322,
+        "predicted_flood_fraction": 0.017969287611130355,
+        "mean_scored_entropy": 0.040508982239562424,
+        "parameter_delta_l2": 2.939107894897461,
+        "parameter_relative_l2": 0.07777242675122074,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e82c16345e0a0ae739992cf2e390655b61d6c24d0e22af593133fe9bb80d5504"
+        ],
+        "score_file": "518_1_tent_lr1e4.npz",
+        "score_sha256": "e0c18b74f89e5253f3f68c732c88cc889b125a6ffb851a6d90d9a9daa2c008fa",
+        "seconds": 19.61935504300004,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_original": {
+        "ap": 0.8177902241206636,
+        "iou": 0.606054994907879,
+        "miss": 0.30480033984706884,
+        "fpr": 0.0012905221629710523,
+        "matched_recall": [
+          0.9241716227697536,
+          0.9447748513169074
+        ],
+        "tp": 6546,
+        "fp": 1385,
+        "fn": 2870,
+        "tn": 1071824,
+        "fdp": 0.17463119404866978,
+        "predicted_flood_fraction": 0.007325712966170188,
+        "mean_scored_entropy": 0.0029461677952017573,
+        "parameter_delta_l2": 10.66064739227295,
+        "parameter_relative_l2": 0.2821983598791928,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "043d8442f622a841d5eaa34f0fbe83b5781e8a0ce6e50d221afc57307fc3965b"
+        ],
+        "score_file": "518_2_tent_original.npz",
+        "score_sha256": "3941372f2be9141b15bce6d864b4147532b57bb4575d425e481599307746eb76",
+        "seconds": 19.614562978999857,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.8199843008935934,
+        "iou": 0.6066498894227103,
+        "miss": 0.15516142735768904,
+        "fpr": 0.0034448089794252563,
+        "matched_recall": [
+          0.931499575191164,
+          0.9564570943075617
+        ],
+        "tp": 7955,
+        "fp": 3697,
+        "fn": 1461,
+        "tn": 1069512,
+        "fdp": 0.3172845863371095,
+        "predicted_flood_fraction": 0.010762729476965709,
+        "mean_scored_entropy": 0.007352272104860056,
+        "parameter_delta_l2": 7.671606540679932,
+        "parameter_relative_l2": 0.20307535778620145,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "64faeb2124fe9e8a32f43ed82e46d74063947287b41cd5f8315e192dd39d35c1"
+        ],
+        "score_file": "518_2_tent_lr5e4.npz",
+        "score_sha256": "2112a7d7e2977e0a16d22a6efdaa8ae269755cecd26e2470efcce84ab56c57f0",
+        "seconds": 19.628409109999893,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.8119539391415689,
+        "iou": 0.49277136527923515,
+        "miss": 0.10227272727272728,
+        "fpr": 0.007210151983444045,
+        "matched_recall": [
+          0.9250212404418012,
+          0.9540144435004249
+        ],
+        "tp": 8453,
+        "fp": 7738,
+        "fn": 963,
+        "tn": 1065471,
+        "fdp": 0.47791983200543514,
+        "predicted_flood_fraction": 0.014955316937997922,
+        "mean_scored_entropy": 0.038510210059867024,
+        "parameter_delta_l2": 2.8433334827423096,
+        "parameter_relative_l2": 0.07526597737404361,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "58e4e9cf44b19bfdd416475f5ee14d5971c13410e296ebb1d537872baaf9dc2a"
+        ],
+        "score_file": "518_2_tent_lr1e4.npz",
+        "score_sha256": "6d3300e03ba274ef5486521f4c61ff71a36860909452bd2f28fa6c2998afbaa9",
+        "seconds": 19.57012121599996,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "555": {
+    "support": [
+      10737,
+      1177889
+    ],
+    "truth_sha256": "36369a9dfd1c2647e614a6f43682b36ef7c248d25835c31b317164f7a7031942",
+    "truth_file": "../truth/555_truth.npy",
+    "methods": {
+      "0:tent_original": {
+        "ap": 0.022410424557068757,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.1050572785694328,
+          0.19120797243177795
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 10737,
+        "tn": 1177889,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.000758869840203226,
+        "parameter_delta_l2": 7.903148651123047,
+        "parameter_relative_l2": 0.2091388379413579,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "6a6d03c2aa21b1a4b9ea3b304c3ab33a05b79e4961e71608fcb0ec77a32348c1"
+        ],
+        "score_file": "555_0_tent_original.npz",
+        "score_sha256": "1ae55497f1eec01ca58ed27fb55d059c3ab8ea8e6734161ac0084fce0490e9d3",
+        "seconds": 19.64644952499998,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr5e4": {
+        "ap": 0.046480978390205485,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.17742386141380273,
+          0.2948682127223619
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 10737,
+        "tn": 1177889,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0023191549413822763,
+        "parameter_delta_l2": 6.309209823608398,
+        "parameter_relative_l2": 0.16695887539077953,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e65bee3123698c18860baa7bd7ec3f81556eeb208183f2a8858a6ae88462e6e3"
+        ],
+        "score_file": "555_0_tent_lr5e4.npz",
+        "score_sha256": "f416fe5e561c94ea9cb25d2e4f2328d370e942850946ebe6bd5b583f092238a7",
+        "seconds": 19.724623701999917,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.6108473864449349,
+        "iou": 0.3703323596747454,
+        "miss": 0.5630995622613393,
+        "fpr": 0.0016385245129209968,
+        "matched_recall": [
+          0.8453944304740617,
+          0.9264226506472945
+        ],
+        "tp": 4691,
+        "fp": 1930,
+        "fn": 6046,
+        "tn": 1175959,
+        "fdp": 0.2914967527563812,
+        "predicted_flood_fraction": 0.005570297132992211,
+        "mean_scored_entropy": 0.03497778023121588,
+        "parameter_delta_l2": 2.7055788040161133,
+        "parameter_relative_l2": 0.07159698393757177,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "8457c5063b0e3050b24a4406ba50aaf5ffd1b83822114423360060ca45ea814b"
+        ],
+        "score_file": "555_0_tent_lr1e4.npz",
+        "score_sha256": "829a47530a9118715296855c43c194c5c479dd34a6bec84a0a813c1caaef7606",
+        "seconds": 19.8931447519999,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_original": {
+        "ap": 0.19717218903573822,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.479929216727205,
+          0.6455248207134209
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 10737,
+        "tn": 1177889,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0010794494842813066,
+        "parameter_delta_l2": 9.857948303222656,
+        "parameter_relative_l2": 0.2608534935586135,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9965943fda1dca6cb784fa5742b34cf46b76f47c4b90f5356b15e6d7832ccb76"
+        ],
+        "score_file": "555_1_tent_original.npz",
+        "score_sha256": "775d96492e302cda44a2494eebdfb3ba25ed62e5f4d4722323dd297234918890",
+        "seconds": 19.85954417700009,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.41429228782740013,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.6698332867653907,
+          0.8021793797150042
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 10737,
+        "tn": 1177889,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0034619387502824893,
+        "parameter_delta_l2": 7.7645697593688965,
+        "parameter_relative_l2": 0.20546011050279214,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cbf890b83740c5a620993c092acd4270190cf927a26117db0521835aca3d29c1"
+        ],
+        "score_file": "555_1_tent_lr5e4.npz",
+        "score_sha256": "4d4b51219d2a820979fa9fc35bb646897869928cf89cc0453cc8e515cd1bf8cc",
+        "seconds": 19.79374169899984,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.7754617080931995,
+        "iou": 0.540456605673997,
+        "miss": 0.40029803483282106,
+        "fpr": 0.0009992452599523385,
+        "matched_recall": [
+          0.901089689857502,
+          0.9556673186178635
+        ],
+        "tp": 6439,
+        "fp": 1177,
+        "fn": 4298,
+        "tn": 1176712,
+        "fdp": 0.15454306722689076,
+        "predicted_flood_fraction": 0.006407398121865078,
+        "mean_scored_entropy": 0.04605193535716775,
+        "parameter_delta_l2": 3.0704102516174316,
+        "parameter_relative_l2": 0.08124684936020184,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "dac7446ed848c8acfc9fea3e3d472eca611534cacf228606db81226e5176a068"
+        ],
+        "score_file": "555_1_tent_lr1e4.npz",
+        "score_sha256": "a42395a5fbcb6310a08eea4b74fd7e930523364e7d8166ae5b0ab799a8244fd9",
+        "seconds": 19.716197068000156,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_original": {
+        "ap": 0.08166363809061222,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.24364347583123777,
+          0.32429915246344415
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 10737,
+        "tn": 1177889,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0010977246977882465,
+        "parameter_delta_l2": 9.391138076782227,
+        "parameter_relative_l2": 0.24859313559023374,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9397b8b05ea037326ec2c8315f473b390f047a11b3d834027a2e02e5215a0650"
+        ],
+        "score_file": "555_2_tent_original.npz",
+        "score_sha256": "65c7ddb8e997a6a4a4557dc3ed4710abfba22e891741b1544401d97cef736247",
+        "seconds": 19.747067776999984,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.16442861206570736,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.33687249697308375,
+          0.42600353916363976
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 10737,
+        "tn": 1177889,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0033537469296540806,
+        "parameter_delta_l2": 7.462962627410889,
+        "parameter_relative_l2": 0.19755233765836408,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "7c8024dd02db3bc5cf28ba9ca4bd1cf509332dab9df8104fa50f7b16e76e0eaf"
+        ],
+        "score_file": "555_2_tent_lr5e4.npz",
+        "score_sha256": "d70acc135683e466de5e517786907cb877ff2664567a6f1c0ce00e3644fd150f",
+        "seconds": 19.762496592999923,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.73813740946053,
+        "iou": 0.5031279211907672,
+        "miss": 0.3483282108596442,
+        "fpr": 0.002691255288061948,
+        "matched_recall": [
+          0.9215795846139517,
+          0.9626525100121077
+        ],
+        "tp": 6997,
+        "fp": 3170,
+        "fn": 3740,
+        "tn": 1174719,
+        "fdp": 0.3117930559653782,
+        "predicted_flood_fraction": 0.008553573621980337,
+        "mean_scored_entropy": 0.04348639991114171,
+        "parameter_delta_l2": 2.9992294311523438,
+        "parameter_relative_l2": 0.07939270432920117,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5c2efc1a0fc884f916ca167dc587cdf7f88bc2a4457ce960b949695299cb5bf8"
+        ],
+        "score_file": "555_2_tent_lr1e4.npz",
+        "score_sha256": "4de022d6259e5cbe90705498125fdc8edd0091afbfdf6703d6791040df464168",
+        "seconds": 19.73783643700017,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "567": {
+    "support": [
+      198782,
+      199801
+    ],
+    "truth_sha256": "104afb8ad21033be961c6a6fe25fc4bb4f96b6be59259deb915eb4eb3e126e63",
+    "truth_file": "../truth/567_truth.npy",
+    "methods": {
+      "0:tent_original": {
+        "ap": 0.9299991757797026,
+        "iou": 0.7198565728158048,
+        "miss": 0.22133291746737632,
+        "fpr": 0.08128087447009774,
+        "matched_recall": [
+          0.5140127723992963,
+          0.6817568995180651
+        ],
+        "tp": 154785,
+        "fp": 16240,
+        "fn": 43997,
+        "tn": 183561,
+        "fdp": 0.09495687764946645,
+        "predicted_flood_fraction": 0.4290825248442608,
+        "mean_scored_entropy": 0.030575796522375652,
+        "parameter_delta_l2": 12.101914405822754,
+        "parameter_relative_l2": 0.3202496153656295,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5b032d8971340efe83a6448743ea9e2311f99d6a2fd667cf66820ddf9b775541"
+        ],
+        "score_file": "567_0_tent_original.npz",
+        "score_sha256": "b31919c421e258cb27687ababc608be8d70711029e55cc2e7bf629b8d90574fc",
+        "seconds": 19.003443980000156,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr5e4": {
+        "ap": 0.9375933268688343,
+        "iou": 0.7026171973865522,
+        "miss": 0.24586230141562113,
+        "fpr": 0.07295258782488576,
+        "matched_recall": [
+          0.5515792174341742,
+          0.7027097523920677
+        ],
+        "tp": 149909,
+        "fp": 14576,
+        "fn": 48873,
+        "tn": 185225,
+        "fdp": 0.08861598322035444,
+        "predicted_flood_fraction": 0.4126743990586653,
+        "mean_scored_entropy": 0.048728122332390864,
+        "parameter_delta_l2": 8.324200630187988,
+        "parameter_relative_l2": 0.22028102006418027,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2407b4bf8fd940cd96671b4f15b2a59c2c5eaa127c4fb491252804edc7f1d34a"
+        ],
+        "score_file": "567_0_tent_lr5e4.npz",
+        "score_sha256": "993f90534af54cd17b574c084d2139af510d82c94cc63344eec7243a4a40d590",
+        "seconds": 19.020939139999882,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:tent_lr1e4": {
+        "ap": 0.9589700563764759,
+        "iou": 0.7948068842241209,
+        "miss": 0.1455212242557173,
+        "fpr": 0.074694320849245,
+        "matched_recall": [
+          0.5794538740932278,
+          0.7949814369510317
+        ],
+        "tp": 169855,
+        "fp": 14924,
+        "fn": 28927,
+        "tn": 184877,
+        "fdp": 0.08076675379778005,
+        "predicted_flood_fraction": 0.4635897667487073,
+        "mean_scored_entropy": 0.15487438738348938,
+        "parameter_delta_l2": 2.664841651916504,
+        "parameter_relative_l2": 0.07051896794328297,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "edbbe356e3b8c76dad84633b6b8ad6cff30bd7bf3626712ff69e16f28dce3ea3"
+        ],
+        "score_file": "567_0_tent_lr1e4.npz",
+        "score_sha256": "2a6091ab0ba4d6fc958727cbc152d4edb39f68cd0bea053378656e43b68a23ef",
+        "seconds": 19.019960703999914,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:tent_original": {
+        "ap": 0.5351173441761734,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.03595395961404956,
+          0.06055880311094566
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 198782,
+        "tn": 199801,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0014010171538355327,
+        "parameter_delta_l2": 9.231351852416992,
+        "parameter_relative_l2": 0.24427297718578445,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b8599f6a0c7bfd5993c43e7525caf073c8870b8ead94690738b599ce1dbccac7"
+        ],
+        "score_file": "567_1_tent_original.npz",
+        "score_sha256": "905f12468f502ad2ca8620d8d90c5ec6d1ed806dc7952e049d59166c6f75e7c6",
+        "seconds": 19.196920513000123,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr5e4": {
+        "ap": 0.5365017136480889,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.034837158294010524,
+          0.053269410711231396
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 198782,
+        "tn": 199801,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.0046427602619163715,
+        "parameter_delta_l2": 7.168524265289307,
+        "parameter_relative_l2": 0.18968801019671702,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "473ab87c3b3937653b217282a20084266fef1025da795e447ba2f9b3fe97bf1e"
+        ],
+        "score_file": "567_1_tent_lr5e4.npz",
+        "score_sha256": "1cd8fab2ade9d00631016aa16819b0896ddd723d255bb6112391a73ebdcf4c8b",
+        "seconds": 19.2855915749999,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:tent_lr1e4": {
+        "ap": 0.6660640357577687,
+        "iou": 0.001463915243834955,
+        "miss": 0.9985360847561651,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.08738215733818958,
+          0.160950186636617
+        ],
+        "tp": 291,
+        "fp": 0,
+        "fn": 198491,
+        "tn": 199801,
+        "fdp": 0.0,
+        "predicted_flood_fraction": 0.0007300863308269545,
+        "mean_scored_entropy": 0.04656791670181654,
+        "parameter_delta_l2": 3.0962045192718506,
+        "parameter_relative_l2": 0.08192939755628453,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f3c94ec98c1c4d1742911e0c471c4e9508e5c5f483b0520e08acdfe66c824051"
+        ],
+        "score_file": "567_1_tent_lr1e4.npz",
+        "score_sha256": "43578586b05fd9f1ee5a8b29837be47a2c816294997af3df324a0469cd1bf9ba",
+        "seconds": 19.280721290999963,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:tent_original": {
+        "ap": 0.6789798918553216,
+        "iou": 0.134530204032549,
+        "miss": 0.8649324385507742,
+        "fpr": 0.003973954084313893,
+        "matched_recall": [
+          0.17951826624141018,
+          0.22461792315199566
+        ],
+        "tp": 26849,
+        "fp": 794,
+        "fn": 171933,
+        "tn": 199007,
+        "fdp": 0.02872336577071953,
+        "predicted_flood_fraction": 0.06935318365309108,
+        "mean_scored_entropy": 0.005226439103406433,
+        "parameter_delta_l2": 11.58860969543457,
+        "parameter_relative_l2": 0.3067624815826961,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c19bd6bf207e61c6d6f7138359aa0d4fdb636ae22e1f30af7ec485afcea0d2da"
+        ],
+        "score_file": "567_2_tent_original.npz",
+        "score_sha256": "f9c3aba3481ced247e791472875663d739e78d62fc7d5bb459c295f365b9ac21",
+        "seconds": 19.245556252000142,
+        "variant": "tent_original",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr5e4": {
+        "ap": 0.6474062982909978,
+        "iou": 0.006409030998782586,
+        "miss": 0.9935909690012175,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.08526928997595355,
+          0.14921874213963035
+        ],
+        "tp": 1274,
+        "fp": 0,
+        "fn": 197508,
+        "tn": 199801,
+        "fdp": 0.0,
+        "predicted_flood_fraction": 0.0031963229741358763,
+        "mean_scored_entropy": 0.00868054560643789,
+        "parameter_delta_l2": 8.618315696716309,
+        "parameter_relative_l2": 0.2281357280700665,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e77d4dbc24783c86829f5727e642b54d1245f70e49715e5c00c9c66b926eeef5"
+        ],
+        "score_file": "567_2_tent_lr5e4.npz",
+        "score_sha256": "88d1b79bb48121c2978a29c5221d103d8a5d3f6bee6821b6ff47ea4d066d8c65",
+        "seconds": 19.29479794100007,
+        "variant": "tent_lr5e4",
+        "adapter_config": {
+          "lr": 0.0005,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:tent_lr1e4": {
+        "ap": 0.8116787038496244,
+        "iou": 0.17908407382091593,
+        "miss": 0.8194303307140486,
+        "fpr": 0.008253211945886157,
+        "matched_recall": [
+          0.2679971023533318,
+          0.37218661649445123
+        ],
+        "tp": 35894,
+        "fp": 1649,
+        "fn": 162888,
+        "tn": 198152,
+        "fdp": 0.04392296832964867,
+        "predicted_flood_fraction": 0.09419117222761633,
+        "mean_scored_entropy": 0.10157830415312645,
+        "parameter_delta_l2": 3.0107762813568115,
+        "parameter_relative_l2": 0.07969836139387751,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "781b73d7b8e376cfa9a4475919bf170fd52810704a778b66faf66918ab84c187"
+        ],
+        "score_file": "567_2_tent_lr1e4.npz",
+        "score_sha256": "31d4ef39a8e83d4559f05b162380f0aba8d75a636419b84837fceb61023604c5",
+        "seconds": 19.27993176000018,
+        "variant": "tent_lr1e4",
+        "adapter_config": {
+          "lr": 0.0001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  }
+}

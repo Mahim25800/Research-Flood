@@ -1,0 +1,4812 @@
+{
+  "EMSR788": {
+    "support": [
+      147532,
+      2667081
+    ],
+    "truth_file": "../truth/EMSR788_truth.npy",
+    "truth_sha256": "2ab44dab26fa5db68983e6c33538e985a74332e138cf2291f2272c9942d4e1d5",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.8888807123321293,
+        "iou": 0.6823514557181789,
+        "miss": 0.12086869289374509,
+        "fpr": 0.015952271415828764,
+        "matched_recall": [
+          0.9098568446167611,
+          0.9751918227909877
+        ],
+        "tp": 129700,
+        "fp": 42546,
+        "fn": 17832,
+        "tn": 2624535,
+        "fdp": 0.2470071873947726,
+        "predicted_flood_fraction": 0.06119704556185877,
+        "mean_scored_entropy": 0.09117460485868951,
+        "parameter_delta_l2": 1.425904393196106,
+        "parameter_relative_l2": 0.037733313768068176,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92495612,
+          "selected_pixels": 91804266,
+          "recoveries": 12,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92495612,
+          "selected_pixels": 91804266,
+          "recoveries": 12,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c042694dcb6b4d06df9a7570f5310ea81d933cbf3e3f46ee75f2e336a1f8b4ed"
+        ],
+        "score_file": "EMSR788_0_sar_rec005.npz",
+        "score_sha256": "20a979c5eca7e9b1992c603a9ae087bb260599858912f607e536bc81a2a38bdf",
+        "seconds": 44.590661605999685,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.8973286044854439,
+        "iou": 0.6918212365951563,
+        "miss": 0.1250101672857414,
+        "fpr": 0.014645599439987013,
+        "matched_recall": [
+          0.915774204918255,
+          0.9808719464251824
+        ],
+        "tp": 129089,
+        "fp": 39061,
+        "fn": 18443,
+        "tn": 2628020,
+        "fdp": 0.23229854296758845,
+        "predicted_flood_fraction": 0.05974178332864945,
+        "mean_scored_entropy": 0.07496321799600014,
+        "parameter_delta_l2": 1.9332746267318726,
+        "parameter_relative_l2": 0.05115971199640305,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95046848,
+          "selected_pixels": 94510708,
+          "recoveries": 6,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95046848,
+          "selected_pixels": 94510708,
+          "recoveries": 6,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3952db130b693c446bc685211f5cfba21b67a140b7beb10808e47ca77b9629fd"
+        ],
+        "score_file": "EMSR788_0_sar_rec002.npz",
+        "score_sha256": "6b4e941c12d9c82bec70a5c2cee7fac386bea7daf82f39973b00106b070815b1",
+        "seconds": 44.40084276000016,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.839143048250552,
+        "iou": 0.6222182408478156,
+        "miss": 0.22317192202369657,
+        "fpr": 0.013744989372276282,
+        "matched_recall": [
+          0.8713702789903207,
+          0.9775641894639807
+        ],
+        "tp": 114607,
+        "fp": 36659,
+        "fn": 32925,
+        "tn": 2630422,
+        "fdp": 0.24234791691457433,
+        "predicted_flood_fraction": 0.05374309008023483,
+        "mean_scored_entropy": 0.08774770447597532,
+        "parameter_delta_l2": 2.3505804538726807,
+        "parameter_relative_l2": 0.062199263419025354,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91170602,
+          "selected_pixels": 90754152,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91170602,
+          "selected_pixels": 90754152,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e2ec29295dbac8af44c1692183e1636b61ee486085e427c9d97e93a003a32ce4"
+        ],
+        "score_file": "EMSR788_1_sar_rec005.npz",
+        "score_sha256": "aa5559c7680c6d83fb9212a9860ec854384bc1ec83e34869d28d868c838b4cfe",
+        "seconds": 44.50026397900001,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.8302854756104012,
+        "iou": 0.6239891133283817,
+        "miss": 0.18569530678090176,
+        "fpr": 0.016871253628967398,
+        "matched_recall": [
+          0.8550687308516118,
+          0.9719450695442344
+        ],
+        "tp": 120136,
+        "fp": 44997,
+        "fn": 27396,
+        "tn": 2622084,
+        "fdp": 0.27248944789957186,
+        "predicted_flood_fraction": 0.058669877528455955,
+        "mean_scored_entropy": 0.10613018550034985,
+        "parameter_delta_l2": 1.6066091060638428,
+        "parameter_relative_l2": 0.04251286223146757,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 93927902,
+          "selected_pixels": 93601625,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 93927902,
+          "selected_pixels": 93601625,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ff1f70f9453827de15b2ecd26d7e5cce4ced6715730142e48086c193dcf1bec8"
+        ],
+        "score_file": "EMSR788_1_sar_rec002.npz",
+        "score_sha256": "3d4e1f2ec39b932ca201cba889e37037ab1ff2d3badd1086cd4066da006867b2",
+        "seconds": 44.58442534699998,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.7884574645592415,
+        "iou": 0.5774310555563803,
+        "miss": 0.20905972941463546,
+        "fpr": 0.02045344704566528,
+        "matched_recall": [
+          0.7855583873329176,
+          0.9398977848873464
+        ],
+        "tp": 116689,
+        "fp": 54551,
+        "fn": 30843,
+        "tn": 2612530,
+        "fdp": 0.31856458771315116,
+        "predicted_flood_fraction": 0.060839625198917224,
+        "mean_scored_entropy": 0.1397461391146217,
+        "parameter_delta_l2": 0.6555469632148743,
+        "parameter_relative_l2": 0.017353005970079324,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91606712,
+          "selected_pixels": 91231489,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91606712,
+          "selected_pixels": 91231489,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d44400acd806d4fdac9747e6113da54fc81110c67e4f7915dc6a7474351684ce"
+        ],
+        "score_file": "EMSR788_2_sar_rec005.npz",
+        "score_sha256": "c792adef6d0c4a6ec2bc2f23a68074e44cbfedf002233964a0924bb485f40308",
+        "seconds": 44.557842516000164,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.8225551884530912,
+        "iou": 0.5549314447196735,
+        "miss": 0.35311661198926336,
+        "fpr": 0.009165825859807032,
+        "matched_recall": [
+          0.839173874142559,
+          0.9690033348697232
+        ],
+        "tp": 95436,
+        "fp": 24446,
+        "fn": 52096,
+        "tn": 2642635,
+        "fdp": 0.20391718523214494,
+        "predicted_flood_fraction": 0.04259271168007822,
+        "mean_scored_entropy": 0.06878835645670785,
+        "parameter_delta_l2": 3.162874460220337,
+        "parameter_relative_l2": 0.08372455746213969,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94424246,
+          "selected_pixels": 94133264,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94424246,
+          "selected_pixels": 94133264,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "8ad5345e8bce59a1afa7bc85b1c684d893656976b85d6ecf98600f216144b4ef"
+        ],
+        "score_file": "EMSR788_2_sar_rec002.npz",
+        "score_sha256": "868af4b3a303ccd3118ebc63010923669e2885e67389f621939d1f6fb84c71b0",
+        "seconds": 44.50803649599993,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR789": {
+    "support": [
+      264847,
+      2774811
+    ],
+    "truth_file": "../truth/EMSR789_truth.npy",
+    "truth_sha256": "bfe830027c8c1d02306dbbec982bc02965cffa09d29600e4ec295890655ad794",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.5707443300339441,
+        "iou": 0.43727993299104995,
+        "miss": 0.3613444743568929,
+        "fpr": 0.04395506576844333,
+        "matched_recall": [
+          0.3793397697538579,
+          0.6816010753378365
+        ],
+        "tp": 169146,
+        "fp": 121967,
+        "fn": 95701,
+        "tn": 2652844,
+        "fdp": 0.4189678921930659,
+        "predicted_flood_fraction": 0.09577162957148469,
+        "mean_scored_entropy": 0.11371672164506134,
+        "parameter_delta_l2": 1.6957175731658936,
+        "parameter_relative_l2": 0.04487330536016929,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 85341453,
+          "selected_pixels": 84271429,
+          "recoveries": 12,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 85341453,
+          "selected_pixels": 84271429,
+          "recoveries": 12,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cce8ef73d828c75ad49210869b4f170a9687a10bd30e93cb5444d1a64995df1a"
+        ],
+        "score_file": "EMSR789_0_sar_rec005.npz",
+        "score_sha256": "f28e8af6f3e52ad6cd3b7cabb7143ce511f8aba8aac40ed083b3476794f3cde9",
+        "seconds": 44.730033155,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.6079085458446798,
+        "iou": 0.473074315587892,
+        "miss": 0.23328940860194755,
+        "fpr": 0.059243674614234985,
+        "matched_recall": [
+          0.4400502931881426,
+          0.7198457977624817
+        ],
+        "tp": 203061,
+        "fp": 164390,
+        "fn": 61786,
+        "tn": 2610421,
+        "fdp": 0.4473793784749531,
+        "predicted_flood_fraction": 0.12088563910808386,
+        "mean_scored_entropy": 0.12438938010102574,
+        "parameter_delta_l2": 1.384682536125183,
+        "parameter_relative_l2": 0.03664247116011945,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92226085,
+          "selected_pixels": 91398390,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92226085,
+          "selected_pixels": 91398390,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b8e47792ac0e089e9425bb1406e342764189be73b52e3f6a35c3c96a7460315c"
+        ],
+        "score_file": "EMSR789_0_sar_rec002.npz",
+        "score_sha256": "919b63d0e17eb14a1873908171cbf438cdf7babd2fdc9f15d5b302d7cd8acd6f",
+        "seconds": 44.43843442100024,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.5189378111335123,
+        "iou": 0.41013280245949146,
+        "miss": 0.38548293920640975,
+        "fpr": 0.047564680981875884,
+        "matched_recall": [
+          0.31419272259077885,
+          0.633120254335522
+        ],
+        "tp": 162753,
+        "fp": 131983,
+        "fn": 102094,
+        "tn": 2642828,
+        "fdp": 0.4478007437164106,
+        "predicted_flood_fraction": 0.0969635399771948,
+        "mean_scored_entropy": 0.15719524619076902,
+        "parameter_delta_l2": 0.8229699730873108,
+        "parameter_relative_l2": 0.02177680243093626,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 84574152,
+          "selected_pixels": 83591075,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 84574152,
+          "selected_pixels": 83591075,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9a22e0886575b704cf5485adf2356ac674ae4c3d0b42ac657217b22c8ffa1998"
+        ],
+        "score_file": "EMSR789_1_sar_rec005.npz",
+        "score_sha256": "9aaa97af881520eb47e6eb9afb9b63ed6f635e4d6245f24373f15c0f16102227",
+        "seconds": 44.538075818000834,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.44991719807154523,
+        "iou": 0.19928275631616005,
+        "miss": 0.7478015609011995,
+        "fpr": 0.025344068478898203,
+        "matched_recall": [
+          0.18948298451558823,
+          0.505975147915589
+        ],
+        "tp": 66794,
+        "fp": 70325,
+        "fn": 198053,
+        "tn": 2704486,
+        "fdp": 0.5128756773313691,
+        "predicted_flood_fraction": 0.04511000908654855,
+        "mean_scored_entropy": 0.12207470464096173,
+        "parameter_delta_l2": 1.9774731397628784,
+        "parameter_relative_l2": 0.05232638283940252,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91997832,
+          "selected_pixels": 91343924,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91997832,
+          "selected_pixels": 91343924,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "65724123f3a8df99373e5e3aea34814da9579b229a1d4c91f86fdcbe58243ac5"
+        ],
+        "score_file": "EMSR789_1_sar_rec002.npz",
+        "score_sha256": "65dff47b89b1f0222df3aa1a1cadbc1cc80ed0f3e5a8e36e256a1419621f8666",
+        "seconds": 44.4979037410003,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.4906871030483254,
+        "iou": 0.37747804998249185,
+        "miss": 0.45050916189347057,
+        "fpr": 0.04349413347431591,
+        "matched_recall": [
+          0.2503747446639003,
+          0.6063274267784796
+        ],
+        "tp": 145531,
+        "fp": 120688,
+        "fn": 119316,
+        "tn": 2654123,
+        "fdp": 0.45334104628144495,
+        "predicted_flood_fraction": 0.08758189243658332,
+        "mean_scored_entropy": 0.14031397545441032,
+        "parameter_delta_l2": 1.1657004356384277,
+        "parameter_relative_l2": 0.030857295898001534,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 84098565,
+          "selected_pixels": 83471758,
+          "recoveries": 12,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 84098565,
+          "selected_pixels": 83471758,
+          "recoveries": 12,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f5610ca184b9f018c4df361790de46ce5042d81f4643621291ceaad1f933226d"
+        ],
+        "score_file": "EMSR789_2_sar_rec005.npz",
+        "score_sha256": "f713bbf08c2248de1b4ddc301b141870444066dd1f8a9723ea305d080bcd8b3e",
+        "seconds": 44.558198930999424,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.46264026611293896,
+        "iou": 0.38089536699635607,
+        "miss": 0.3922000249200482,
+        "fpr": 0.05685900769457812,
+        "matched_recall": [
+          0.21990809788292864,
+          0.5578881391897964
+        ],
+        "tp": 160974,
+        "fp": 157773,
+        "fn": 103873,
+        "tn": 2617038,
+        "fdp": 0.4949787762708355,
+        "predicted_flood_fraction": 0.1048627839052946,
+        "mean_scored_entropy": 0.18583597351778874,
+        "parameter_delta_l2": 0.0,
+        "parameter_relative_l2": 0.0,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92836189,
+          "selected_pixels": 92225262,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92836189,
+          "selected_pixels": 92225262,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3c1632365b3cb39ec8c8c797c143520925a2253a7b27a91b7cbc65a82d1dc3fd"
+        ],
+        "score_file": "EMSR789_2_sar_rec002.npz",
+        "score_sha256": "6104cadad5f7d4cb8619e54d912555ca5a5ad5be0a3f89f465f2b5449ac239e9",
+        "seconds": 44.62329479800064,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR795": {
+    "support": [
+      126768,
+      2805885
+    ],
+    "truth_file": "../truth/EMSR795_truth.npy",
+    "truth_sha256": "7f6007d90d7283ab6fb44ec919f626f0d2380d7c532e794bb7d033ed1e009c70",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.13310073546287532,
+        "iou": 0.00757142965959035,
+        "miss": 0.992158904455383,
+        "fpr": 0.001609117978819517,
+        "matched_recall": [
+          0.1241243847027641,
+          0.24801211662249148
+        ],
+        "tp": 994,
+        "fp": 4515,
+        "fn": 125774,
+        "tn": 2801370,
+        "fdp": 0.8195679796696315,
+        "predicted_flood_fraction": 0.0018785038666354322,
+        "mean_scored_entropy": 0.035974649400750014,
+        "parameter_delta_l2": 2.4251832962036133,
+        "parameter_relative_l2": 0.06417695512923725,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98707982,
+          "selected_pixels": 97895085,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98707982,
+          "selected_pixels": 97895085,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "00364999674752abe2a965b493006b5caec66d1553e9e7421807b983db2bfeda"
+        ],
+        "score_file": "EMSR795_0_sar_rec005.npz",
+        "score_sha256": "09243a2d2b046836e40e3499aaab65d718770ef3401d96de8b5101715140dd67",
+        "seconds": 44.81635251300031,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.15284185795200853,
+        "iou": 0.02781283088928535,
+        "miss": 0.9697478859018048,
+        "fpr": 0.00396238619900673,
+        "matched_recall": [
+          0.1370219613782658,
+          0.2740439227565316
+        ],
+        "tp": 3835,
+        "fp": 11118,
+        "fn": 122933,
+        "tn": 2794767,
+        "fdp": 0.7435297264762923,
+        "predicted_flood_fraction": 0.00509879620943903,
+        "mean_scored_entropy": 0.06293021350257993,
+        "parameter_delta_l2": 1.4200150966644287,
+        "parameter_relative_l2": 0.03757746694203738,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101092734,
+          "selected_pixels": 100571246,
+          "recoveries": 6,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101092734,
+          "selected_pixels": 100571246,
+          "recoveries": 6,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "31ac88e1076626b1c1a6e8baa735b93cfe7ebdc037a59c099bfa907c7a578721"
+        ],
+        "score_file": "EMSR795_0_sar_rec002.npz",
+        "score_sha256": "5268c54b1f9db8bbb53ab14acce36deb6757cc6a478cce86257ae6d369791e9c",
+        "seconds": 44.71262230699995,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.15831305601001439,
+        "iou": 0.012929398191224087,
+        "miss": 0.9862978038621735,
+        "fpr": 0.002700395775307969,
+        "matched_recall": [
+          0.12569418149690773,
+          0.27110153982077495
+        ],
+        "tp": 1737,
+        "fp": 7577,
+        "fn": 125031,
+        "tn": 2798308,
+        "fdp": 0.8135065492806528,
+        "predicted_flood_fraction": 0.0031759638798043955,
+        "mean_scored_entropy": 0.055064594468943406,
+        "parameter_delta_l2": 2.6468913555145264,
+        "parameter_relative_l2": 0.0700400160275078,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96879051,
+          "selected_pixels": 96362266,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96879051,
+          "selected_pixels": 96362266,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "efe6e9d1983808e0f0ed22ed5ec033c10b03a6f6c555ff437d98460bb30ba880"
+        ],
+        "score_file": "EMSR795_1_sar_rec005.npz",
+        "score_sha256": "0036b71c48abf0feb641d3731925655c89d96675d3e547950e0400ee693a823a",
+        "seconds": 44.6422997059999,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.0761514571196783,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.05658368042408179,
+          0.12849457276284235
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 126768,
+        "tn": 2805885,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.010399301055069988,
+        "parameter_delta_l2": 5.673742294311523,
+        "parameter_relative_l2": 0.15013423214428834,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 100196132,
+          "selected_pixels": 99879351,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 100196132,
+          "selected_pixels": 99879351,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a4e7071971430633b0722b33b69da391f60649cdbedfd56add91545d2c5b978e"
+        ],
+        "score_file": "EMSR795_1_sar_rec002.npz",
+        "score_sha256": "532988327f8ee0452a6ef4ae9211efb2e4a1e635ebc1230d1aa85e1eb03b4749",
+        "seconds": 44.81080379800005,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.24273021133728204,
+        "iou": 0.03280564697853949,
+        "miss": 0.96359491354285,
+        "fpr": 0.004957081277386636,
+        "matched_recall": [
+          0.1690410829231352,
+          0.4331219235138205
+        ],
+        "tp": 4615,
+        "fp": 13909,
+        "fn": 122153,
+        "tn": 2791976,
+        "fdp": 0.7508637443316778,
+        "predicted_flood_fraction": 0.006316464989209429,
+        "mean_scored_entropy": 0.05486829172593574,
+        "parameter_delta_l2": 3.0064632892608643,
+        "parameter_relative_l2": 0.07958419203334406,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94378527,
+          "selected_pixels": 93601608,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94378527,
+          "selected_pixels": 93601608,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "86ba76449588aed7be7dbe1fbb9f760f4e66cc53da88c4261e0007e30a59348a"
+        ],
+        "score_file": "EMSR795_2_sar_rec005.npz",
+        "score_sha256": "5a750b8ee51f24997b5e5bba1195336392dec4a7bf80484d6d89183bcf788df6",
+        "seconds": 44.70303288499963,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.203494116174546,
+        "iou": 0.10971705803988627,
+        "miss": 0.8258866590937776,
+        "fpr": 0.026517123830805612,
+        "matched_recall": [
+          0.1300012621481762,
+          0.3196469140477092
+        ],
+        "tp": 22072,
+        "fp": 74404,
+        "fn": 104696,
+        "tn": 2731481,
+        "fdp": 0.7712177121771218,
+        "predicted_flood_fraction": 0.03289717535623887,
+        "mean_scored_entropy": 0.17117548947493344,
+        "parameter_delta_l2": 0.0,
+        "parameter_relative_l2": 0.0,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98675032,
+          "selected_pixels": 98158153,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98675032,
+          "selected_pixels": 98158153,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5eea278cf75f4c7993b2283a4b14c5aea63641fe71e18f8bf1191f29f8d0776a"
+        ],
+        "score_file": "EMSR795_2_sar_rec002.npz",
+        "score_sha256": "a8c6470622e5c0386cbecc61eb63ec65ea546dcd28ee7b34d69c0f1e6b0aee92",
+        "seconds": 44.62629779400049,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR797": {
+    "support": [
+      11187,
+      916078
+    ],
+    "truth_file": "../truth/EMSR797_truth.npy",
+    "truth_sha256": "53a9bc9da72e6d76a4c6dbe1339fdf1d049a47594c660122605131de5ee2ae0c",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.7110753868465461,
+        "iou": 0.41651783769656314,
+        "miss": 0.14525788862072048,
+        "fpr": 0.012848250913131852,
+        "matched_recall": [
+          0.9086439617413069,
+          0.9703226959864129
+        ],
+        "tp": 9562,
+        "fp": 11770,
+        "fn": 1625,
+        "tn": 904308,
+        "fdp": 0.5517532345771611,
+        "predicted_flood_fraction": 0.023005289749963603,
+        "mean_scored_entropy": 0.09146175033268532,
+        "parameter_delta_l2": 0.230336993932724,
+        "parameter_relative_l2": 0.006095344194133327,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 99537302,
+          "selected_pixels": 99237075,
+          "recoveries": 17,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 99537302,
+          "selected_pixels": 99237075,
+          "recoveries": 17,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "97cb2116886b64833e7b5f2af5d43c60d05dd9a4f1333f60b71be3fcef189dfd"
+        ],
+        "score_file": "EMSR797_0_sar_rec005.npz",
+        "score_sha256": "7566c43cf8dcef3168efca606e85e3f1ac4c01f2b52864b8e647d6bfea971925",
+        "seconds": 43.05406072799997,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.7211923822730013,
+        "iou": 0.5001164415463437,
+        "miss": 0.23214445338339143,
+        "fpr": 0.006537652907285188,
+        "matched_recall": [
+          0.9278626977742022,
+          0.9792616429784572
+        ],
+        "tp": 8590,
+        "fp": 5989,
+        "fn": 2597,
+        "tn": 910089,
+        "fdp": 0.41079635091570066,
+        "predicted_flood_fraction": 0.01572258200190884,
+        "mean_scored_entropy": 0.04333094133997741,
+        "parameter_delta_l2": 1.7914223670959473,
+        "parameter_relative_l2": 0.047405914864496954,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101396277,
+          "selected_pixels": 101188989,
+          "recoveries": 7,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101396277,
+          "selected_pixels": 101188989,
+          "recoveries": 7,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "10f2eab3dbcc125b88dc2467dad312d52213a3344606787bb4760a95cf1a772e"
+        ],
+        "score_file": "EMSR797_0_sar_rec002.npz",
+        "score_sha256": "52ed54cc40787a16cfc0c83894b2b1da4d1ec3616536c9798f0888affb954788",
+        "seconds": 42.91686013200069,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.7126281997562323,
+        "iou": 0.45803123935574913,
+        "miss": 0.15857691963886655,
+        "fpr": 0.01022183700514585,
+        "matched_recall": [
+          0.9267006346652364,
+          0.9857870742826496
+        ],
+        "tp": 9413,
+        "fp": 9364,
+        "fn": 1774,
+        "tn": 906714,
+        "fdp": 0.4986952122277254,
+        "predicted_flood_fraction": 0.0202498746313082,
+        "mean_scored_entropy": 0.0647528978329949,
+        "parameter_delta_l2": 1.7664624452590942,
+        "parameter_relative_l2": 0.046742779117160696,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98184579,
+          "selected_pixels": 97902580,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98184579,
+          "selected_pixels": 97902580,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "13ae4f9536259a351249edd9afcdd3d8ae43f44c8aeaf083e20a8faeb1c5800a"
+        ],
+        "score_file": "EMSR797_1_sar_rec005.npz",
+        "score_sha256": "3844268f2c323aff921c3273e06ba49540ac6fa11f035b24aece831ae7f7b45a",
+        "seconds": 42.814880588999586,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.7126597100904558,
+        "iou": 0.5013329687606808,
+        "miss": 0.34441762760346833,
+        "fpr": 0.0037573219747663407,
+        "matched_recall": [
+          0.9321533923303835,
+          0.9846250111736837
+        ],
+        "tp": 7334,
+        "fp": 3442,
+        "fn": 3853,
+        "tn": 912636,
+        "fdp": 0.3194135115070527,
+        "predicted_flood_fraction": 0.011621273314532523,
+        "mean_scored_entropy": 0.03390268846922338,
+        "parameter_delta_l2": 3.6072261333465576,
+        "parameter_relative_l2": 0.09545166093352006,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 100349566,
+          "selected_pixels": 100156358,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 100349566,
+          "selected_pixels": 100156358,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "da99bf46b4c97e37858549f07ac075760272723bdfabc98f1cf64b2675e73ad3"
+        ],
+        "score_file": "EMSR797_1_sar_rec002.npz",
+        "score_sha256": "1672ab8fbef811a34d7a41af40d77451d859fcd8efb1fbf49baf709a540b073d",
+        "seconds": 42.84186431999933,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.6596473421607272,
+        "iou": 0.39031316242050956,
+        "miss": 0.12764816304639315,
+        "fpr": 0.015081685184012716,
+        "matched_recall": [
+          0.9114150353088406,
+          0.9811388218467865
+        ],
+        "tp": 9759,
+        "fp": 13816,
+        "fn": 1428,
+        "tn": 902262,
+        "fdp": 0.5860445387062566,
+        "predicted_flood_fraction": 0.025424231476438776,
+        "mean_scored_entropy": 0.08552226054886505,
+        "parameter_delta_l2": 1.4263793230056763,
+        "parameter_relative_l2": 0.03775773559582799,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97250780,
+          "selected_pixels": 96960057,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97250780,
+          "selected_pixels": 96960057,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "fb150ea904e340467b2805afbbc0331ef2b71b8b48e3bc9cf44a62acb0dc74bd"
+        ],
+        "score_file": "EMSR797_2_sar_rec005.npz",
+        "score_sha256": "cdc913d9a80665e81864f30934e04163aebb879a333d51e457e2d9a225e1aff7",
+        "seconds": 42.92415015300048,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.674560110626855,
+        "iou": 0.4390696347031963,
+        "miss": 0.17484580316438725,
+        "fpr": 0.010738168583897877,
+        "matched_recall": [
+          0.9239295610977027,
+          0.9869491373916153
+        ],
+        "tp": 9231,
+        "fp": 9837,
+        "fn": 1956,
+        "tn": 906241,
+        "fdp": 0.5158904971680303,
+        "predicted_flood_fraction": 0.02056370077593784,
+        "mean_scored_entropy": 0.05397122309203586,
+        "parameter_delta_l2": 2.7038419246673584,
+        "parameter_relative_l2": 0.07157349159365128,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 99503048,
+          "selected_pixels": 99297814,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 99503048,
+          "selected_pixels": 99297814,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "219187911b6d2f6ca1c6efe47ade89cbfe124caddf413c1008a12e640e548f2d"
+        ],
+        "score_file": "EMSR797_2_sar_rec002.npz",
+        "score_sha256": "6850ad39e0c096a52cffcc7a07a64b6149c283e6c19984b5865c174866a4182e",
+        "seconds": 42.923074672999974,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR799": {
+    "support": [
+      5335,
+      3088399
+    ],
+    "truth_file": "../truth/EMSR799_truth.npy",
+    "truth_sha256": "77ee2b43bf0c8efd135745779d46e950c76f0526f66b616cedb28a4ac91b2a3f",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.005465704051570466,
+        "iou": 0.006109324758842444,
+        "miss": 0.9572633552014995,
+        "fpr": 0.010356498625987122,
+        "matched_recall": [
+          0.07291471415182756,
+          0.19194001874414246
+        ],
+        "tp": 228,
+        "fp": 31985,
+        "fn": 5107,
+        "tn": 3056414,
+        "fdp": 0.9929221121907305,
+        "predicted_flood_fraction": 0.010412336677943224,
+        "mean_scored_entropy": 0.06507946087098214,
+        "parameter_delta_l2": 1.9101117849349976,
+        "parameter_relative_l2": 0.050546760117264396,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94700044,
+          "selected_pixels": 93592432,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94700044,
+          "selected_pixels": 93592432,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f3a98bd44f3e6dd8a0c063d7554222bf3d8468b5e3ce45454ae2660423081b13"
+        ],
+        "score_file": "EMSR799_0_sar_rec005.npz",
+        "score_sha256": "366ab2aa384bef965e4776cb9b9aa45d98f6d1da04e17edcbc7396c6fdfa15dd",
+        "seconds": 44.71949701699941,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.005173749581127971,
+        "iou": 0.0006695681285570807,
+        "miss": 0.9992502343017807,
+        "fpr": 0.00020690331786793093,
+        "matched_recall": [
+          0.05098406747891284,
+          0.19306466729147143
+        ],
+        "tp": 4,
+        "fp": 639,
+        "fn": 5331,
+        "tn": 3087760,
+        "fdp": 0.9937791601866252,
+        "predicted_flood_fraction": 0.0002078394587252815,
+        "mean_scored_entropy": 0.014941718686458442,
+        "parameter_delta_l2": 4.358068466186523,
+        "parameter_relative_l2": 0.11532636103935723,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98730525,
+          "selected_pixels": 98023760,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98730525,
+          "selected_pixels": 98023760,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a36063a12227c918c31f50cb4c71449c3ff5d2c7e1da0f0aa53f7522e3b9a71b"
+        ],
+        "score_file": "EMSR799_0_sar_rec002.npz",
+        "score_sha256": "1eb81043c24e1492dcc402aaa1aa2a19d8aa7fc60d079620167580444344d653",
+        "seconds": 44.81077756899958,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.014871921039236232,
+        "iou": 0.017709691438505,
+        "miss": 0.8166822867853796,
+        "fpr": 0.016153677034605955,
+        "matched_recall": [
+          0.20824742268041238,
+          0.3482661668228679
+        ],
+        "tp": 978,
+        "fp": 49889,
+        "fn": 4357,
+        "tn": 3038510,
+        "fdp": 0.9807733894273301,
+        "predicted_flood_fraction": 0.016441943618940736,
+        "mean_scored_entropy": 0.10916030498700753,
+        "parameter_delta_l2": 1.3689333200454712,
+        "parameter_relative_l2": 0.036223667237726964,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 93628783,
+          "selected_pixels": 93015340,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 93628783,
+          "selected_pixels": 93015340,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "266cf334b2e507ca275251127f35d178064f84e4817ef976876f5b14fb34ebd7"
+        ],
+        "score_file": "EMSR799_1_sar_rec005.npz",
+        "score_sha256": "5ea2aa991977b246ac3a568619a218f8fe1f1429e15426d0c1ba7261654d5693",
+        "seconds": 44.60687147099998,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.01905154498716284,
+        "iou": 0.01176877812391831,
+        "miss": 0.9872539831302718,
+        "fpr": 0.00014344001536070955,
+        "matched_recall": [
+          0.25941893158388,
+          0.41462043111527647
+        ],
+        "tp": 68,
+        "fp": 443,
+        "fn": 5267,
+        "tn": 3087956,
+        "fdp": 0.8669275929549902,
+        "predicted_flood_fraction": 0.00016517257139754096,
+        "mean_scored_entropy": 0.024338102393947555,
+        "parameter_delta_l2": 4.6840128898620605,
+        "parameter_relative_l2": 0.12394476909507265,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98235040,
+          "selected_pixels": 97807725,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98235040,
+          "selected_pixels": 97807725,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3700a726e520ee634b53a69a320cd47120b91dd8da37250ec7d3b0a96cf17ef0"
+        ],
+        "score_file": "EMSR799_1_sar_rec002.npz",
+        "score_sha256": "146a56cf719507ad58dddb07e0b5f4952e3a48d53ccb77a6c560df68f188405b",
+        "seconds": 44.69811331500023,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.010755478957989744,
+        "iou": 0.014738411830495837,
+        "miss": 0.8888472352389878,
+        "fpr": 0.011300353354602175,
+        "matched_recall": [
+          0.1696344892221181,
+          0.3628865979381443
+        ],
+        "tp": 593,
+        "fp": 34900,
+        "fn": 4742,
+        "tn": 3053499,
+        "fdp": 0.9832924802073648,
+        "predicted_flood_fraction": 0.011472544181238593,
+        "mean_scored_entropy": 0.06549750516451354,
+        "parameter_delta_l2": 2.9394290447235107,
+        "parameter_relative_l2": 0.07780972626516817,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92520958,
+          "selected_pixels": 91874177,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92520958,
+          "selected_pixels": 91874177,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "300e10d61da027fdd1a4c181dea5f2f84201750b56a2b03b251588363ed1cd50"
+        ],
+        "score_file": "EMSR799_2_sar_rec005.npz",
+        "score_sha256": "46928a7bf12c2ecc23c5a5296342b0601964bd34adfaeabbd9ad0f9022bb3d44",
+        "seconds": 44.61144784800035,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.011968539328961055,
+        "iou": 0.006425601612700013,
+        "miss": 0.9904404873477038,
+        "fpr": 0.0008425077200193368,
+        "matched_recall": [
+          0.2459231490159325,
+          0.4369259606373008
+        ],
+        "tp": 51,
+        "fp": 2602,
+        "fn": 5284,
+        "tn": 3085797,
+        "fdp": 0.9807764794572182,
+        "predicted_flood_fraction": 0.0008575397884886031,
+        "mean_scored_entropy": 0.02171277608677046,
+        "parameter_delta_l2": 5.226644039154053,
+        "parameter_relative_l2": 0.13835467221162448,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97418647,
+          "selected_pixels": 96957231,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97418647,
+          "selected_pixels": 96957231,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ba4c9122257e5d32542d82e4be26458c4c2f760469bae0ac0253a57c13bbc8b8"
+        ],
+        "score_file": "EMSR799_2_sar_rec002.npz",
+        "score_sha256": "af3cd41bfd1c8f41cc3b9a494c22328faa0681c95fc713f9aad53909a735393a",
+        "seconds": 44.70079453299968,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR802": {
+    "support": [
+      183858,
+      2527449
+    ],
+    "truth_file": "../truth/EMSR802_truth.npy",
+    "truth_sha256": "2f084e22b7c408ac58f15eb301727f5b347b21c3a6482474cced96890fe7e915",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.5959443275464075,
+        "iou": 0.39126587355737225,
+        "miss": 0.4853582656180313,
+        "fpr": 0.02293814830685011,
+        "matched_recall": [
+          0.48632096509262585,
+          0.6775718217319888
+        ],
+        "tp": 94621,
+        "fp": 57975,
+        "fn": 89237,
+        "tn": 2469474,
+        "fdp": 0.3799247686702142,
+        "predicted_flood_fraction": 0.05628134327835247,
+        "mean_scored_entropy": 0.1674490421449675,
+        "parameter_delta_l2": 0.43549320101737976,
+        "parameter_relative_l2": 0.011524336187096092,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91833080,
+          "selected_pixels": 90809392,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91833080,
+          "selected_pixels": 90809392,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "02ff076c4b11cbade60e2e06d88358850f6ce59550d307b26736df2b457c87e7"
+        ],
+        "score_file": "EMSR802_0_sar_rec005.npz",
+        "score_sha256": "887d104cfe8d87d7a3219fec3279ec9e8a624447d5b4081d3365cbb33a65872c",
+        "seconds": 44.41244506899966,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.5924682371048159,
+        "iou": 0.06137145255996943,
+        "miss": 0.9379793101197663,
+        "fpr": 0.0007695506417735828,
+        "matched_recall": [
+          0.48656028021625386,
+          0.6854365869312187
+        ],
+        "tp": 11403,
+        "fp": 1945,
+        "fn": 172455,
+        "tn": 2525504,
+        "fdp": 0.14571471381480372,
+        "predicted_flood_fraction": 0.004923086909745005,
+        "mean_scored_entropy": 0.033122961004046776,
+        "parameter_delta_l2": 4.054037094116211,
+        "parameter_relative_l2": 0.1072808628892666,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96426403,
+          "selected_pixels": 95672693,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96426403,
+          "selected_pixels": 95672693,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "75265aeb8a87ebda822db89b4813ad2fe16f349f11d2daa8fe97ffb4d2e3174e"
+        ],
+        "score_file": "EMSR802_0_sar_rec002.npz",
+        "score_sha256": "12299640c38096c4a79c6c5776b3abcbf6d9dab05da95bb3103c60b060b9bf5a",
+        "seconds": 44.44952600600027,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.6271542585416036,
+        "iou": 0.2986318908616517,
+        "miss": 0.6650839234626723,
+        "fpr": 0.008838556188473042,
+        "matched_recall": [
+          0.5125912388908832,
+          0.7431767994865602
+        ],
+        "tp": 61577,
+        "fp": 22339,
+        "fn": 122281,
+        "tn": 2505110,
+        "fdp": 0.26620668287334953,
+        "predicted_flood_fraction": 0.030950386658537745,
+        "mean_scored_entropy": 0.09527122853393118,
+        "parameter_delta_l2": 2.5111591815948486,
+        "parameter_relative_l2": 0.06644837498150245,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91102164,
+          "selected_pixels": 90523404,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91102164,
+          "selected_pixels": 90523404,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "33e1599f6005815e6a79f4c6685148edc6c56309b8c538e4291a8c705899c3dc"
+        ],
+        "score_file": "EMSR802_1_sar_rec005.npz",
+        "score_sha256": "a99c107ca593b6230169a0b15bb8e9ae25b2204811d6de86ec779b7180670ec3",
+        "seconds": 44.46743752899965,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.6131328722011014,
+        "iou": 0.13248095325969472,
+        "miss": 0.8633347474681548,
+        "fpr": 0.0022975735613260644,
+        "matched_recall": [
+          0.490710222019167,
+          0.7259406716052605
+        ],
+        "tp": 25127,
+        "fp": 5807,
+        "fn": 158731,
+        "tn": 2521642,
+        "fdp": 0.1877222473653585,
+        "predicted_flood_fraction": 0.011409257601592147,
+        "mean_scored_entropy": 0.05853094460139256,
+        "parameter_delta_l2": 4.038358688354492,
+        "parameter_relative_l2": 0.1068599610890307,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96057176,
+          "selected_pixels": 95611716,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96057176,
+          "selected_pixels": 95611716,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e846eaea2cf87f6e7c0937401b043de3996ee50fb62a0df2b89d35775a906c27"
+        ],
+        "score_file": "EMSR802_1_sar_rec002.npz",
+        "score_sha256": "fd47b690e1ad8d7edbcd66595ab36b5959f68f5a6aefbf7a6f9a151b8b2013f3",
+        "seconds": 44.42007867399934,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.7502945403296167,
+        "iou": 0.4175071324294152,
+        "miss": 0.5240239750242035,
+        "fpr": 0.010187347004825814,
+        "matched_recall": [
+          0.6796331951832393,
+          0.935428428461095
+        ],
+        "tp": 87512,
+        "fp": 25748,
+        "fn": 96346,
+        "tn": 2501701,
+        "fdp": 0.2273353346282889,
+        "predicted_flood_fraction": 0.04177321122248421,
+        "mean_scored_entropy": 0.08329761724005934,
+        "parameter_delta_l2": 3.191727876663208,
+        "parameter_relative_l2": 0.0844883372306171,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90499004,
+          "selected_pixels": 89973415,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90499004,
+          "selected_pixels": 89973415,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a01656735f6effe9b93f143f6985334a6986219356372272bedfbe56572be185"
+        ],
+        "score_file": "EMSR802_2_sar_rec005.npz",
+        "score_sha256": "9579fe7ccb5e15c1f4bf00bbfada665a9baba1054c3234260c995110092fd64e",
+        "seconds": 44.39911029599989,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.6135956993248878,
+        "iou": 0.04286670770294057,
+        "miss": 0.9568199371253903,
+        "fpr": 0.0005317614717448304,
+        "matched_recall": [
+          0.49075917283990905,
+          0.737063385873881
+        ],
+        "tp": 7939,
+        "fp": 1344,
+        "fn": 175919,
+        "tn": 2526105,
+        "fdp": 0.1447807820747603,
+        "predicted_flood_fraction": 0.0034238099927451963,
+        "mean_scored_entropy": 0.030450049420643225,
+        "parameter_delta_l2": 5.467117786407471,
+        "parameter_relative_l2": 0.14472026095796134,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95342878,
+          "selected_pixels": 94870897,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95342878,
+          "selected_pixels": 94870897,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cc86fdaf443f7f390de920b506f11a4cea34c6c6f0870023a723faffc22d9247"
+        ],
+        "score_file": "EMSR802_2_sar_rec002.npz",
+        "score_sha256": "a9c664fc75103223fbd58bb4f0e0f14a3610b9078af0bc572812b9e6a6c20610",
+        "seconds": 44.487587399000404,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR838": {
+    "support": [
+      873494,
+      1953776
+    ],
+    "truth_file": "../truth/EMSR838_truth.npy",
+    "truth_sha256": "a535153d3dfa8ae83afb70186cb500b048ba24b9c7ec68029707bd5e622945a8",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.36888833797660153,
+        "iou": 0.025720211144331716,
+        "miss": 0.9739608972700442,
+        "fpr": 0.005543112414115026,
+        "matched_recall": [
+          0.05892427423657175,
+          0.10641630051265379
+        ],
+        "tp": 22745,
+        "fp": 10830,
+        "fn": 850749,
+        "tn": 1942946,
+        "fdp": 0.3225614296351452,
+        "predicted_flood_fraction": 0.011875413384643136,
+        "mean_scored_entropy": 0.07384076271665584,
+        "parameter_delta_l2": 2.838810682296753,
+        "parameter_relative_l2": 0.07512266230076414,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 85141870,
+          "selected_pixels": 83589910,
+          "recoveries": 8,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 85141870,
+          "selected_pixels": 83589910,
+          "recoveries": 8,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "1f337ae6a158fdf3253abf2764f539cf55cbd2bc3016219f68d82e29d5357dc2"
+        ],
+        "score_file": "EMSR838_0_sar_rec005.npz",
+        "score_sha256": "29fc3d9f29e6b06706a379785d567426273f98cfa1a80a11e68f808408d22a4b",
+        "seconds": 44.401801148999766,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.5781892125182049,
+        "iou": 0.23880353579926714,
+        "miss": 0.726781179950864,
+        "fpr": 0.06443113233042068,
+        "matched_recall": [
+          0.14896038209764464,
+          0.2397555106274342
+        ],
+        "tp": 238655,
+        "fp": 125884,
+        "fn": 634839,
+        "tn": 1827892,
+        "fdp": 0.34532381994793426,
+        "predicted_flood_fraction": 0.12893674817049663,
+        "mean_scored_entropy": 0.2561797081846993,
+        "parameter_delta_l2": 0.4295232892036438,
+        "parameter_relative_l2": 0.011366356061142151,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92664660,
+          "selected_pixels": 91594504,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92664660,
+          "selected_pixels": 91594504,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "38eeda1027db3bb6ccfdbab29cbd23bd6eaecad7df81dc82f2bf23d4cdedfad5"
+        ],
+        "score_file": "EMSR838_0_sar_rec002.npz",
+        "score_sha256": "ee515dbe1e321db4758e628e7b4c731c99e2982fc7ad048f16195806f5cad3b5",
+        "seconds": 44.51781632799975,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.4336501824350489,
+        "iou": 0.0671041226802978,
+        "miss": 0.9308672984588331,
+        "fpr": 0.013515367165939186,
+        "matched_recall": [
+          0.09003381820596364,
+          0.16042010591944536
+        ],
+        "tp": 60387,
+        "fp": 26406,
+        "fn": 813107,
+        "tn": 1927370,
+        "fdp": 0.3042411254363831,
+        "predicted_flood_fraction": 0.03069851835869938,
+        "mean_scored_entropy": 0.1443514861013792,
+        "parameter_delta_l2": 1.4194356203079224,
+        "parameter_relative_l2": 0.03756002050830558,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90675996,
+          "selected_pixels": 89904476,
+          "recoveries": 8,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90675996,
+          "selected_pixels": 89904476,
+          "recoveries": 8,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "73a4da4a30c2a824832e4441fd9a6ebf549f47070b122d871a47bf0f4617c46f"
+        ],
+        "score_file": "EMSR838_1_sar_rec005.npz",
+        "score_sha256": "e2c996ddf71e34ee2fcb5dfdad30ffcf0535cc9de923e9d1717db9f7514607d7",
+        "seconds": 44.33924706400012,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.319775314640346,
+        "iou": 0.0008548260480487766,
+        "miss": 0.9991448138166948,
+        "fpr": 0.0001883532196116648,
+        "matched_recall": [
+          0.04058413681147209,
+          0.0741733772641827
+        ],
+        "tp": 747,
+        "fp": 368,
+        "fn": 872747,
+        "tn": 1953408,
+        "fdp": 0.33004484304932735,
+        "predicted_flood_fraction": 0.0003943733707781712,
+        "mean_scored_entropy": 0.04181834957722963,
+        "parameter_delta_l2": 4.22620153427124,
+        "parameter_relative_l2": 0.11183051490917577,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96512547,
+          "selected_pixels": 96020914,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96512547,
+          "selected_pixels": 96020914,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "489d47a9d6cfd0578b788814dd873e4accd235bb09db22640f5a6433526172ca"
+        ],
+        "score_file": "EMSR838_1_sar_rec002.npz",
+        "score_sha256": "f4b07d473820b80d6bd802244a459f07ef6c089c78c13251631dd7db65f82388",
+        "seconds": 44.45193375599956,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.413041950711927,
+        "iou": 0.025924969292700065,
+        "miss": 0.9736861386569341,
+        "fpr": 0.006706500642857728,
+        "matched_recall": [
+          0.06498499131075886,
+          0.13054812053660358
+        ],
+        "tp": 22985,
+        "fp": 13103,
+        "fn": 850509,
+        "tn": 1940673,
+        "fdp": 0.36308468188871645,
+        "predicted_flood_fraction": 0.012764256685778153,
+        "mean_scored_entropy": 0.08201764853010242,
+        "parameter_delta_l2": 3.088282346725464,
+        "parameter_relative_l2": 0.08175002708761168,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 88290608,
+          "selected_pixels": 87329208,
+          "recoveries": 8,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 88290608,
+          "selected_pixels": 87329208,
+          "recoveries": 8,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a075e5332bd53155f08d7fba79124e795185a294e596cd092bb7e53412c97258"
+        ],
+        "score_file": "EMSR838_2_sar_rec005.npz",
+        "score_sha256": "ccd454fb57b0a1e33dc4f09df1b104488ba25d4bc26b1a1adb5b15a3ac5d4764",
+        "seconds": 44.447254452999914,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.3878891097309606,
+        "iou": 0.008244773921300196,
+        "miss": 0.9917194622973942,
+        "fpr": 0.0019393216008385813,
+        "matched_recall": [
+          0.053684398519051074,
+          0.1112623555513833
+        ],
+        "tp": 7233,
+        "fp": 3789,
+        "fn": 866261,
+        "tn": 1949987,
+        "fdp": 0.3437670114316821,
+        "predicted_flood_fraction": 0.0038984603522125585,
+        "mean_scored_entropy": 0.047994965658794596,
+        "parameter_delta_l2": 4.227992534637451,
+        "parameter_relative_l2": 0.11191933425365577,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94583409,
+          "selected_pixels": 93948626,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94583409,
+          "selected_pixels": 93948626,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c753bc8df8bc8d2ab7affe2c1645061b5079d6edbef3966c68b923f13bce6ee0"
+        ],
+        "score_file": "EMSR838_2_sar_rec002.npz",
+        "score_sha256": "4aef7cc23cf64d5ff48b4733d390ef17f5b6817411ae02914ff69be8afdcbfe6",
+        "seconds": 44.528154921999885,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR843": {
+    "support": [
+      1215,
+      796157
+    ],
+    "truth_file": "../truth/EMSR843_truth.npy",
+    "truth_sha256": "86212f57ca72a49203ad8215f2174cb558a4a6fa0f86fcbbaf80445a08cbf646",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.1376647665476957,
+        "iou": 0.10944976076555024,
+        "miss": 0.8493827160493828,
+        "fpr": 0.0005740073879900573,
+        "matched_recall": [
+          0.3662551440329218,
+          0.4378600823045268
+        ],
+        "tp": 183,
+        "fp": 457,
+        "fn": 1032,
+        "tn": 795700,
+        "fdp": 0.7140625,
+        "predicted_flood_fraction": 0.0008026366614328068,
+        "mean_scored_entropy": 0.038647205065325034,
+        "parameter_delta_l2": 1.429048776626587,
+        "parameter_relative_l2": 0.03781652271752902,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101608791,
+          "selected_pixels": 101203416,
+          "recoveries": 13,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101608791,
+          "selected_pixels": 101203416,
+          "recoveries": 13,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "491150f6ac82be3ec4877187af3c1bbde340163946fdac9d5787dc6e5e5d93fe"
+        ],
+        "score_file": "EMSR843_0_sar_rec005.npz",
+        "score_sha256": "bdf41ef9ad0e53fc72709fbbc061ca28cc747d5a71953a2847b785974da8ea25",
+        "seconds": 42.973315203999846,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.10948330460362211,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.35720164609053495,
+          0.4633744855967078
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 1215,
+        "tn": 796157,
+        "fdp": null,
+        "predicted_flood_fraction": 0.0,
+        "mean_scored_entropy": 0.00617777535624465,
+        "parameter_delta_l2": 4.201782703399658,
+        "parameter_relative_l2": 0.1111906141036876,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 102891871,
+          "selected_pixels": 102657303,
+          "recoveries": 6,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 102891871,
+          "selected_pixels": 102657303,
+          "recoveries": 6,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ffdf4b28837660c665ed71704b73d93f96dc57b39aaa3ffdbf722d6d4efd1f18"
+        ],
+        "score_file": "EMSR843_0_sar_rec002.npz",
+        "score_sha256": "6a3a4de4ce18af4b1f41f3d7fb1418f7a3078486330d28fb39af84debfa184a7",
+        "seconds": 42.7566414060002,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.1317824229862348,
+        "iou": 0.10262257696693272,
+        "miss": 0.8518518518518519,
+        "fpr": 0.0006770021490736124,
+        "matched_recall": [
+          0.44362139917695476,
+          0.5818930041152264
+        ],
+        "tp": 180,
+        "fp": 539,
+        "fn": 1035,
+        "tn": 795618,
+        "fdp": 0.7496522948539638,
+        "predicted_flood_fraction": 0.0009017121243284188,
+        "mean_scored_entropy": 0.027664758950055806,
+        "parameter_delta_l2": 3.449108362197876,
+        "parameter_relative_l2": 0.09126766932297861,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 100314699,
+          "selected_pixels": 99979484,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 100314699,
+          "selected_pixels": 99979484,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b9917d0f431e4da5e5042724e975d5503ce09d1faf0a3b12fa68774bfc5d2b1c"
+        ],
+        "score_file": "EMSR843_1_sar_rec005.npz",
+        "score_sha256": "5e2b20228cd9fa5f7e51a52b4b0591b7084869c10f9d0f3f3bc5bbb3732a4c1e",
+        "seconds": 42.651970762999554,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.14272389400916485,
+        "iou": 0.11124896608767576,
+        "miss": 0.7786008230452675,
+        "fpr": 0.0015110085071160587,
+        "matched_recall": [
+          0.4246913580246914,
+          0.5786008230452675
+        ],
+        "tp": 269,
+        "fp": 1203,
+        "fn": 946,
+        "tn": 794954,
+        "fdp": 0.8172554347826086,
+        "predicted_flood_fraction": 0.0018460643212954556,
+        "mean_scored_entropy": 0.05413260201889326,
+        "parameter_delta_l2": 1.9565761089324951,
+        "parameter_relative_l2": 0.05177342158119369,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101876172,
+          "selected_pixels": 101629125,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101876172,
+          "selected_pixels": 101629125,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2d7c284764c6cea0ed39616b579edfc3c99f7b89aecbd5079206f87112abfbd0"
+        ],
+        "score_file": "EMSR843_1_sar_rec002.npz",
+        "score_sha256": "74d5ec2ed86bcfd1d2acb878dbef681f94bc7160aec1c7132841c6a45df70689",
+        "seconds": 42.62646434499948,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.06708705404051724,
+        "iou": 0.09029089535323007,
+        "miss": 0.8032921810699588,
+        "fpr": 0.0017986402179469628,
+        "matched_recall": [
+          0.3654320987654321,
+          0.4740740740740741
+        ],
+        "tp": 239,
+        "fp": 1432,
+        "fn": 976,
+        "tn": 794725,
+        "fdp": 0.8569718731298623,
+        "predicted_flood_fraction": 0.002095634158209719,
+        "mean_scored_entropy": 0.07493656692331267,
+        "parameter_delta_l2": 1.4341803789138794,
+        "parameter_relative_l2": 0.037964237612226774,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 99671019,
+          "selected_pixels": 99303146,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 99671019,
+          "selected_pixels": 99303146,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b5daea355ef465d32712bba8c37ecec3c138322f540e1aa1daf21f7332f553b6"
+        ],
+        "score_file": "EMSR843_2_sar_rec005.npz",
+        "score_sha256": "7aef48d3cb1863289c2c6fc0fa5870d5c702cd1902338ef46560d09c7563d0ae",
+        "seconds": 42.721817982000175,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.07063996850227944,
+        "iou": 0.09914872308462694,
+        "miss": 0.837037037037037,
+        "fpr": 0.0009822183313090258,
+        "matched_recall": [
+          0.3983539094650206,
+          0.5374485596707819
+        ],
+        "tp": 198,
+        "fp": 782,
+        "fn": 1017,
+        "tn": 795375,
+        "fdp": 0.7979591836734694,
+        "predicted_flood_fraction": 0.0012290373878189854,
+        "mean_scored_entropy": 0.04727174013414395,
+        "parameter_delta_l2": 2.365163803100586,
+        "parameter_relative_l2": 0.0626083315131872,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101316068,
+          "selected_pixels": 101090953,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101316068,
+          "selected_pixels": 101090953,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "6c6a355c8c14f8a430d089aafb265b9fce9b2ed7eddb66036d7d0e33ca494da8"
+        ],
+        "score_file": "EMSR843_2_sar_rec002.npz",
+        "score_sha256": "933f6eb6a30bd78727e8858f1b4645e35d56606db42c0fe3f4509792bf142856",
+        "seconds": 42.80769066399989,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR845": {
+    "support": [
+      409488,
+      1429806
+    ],
+    "truth_file": "../truth/EMSR845_truth.npy",
+    "truth_sha256": "e5e103372d7a479dfcf5e058c105e24732ea85657e006d6d55562bd5b3057b9d",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.5905208638640648,
+        "iou": 0.0768739070132063,
+        "miss": 0.922171101473059,
+        "fpr": 0.003557825327352102,
+        "matched_recall": [
+          0.20973264173797523,
+          0.3434442523346228
+        ],
+        "tp": 31870,
+        "fp": 5087,
+        "fn": 377618,
+        "tn": 1424719,
+        "fdp": 0.13764645398706604,
+        "predicted_flood_fraction": 0.020093035697392587,
+        "mean_scored_entropy": 0.10551132590052137,
+        "parameter_delta_l2": 1.4033617973327637,
+        "parameter_relative_l2": 0.037136775285602566,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 87924275,
+          "selected_pixels": 86293899,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 87924275,
+          "selected_pixels": 86293899,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "79b47f5db7d0d9ecaa1344f8e9f766ef7944a7bc795151a682d280a1251b0ce9"
+        ],
+        "score_file": "EMSR845_0_sar_rec005.npz",
+        "score_sha256": "73f5d498961da17a4e7ba89255c3a9efbc9aa4dbe4b781cc06dac0639ded8252",
+        "seconds": 43.631865291000395,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.39401342333010014,
+        "iou": 0.00079360428204452,
+        "miss": 0.9992063259485016,
+        "fpr": 2.5178240964158774e-05,
+        "matched_recall": [
+          0.11733677177353183,
+          0.190115461258938
+        ],
+        "tp": 325,
+        "fp": 36,
+        "fn": 409163,
+        "tn": 1429770,
+        "fdp": 0.0997229916897507,
+        "predicted_flood_fraction": 0.0001962709604881003,
+        "mean_scored_entropy": 0.013040868209908562,
+        "parameter_delta_l2": 4.329333782196045,
+        "parameter_relative_l2": 0.11456596304057647,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94941092,
+          "selected_pixels": 93908274,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94941092,
+          "selected_pixels": 93908274,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "24e2379fd2deba6adacab3d3529d02138bc317896b50c7f8c417a584f424f807"
+        ],
+        "score_file": "EMSR845_0_sar_rec002.npz",
+        "score_sha256": "67a012fbd7432207287069c1244db85ff20c405821f61c951efad36598f9ebdf",
+        "seconds": 43.54623458700007,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.4939438296954618,
+        "iou": 0.004881608782990522,
+        "miss": 0.9951158519907787,
+        "fpr": 0.00014897125903793942,
+        "matched_recall": [
+          0.17957058570702927,
+          0.28015717188293676
+        ],
+        "tp": 2000,
+        "fp": 213,
+        "fn": 407488,
+        "tn": 1429593,
+        "fdp": 0.09624943515589697,
+        "predicted_flood_fraction": 0.001203179045873036,
+        "mean_scored_entropy": 0.04498510778253394,
+        "parameter_delta_l2": 3.5687716007232666,
+        "parameter_relative_l2": 0.0944341064820862,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90056707,
+          "selected_pixels": 89124581,
+          "recoveries": 8,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90056707,
+          "selected_pixels": 89124581,
+          "recoveries": 8,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cba4abe1619c603ffedcef2ff44311fef040e3a109e88f6fca0fbb6819ceddf5"
+        ],
+        "score_file": "EMSR845_1_sar_rec005.npz",
+        "score_sha256": "3b831ef01babefe8a688a167814cd2046c277b54715450924469727e1c1db0a9",
+        "seconds": 43.492406860999836,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.43183372264935005,
+        "iou": 6.837139340899768e-05,
+        "miss": 0.9999316219278709,
+        "fpr": 2.7975823293509747e-05,
+        "matched_recall": [
+          0.15107646622123236,
+          0.2374648341343336
+        ],
+        "tp": 28,
+        "fp": 40,
+        "fn": 409460,
+        "tn": 1429766,
+        "fdp": 0.5882352941176471,
+        "predicted_flood_fraction": 3.697070723875574e-05,
+        "mean_scored_entropy": 0.02135045274350094,
+        "parameter_delta_l2": 4.850220680236816,
+        "parameter_relative_l2": 0.12834283261116344,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96022326,
+          "selected_pixels": 95442634,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96022326,
+          "selected_pixels": 95442634,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0b7c51f30f8e6491e1f89f4aaef15ee6a91dd64aa713200d24d096ac503bc6a8"
+        ],
+        "score_file": "EMSR845_1_sar_rec002.npz",
+        "score_sha256": "373e38a8d322acf9c172217e92b73c7fbdd2650161389bf697346cb5a1e565b2",
+        "seconds": 43.488116145000276,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.6024488864784104,
+        "iou": 0.05526665245037221,
+        "miss": 0.9443036181768453,
+        "fpr": 0.002226875534163376,
+        "matched_recall": [
+          0.217762181065135,
+          0.3664307623178213
+        ],
+        "tp": 22807,
+        "fp": 3184,
+        "fn": 386681,
+        "tn": 1426622,
+        "fdp": 0.12250394367280981,
+        "predicted_flood_fraction": 0.014130965468272066,
+        "mean_scored_entropy": 0.08525953080902045,
+        "parameter_delta_l2": 2.3467047214508057,
+        "parameter_relative_l2": 0.062119700534714,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 87959065,
+          "selected_pixels": 86974183,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 87959065,
+          "selected_pixels": 86974183,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "981f64ea8e529fbf3dca03d35011339e0a75ea7c6b4098cbd298524114514370"
+        ],
+        "score_file": "EMSR845_2_sar_rec005.npz",
+        "score_sha256": "d44c6572de58f66529d86e4129947882eb61e6f92a6cf83ae3b52a6361294bae",
+        "seconds": 43.54447911100033,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.30901220267637125,
+        "iou": 0.00030525775965225036,
+        "miss": 0.9996947407494237,
+        "fpr": 1.3987911646754874e-06,
+        "matched_recall": [
+          0.08296702223264174,
+          0.14537422342046655
+        ],
+        "tp": 125,
+        "fp": 2,
+        "fn": 409363,
+        "tn": 1429804,
+        "fdp": 0.015748031496062992,
+        "predicted_flood_fraction": 6.904823263708793e-05,
+        "mean_scored_entropy": 0.01155026561765619,
+        "parameter_delta_l2": 5.799553871154785,
+        "parameter_relative_l2": 0.1535201878693748,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95431623,
+          "selected_pixels": 94816055,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95431623,
+          "selected_pixels": 94816055,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "4d0b74dcc6d3ba75f1d2e554ead1fdc9fb359da7106a1f3e02b8c9df5186ece4"
+        ],
+        "score_file": "EMSR845_2_sar_rec002.npz",
+        "score_sha256": "92b53a28168bb872f6027261ac1bfc61aec8f27c75d1c2c0593953f4f323967d",
+        "seconds": 43.693719831000635,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR848": {
+    "support": [
+      650325,
+      2302449
+    ],
+    "truth_file": "../truth/EMSR848_truth.npy",
+    "truth_sha256": "5f44e2a4612ebfac9caa0fd3d81595381627d1e946ee489c97b5ff455d6d19e9",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.2684500761937926,
+        "iou": 0.026145825344623543,
+        "miss": 0.9732641371621882,
+        "fpr": 0.0063740825529686,
+        "matched_recall": [
+          0.050098027909122364,
+          0.08242494137546612
+        ],
+        "tp": 17387,
+        "fp": 14676,
+        "fn": 632938,
+        "tn": 2287773,
+        "fdp": 0.45772385615818856,
+        "predicted_flood_fraction": 0.010858602791815426,
+        "mean_scored_entropy": 0.057360713500137994,
+        "parameter_delta_l2": 2.159008264541626,
+        "parameter_relative_l2": 0.05713323885004494,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90725490,
+          "selected_pixels": 88674228,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90725490,
+          "selected_pixels": 88674228,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "4f75eccbf2c91e8711b1e2729e603f5dc31920664c39c56c5fef51c837e39e55"
+        ],
+        "score_file": "EMSR848_0_sar_rec005.npz",
+        "score_sha256": "d57c88811aac7f73c966b43ddb8dd02a29189138ef084c233d46476edd278af6",
+        "seconds": 44.5569990920003,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.28556119554167475,
+        "iou": 0.027628084973445797,
+        "miss": 0.9717141429285358,
+        "fpr": 0.006724578915754485,
+        "matched_recall": [
+          0.05349479106600546,
+          0.09021643024641525
+        ],
+        "tp": 18395,
+        "fp": 15483,
+        "fn": 631930,
+        "tn": 2286966,
+        "fdp": 0.4570222563315426,
+        "predicted_flood_fraction": 0.011473279025079467,
+        "mean_scored_entropy": 0.05659317326601184,
+        "parameter_delta_l2": 2.2473337650299072,
+        "parameter_relative_l2": 0.059470572152017315,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95375325,
+          "selected_pixels": 94005904,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95375325,
+          "selected_pixels": 94005904,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3dc00fabbd3489f42a060d6335377a0b1de9903f36e87f7339ad90169e9735a9"
+        ],
+        "score_file": "EMSR848_0_sar_rec002.npz",
+        "score_sha256": "f40d202f1921fda69dbf92a80b093579fdec276053c5aec0fe90a52e413c4614",
+        "seconds": 44.69951556700016,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.30089005014542863,
+        "iou": 0.02648810870319263,
+        "miss": 0.9729919655556837,
+        "fpr": 0.0055440967422079705,
+        "matched_recall": [
+          0.056893091915580674,
+          0.1003421366239957
+        ],
+        "tp": 17564,
+        "fp": 12765,
+        "fn": 632761,
+        "tn": 2289684,
+        "fdp": 0.42088430215305483,
+        "predicted_flood_fraction": 0.010271358390449117,
+        "mean_scored_entropy": 0.06945028901599219,
+        "parameter_delta_l2": 2.5417933464050293,
+        "parameter_relative_l2": 0.06725899283698193,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92582608,
+          "selected_pixels": 91604221,
+          "recoveries": 8,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92582608,
+          "selected_pixels": 91604221,
+          "recoveries": 8,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2e36ec07433b1544cb962e784897ee8f617f621e9ad2ec092e29e9a273e85edd"
+        ],
+        "score_file": "EMSR848_1_sar_rec005.npz",
+        "score_sha256": "fb77fe43667228d0c4f3b8fe97e1e1cd08a97ee42a3c49cea32d82c80ea1dc7a",
+        "seconds": 44.60012173399991,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.2505245946389345,
+        "iou": 0.005151861253410333,
+        "miss": 0.9948256640910315,
+        "fpr": 0.0012321662716524883,
+        "matched_recall": [
+          0.0439334179064314,
+          0.07334947910660054
+        ],
+        "tp": 3365,
+        "fp": 2837,
+        "fn": 646960,
+        "tn": 2299612,
+        "fdp": 0.45743308610125766,
+        "predicted_flood_fraction": 0.002100397795428976,
+        "mean_scored_entropy": 0.03696018025737533,
+        "parameter_delta_l2": 3.860520839691162,
+        "parameter_relative_l2": 0.10215415185937461,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97282832,
+          "selected_pixels": 96661895,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97282832,
+          "selected_pixels": 96661895,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "4eda7a18458e9e6c172ec4de37faa81481921dd3be8cdcad6db1a1ddf60c78ca"
+        ],
+        "score_file": "EMSR848_1_sar_rec002.npz",
+        "score_sha256": "0b16e32e1b5f565221d12da8766066a044b872f417b15a329ba95758b31b155f",
+        "seconds": 44.759032703999765,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.6617910337676116,
+        "iou": 0.35214366331978675,
+        "miss": 0.6118679121977473,
+        "fpr": 0.028865785952262135,
+        "matched_recall": [
+          0.3531480413639334,
+          0.45019028947064926
+        ],
+        "tp": 252412,
+        "fp": 66462,
+        "fn": 397913,
+        "tn": 2235987,
+        "fdp": 0.2084271530447763,
+        "predicted_flood_fraction": 0.10799133289577868,
+        "mean_scored_entropy": 0.17746183783811062,
+        "parameter_delta_l2": 0.609639048576355,
+        "parameter_relative_l2": 0.01613777599953792,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89508321,
+          "selected_pixels": 88308558,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89508321,
+          "selected_pixels": 88308558,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a893e35b511c237ef46046a7c52cb56f029ece9a241d684c4d33afd2615e5f87"
+        ],
+        "score_file": "EMSR848_2_sar_rec005.npz",
+        "score_sha256": "2b3804b2082ccfd11135c728faf25a4ec589dec9d5b6dae69bedc92d3523d74d",
+        "seconds": 44.61100758399971,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.26627720693143225,
+        "iou": 0.005580906280320599,
+        "miss": 0.9944012609080075,
+        "fpr": 0.0009025172761698522,
+        "matched_recall": [
+          0.05306731249759736,
+          0.09961327028793296
+        ],
+        "tp": 3641,
+        "fp": 2078,
+        "fn": 646684,
+        "tn": 2300371,
+        "fdp": 0.3633502360552544,
+        "predicted_flood_fraction": 0.0019368227978165617,
+        "mean_scored_entropy": 0.024511519692062066,
+        "parameter_delta_l2": 4.750504970550537,
+        "parameter_relative_l2": 0.12575077872465767,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95252740,
+          "selected_pixels": 94360911,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95252740,
+          "selected_pixels": 94360911,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0c15d5569d627db15724f82a073fb9ec060aefd8c3440259aa237daae57516c9"
+        ],
+        "score_file": "EMSR848_2_sar_rec002.npz",
+        "score_sha256": "447da140d056c46d3e6acfb08c65aef16437a976491ddc10953a734bb25fda6e",
+        "seconds": 44.68576832399958,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR850": {
+    "support": [
+      168540,
+      2158273
+    ],
+    "truth_file": "../truth/EMSR850_truth.npy",
+    "truth_sha256": "e00fc8be9cb6264b0ccc364190cad58f70f28dcb5f49ada97c418c7ad1a00490",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.5389768684190316,
+        "iou": 0.32122378639690247,
+        "miss": 0.5742079031683873,
+        "fpr": 0.025420787824339184,
+        "matched_recall": [
+          0.3756378307820102,
+          0.6051026462560817
+        ],
+        "tp": 71763,
+        "fp": 54865,
+        "fn": 96777,
+        "tn": 2103408,
+        "fdp": 0.4332770003474745,
+        "predicted_flood_fraction": 0.05442121906659452,
+        "mean_scored_entropy": 0.12993774260210025,
+        "parameter_delta_l2": 0.23037873208522797,
+        "parameter_relative_l2": 0.006096448699324592,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91725650,
+          "selected_pixels": 90629455,
+          "recoveries": 14,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91725650,
+          "selected_pixels": 90629455,
+          "recoveries": 14,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "8de62d0a2d1326ae38a3b5952c0e162b845c435c809751c44c87547da05635b9"
+        ],
+        "score_file": "EMSR850_0_sar_rec005.npz",
+        "score_sha256": "92df3e0c7b5c137fd6adfceac777add4b06cbf1d83f766d443db19340f1c230f",
+        "seconds": 44.093975495999985,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.5525601385883109,
+        "iou": 0.28503002257225335,
+        "miss": 0.6561053755784977,
+        "fpr": 0.016127246182480157,
+        "matched_recall": [
+          0.3858787231517741,
+          0.6270914916340334
+        ],
+        "tp": 57960,
+        "fp": 34807,
+        "fn": 110580,
+        "tn": 2123466,
+        "fdp": 0.3752088565977125,
+        "predicted_flood_fraction": 0.03986869593731856,
+        "mean_scored_entropy": 0.08199616817385336,
+        "parameter_delta_l2": 1.387062430381775,
+        "parameter_relative_l2": 0.03670544964391352,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96000077,
+          "selected_pixels": 95167037,
+          "recoveries": 6,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96000077,
+          "selected_pixels": 95167037,
+          "recoveries": 6,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "aaef347f2538a99105c166ee1baebec05944dbf836224086aac45cd2ba2d49d2"
+        ],
+        "score_file": "EMSR850_0_sar_rec002.npz",
+        "score_sha256": "22b2fee627d7cb9cd96ad67d4b7cf6f06d8584ef47ec986bbd5095324fec09e9",
+        "seconds": 43.83337652099999,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.5871102225258484,
+        "iou": 0.3469457657535965,
+        "miss": 0.5732941734899727,
+        "fpr": 0.01795231650490925,
+        "matched_recall": [
+          0.4551441794232823,
+          0.7124718167793995
+        ],
+        "tp": 71917,
+        "fp": 38746,
+        "fn": 96623,
+        "tn": 2119527,
+        "fdp": 0.35012605839350097,
+        "predicted_flood_fraction": 0.04755990275110204,
+        "mean_scored_entropy": 0.1147411916060396,
+        "parameter_delta_l2": 1.2051717042922974,
+        "parameter_relative_l2": 0.031890332524858386,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89768623,
+          "selected_pixels": 89082451,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89768623,
+          "selected_pixels": 89082451,
+          "recoveries": 11,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "6e7e47c3827b0f0363f6b3c865ec5786ad21553316af854cdc86c0ac83e4e98e"
+        ],
+        "score_file": "EMSR850_1_sar_rec005.npz",
+        "score_sha256": "53d44256a0f6395b2feabeb4d164954baa6768a549aec06bf648f5152d182da8",
+        "seconds": 43.88047771000038,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.4297906351640761,
+        "iou": 0.01339775320864333,
+        "miss": 0.9865907203037855,
+        "fpr": 6.718334520239099e-05,
+        "matched_recall": [
+          0.30814050077133026,
+          0.4695443218227127
+        ],
+        "tp": 2260,
+        "fp": 145,
+        "fn": 166280,
+        "tn": 2158128,
+        "fdp": 0.060291060291060294,
+        "predicted_flood_fraction": 0.0010336026143914444,
+        "mean_scored_entropy": 0.018768301138828745,
+        "parameter_delta_l2": 5.38075590133667,
+        "parameter_relative_l2": 0.14238145014322603,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95821759,
+          "selected_pixels": 95305762,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95821759,
+          "selected_pixels": 95305762,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e006c7f3c69c76c410cb097d5bb1e13ce78c33986bc408edba43d532474c0b58"
+        ],
+        "score_file": "EMSR850_1_sar_rec002.npz",
+        "score_sha256": "ad94cd4d69e93abfc54ed0a30ecbdc5286cc40141f9e396bea1999a50989bbd0",
+        "seconds": 44.04420436300006,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.5341825524190741,
+        "iou": 0.3585378240995967,
+        "miss": 0.5099323602705589,
+        "fpr": 0.028647441727714704,
+        "matched_recall": [
+          0.3861694553221787,
+          0.6678651952058858
+        ],
+        "tp": 82596,
+        "fp": 61829,
+        "fn": 85944,
+        "tn": 2096444,
+        "fdp": 0.4281045525359183,
+        "predicted_flood_fraction": 0.06206987841309121,
+        "mean_scored_entropy": 0.14430312681030932,
+        "parameter_delta_l2": 0.23033110797405243,
+        "parameter_relative_l2": 0.006097102596841115,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 88561792,
+          "selected_pixels": 88126735,
+          "recoveries": 12,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 88561792,
+          "selected_pixels": 88126735,
+          "recoveries": 12,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "7a8b8d7ea6a9a3e6d318e170c694c703665cd718918f7864bc008ac379314ec2"
+        ],
+        "score_file": "EMSR850_2_sar_rec005.npz",
+        "score_sha256": "df258b2884fe4e48aa99e63e62e977c8ac6a3aa57726e6e339aab5c1111e4d4b",
+        "seconds": 43.872997716999635,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.6182617058223897,
+        "iou": 0.27296012469151837,
+        "miss": 0.6882757802302124,
+        "fpr": 0.011089885292546401,
+        "matched_recall": [
+          0.49535421858312567,
+          0.7812270084252997
+        ],
+        "tp": 52538,
+        "fp": 23935,
+        "fn": 116002,
+        "tn": 2134338,
+        "fdp": 0.3129862827403136,
+        "predicted_flood_fraction": 0.032865984503266915,
+        "mean_scored_entropy": 0.06639319730491255,
+        "parameter_delta_l2": 3.0044126510620117,
+        "parameter_relative_l2": 0.07952990951980354,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92374329,
+          "selected_pixels": 91951913,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92374329,
+          "selected_pixels": 91951913,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2522a46b5eab1a87bf420cf00d8a951d412d0e0e6b7a0bba4697f5ef3c674720"
+        ],
+        "score_file": "EMSR850_2_sar_rec002.npz",
+        "score_sha256": "bf6231b597c2b0da64e987a7fdcf329b33bf026f6317e0d3e65ac6f0e7ba108e",
+        "seconds": 43.94217293800011,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR851": {
+    "support": [
+      258569,
+      1378671
+    ],
+    "truth_file": "../truth/EMSR851_truth.npy",
+    "truth_sha256": "e279f0b5c3143a9bb88538707496d9ddec866423cf4165c8d9ebeb05c1e070d2",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.6094271318256974,
+        "iou": 0.3314077847513439,
+        "miss": 0.6356794511329664,
+        "fpr": 0.01862590857427189,
+        "matched_recall": [
+          0.37427147105801545,
+          0.49793672095262775
+        ],
+        "tp": 94202,
+        "fp": 25679,
+        "fn": 164367,
+        "tn": 1352992,
+        "fdp": 0.21420408571833735,
+        "predicted_flood_fraction": 0.07322139698517016,
+        "mean_scored_entropy": 0.17661768783688972,
+        "parameter_delta_l2": 0.0,
+        "parameter_relative_l2": 0.0,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91336561,
+          "selected_pixels": 90334153,
+          "recoveries": 12,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91336561,
+          "selected_pixels": 90334153,
+          "recoveries": 12,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "76b35012aed6139ead63d83b1a5d87628c902d7c8741eca0d281b6c8c5000441"
+        ],
+        "score_file": "EMSR851_0_sar_rec005.npz",
+        "score_sha256": "3e8a92ee3b579129a141a851a07f4503b6ad62ebf63d169b5eb7426c892f5af2",
+        "seconds": 43.56522630799918,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.5482977941205854,
+        "iou": 0.060275628259117926,
+        "miss": 0.9386662747661166,
+        "fpr": 0.0032923010638506215,
+        "matched_recall": [
+          0.29734809663958167,
+          0.45016223909285336
+        ],
+        "tp": 15859,
+        "fp": 4539,
+        "fn": 242710,
+        "tn": 1374132,
+        "fdp": 0.22252181586430042,
+        "predicted_flood_fraction": 0.012458772079841685,
+        "mean_scored_entropy": 0.03541295317812227,
+        "parameter_delta_l2": 3.5739147663116455,
+        "parameter_relative_l2": 0.09457551845765479,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95673894,
+          "selected_pixels": 94892720,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95673894,
+          "selected_pixels": 94892720,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "31fc7cd9eefd3150b39cbb7d4a43ac7f4abfafaae86bc30f8e74968172281444"
+        ],
+        "score_file": "EMSR851_0_sar_rec002.npz",
+        "score_sha256": "214a22e5e527feac04f01cec943b544a93172800174b9156d829c905f9c858ad",
+        "seconds": 43.44234431099994,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.5886073884385465,
+        "iou": 0.19367956143293752,
+        "miss": 0.7968240585685059,
+        "fpr": 0.009195812488983957,
+        "matched_recall": [
+          0.3299196732786993,
+          0.48672501343935276
+        ],
+        "tp": 52535,
+        "fp": 12678,
+        "fn": 206034,
+        "tn": 1365993,
+        "fdp": 0.19440909021207428,
+        "predicted_flood_fraction": 0.03983105714495126,
+        "mean_scored_entropy": 0.09562198652281752,
+        "parameter_delta_l2": 2.4406545162200928,
+        "parameter_relative_l2": 0.06458273441315276,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89092302,
+          "selected_pixels": 88028961,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89092302,
+          "selected_pixels": 88028961,
+          "recoveries": 9,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "159fee0c4ba31f2732c58e5d8462c0efca0871046e92643b5c8a445c18f7e06b"
+        ],
+        "score_file": "EMSR851_1_sar_rec005.npz",
+        "score_sha256": "5b8b65576cea334bf2c3dd79b02357911699e0988b2f8e6a941a6e4536f91268",
+        "seconds": 43.3587105609995,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.5722525175212095,
+        "iou": 0.1518396567265359,
+        "miss": 0.8423438231187806,
+        "fpr": 0.007184455174584799,
+        "matched_recall": [
+          0.3095846756571747,
+          0.465732551079209
+        ],
+        "tp": 40765,
+        "fp": 9905,
+        "fn": 217804,
+        "tn": 1368766,
+        "fdp": 0.19548056048944148,
+        "predicted_flood_fraction": 0.030948425398841954,
+        "mean_scored_entropy": 0.07202881386799755,
+        "parameter_delta_l2": 3.464400053024292,
+        "parameter_relative_l2": 0.09167230635817028,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95097891,
+          "selected_pixels": 94228404,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95097891,
+          "selected_pixels": 94228404,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "1889801a58016f1d4b62fe1f2a7136a307f1cabea34d02bd4845fb1cd9526359"
+        ],
+        "score_file": "EMSR851_1_sar_rec002.npz",
+        "score_sha256": "22c229b55fe6d51bfe3b53dab89ac9406d2308691cc2df75c1d2a69e12d7546c",
+        "seconds": 43.54225746999964,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.5766918834762305,
+        "iou": 0.22270514035489036,
+        "miss": 0.7627905897458706,
+        "fpr": 0.01221466180111136,
+        "matched_recall": [
+          0.3145891425499577,
+          0.46792538935448563
+        ],
+        "tp": 61335,
+        "fp": 16840,
+        "fn": 197234,
+        "tn": 1361831,
+        "fdp": 0.21541413495362968,
+        "predicted_flood_fraction": 0.047748039383352474,
+        "mean_scored_entropy": 0.1170217558310128,
+        "parameter_delta_l2": 1.3838189840316772,
+        "parameter_relative_l2": 0.03663111941461273,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89771338,
+          "selected_pixels": 89164898,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89771338,
+          "selected_pixels": 89164898,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "6c08e27c4b20d14153406e01cf87ab7d584ac01222e8ab4ca308e5a847e4e8eb"
+        ],
+        "score_file": "EMSR851_2_sar_rec005.npz",
+        "score_sha256": "30d026cfd45884586d5e0eabeeee21b953e765597c772c7dbc2d4232958d35be",
+        "seconds": 43.36046770499979,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.4908555258573672,
+        "iou": 0.02854102056464072,
+        "miss": 0.9710638166214821,
+        "fpr": 0.002596703637053365,
+        "matched_recall": [
+          0.21373018420615,
+          0.3813024763216008
+        ],
+        "tp": 7482,
+        "fp": 3580,
+        "fn": 251087,
+        "tn": 1375091,
+        "fdp": 0.3236304465738564,
+        "predicted_flood_fraction": 0.0067564926339449315,
+        "mean_scored_entropy": 0.02665409555992226,
+        "parameter_delta_l2": 4.932486534118652,
+        "parameter_relative_l2": 0.1305680188863008,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94680448,
+          "selected_pixels": 94205649,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94680448,
+          "selected_pixels": 94205649,
+          "recoveries": 4,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ae7ec754cf75b5664582069af1aa77a2def3c0b3acf1db5147a46813a5514f4f"
+        ],
+        "score_file": "EMSR851_2_sar_rec002.npz",
+        "score_sha256": "f8d436811912f1d95ad0f6b4707d090fe90cd9f433b800e46251ad9fdf68d75d",
+        "seconds": 43.40902125699995,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR853": {
+    "support": [
+      28110,
+      3043479
+    ],
+    "truth_file": "../truth/EMSR853_truth.npy",
+    "truth_sha256": "89c1059927e2e5a35d6b4d1de12fbb28d6cfa0f27b69052c9e246053ed8b707f",
+    "methods": {
+      "0:sar_rec005": {
+        "ap": 0.17048759901973526,
+        "iou": 0.17577126366473753,
+        "miss": 0.6013162575595873,
+        "fpr": 0.011713240012498854,
+        "matched_recall": [
+          0.4832443970117396,
+          0.5958022056207756
+        ],
+        "tp": 11207,
+        "fp": 35649,
+        "fn": 16903,
+        "tn": 3007830,
+        "fdp": 0.7608203858630699,
+        "predicted_flood_fraction": 0.01525464507132953,
+        "mean_scored_entropy": 0.06441184642346087,
+        "parameter_delta_l2": 1.0244067907333374,
+        "parameter_relative_l2": 0.027108593707491732,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98750469,
+          "selected_pixels": 98125858,
+          "recoveries": 15,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98750469,
+          "selected_pixels": 98125858,
+          "recoveries": 15,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "294f3c51d285e89ed60f6328207e4ed337342e26ee4ef9acaba601ff95e4c86d"
+        ],
+        "score_file": "EMSR853_0_sar_rec005.npz",
+        "score_sha256": "b9167d12c2fce91b6ae9272d325bc120647974d498d1899291105f7fee5aaa88",
+        "seconds": 44.87864919000003,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:sar_rec002": {
+        "ap": 0.17271025125213094,
+        "iou": 0.15685971884605987,
+        "miss": 0.5661330487371042,
+        "fpr": 0.016310610324566065,
+        "matched_recall": [
+          0.46684453930985415,
+          0.5906083244397011
+        ],
+        "tp": 12196,
+        "fp": 49641,
+        "fn": 15914,
+        "tn": 2993838,
+        "fdp": 0.8027718032892929,
+        "predicted_flood_fraction": 0.020131925202232462,
+        "mean_scored_entropy": 0.09895476310484262,
+        "parameter_delta_l2": 0.2303343266248703,
+        "parameter_relative_l2": 0.006095273609902968,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101198740,
+          "selected_pixels": 100792610,
+          "recoveries": 7,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 101198740,
+          "selected_pixels": 100792610,
+          "recoveries": 7,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "bc3ddfbb1034371c49a909582fc6699c728919a8e09d6958e907037727c67276"
+        ],
+        "score_file": "EMSR853_0_sar_rec002.npz",
+        "score_sha256": "afbcea2119ca0b14d2abb83f629124f33800ec5e48f81a595531d443c3aa1e5d",
+        "seconds": 44.77037861000008,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:sar_rec005": {
+        "ap": 0.17133712101679446,
+        "iou": 0.18256015504510775,
+        "miss": 0.5241551049448595,
+        "fpr": 0.01483795353935414,
+        "matched_recall": [
+          0.5342226965492707,
+          0.6620775524724297
+        ],
+        "tp": 13376,
+        "fp": 45159,
+        "fn": 14734,
+        "tn": 2998320,
+        "fdp": 0.7714871444434953,
+        "predicted_flood_fraction": 0.019056911585501837,
+        "mean_scored_entropy": 0.07455334253542428,
+        "parameter_delta_l2": 1.6028376817703247,
+        "parameter_relative_l2": 0.042413065684316444,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96887781,
+          "selected_pixels": 96401610,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96887781,
+          "selected_pixels": 96401610,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9db0e5aece185dada1be81d313278c379d60f20c91ddc893e10eecf6284c0b5f"
+        ],
+        "score_file": "EMSR853_1_sar_rec005.npz",
+        "score_sha256": "a926d50a9f2dbde2c4a96603e3390bae4c1d553c987f5063d510a7397759d207",
+        "seconds": 44.766067954999926,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:sar_rec002": {
+        "ap": 0.17196583979024083,
+        "iou": 0.18105232817126538,
+        "miss": 0.5083955887584489,
+        "fpr": 0.015842396152560934,
+        "matched_recall": [
+          0.5359302739238705,
+          0.6613304873710424
+        ],
+        "tp": 13819,
+        "fp": 48216,
+        "fn": 14291,
+        "tn": 2995263,
+        "fdp": 0.7772386555976465,
+        "predicted_flood_fraction": 0.02019638695150946,
+        "mean_scored_entropy": 0.08015536783793797,
+        "parameter_delta_l2": 1.413610816001892,
+        "parameter_relative_l2": 0.03740588898866406,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 99701558,
+          "selected_pixels": 99388486,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 99701558,
+          "selected_pixels": 99388486,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5b75101a948788164224cf184e53c0c54233877468b9b33950128cca545a8ca8"
+        ],
+        "score_file": "EMSR853_1_sar_rec002.npz",
+        "score_sha256": "bb9ef9ff3f9ba5eff3655869a31657934232c53fa94df95acf6536b85cb00252",
+        "seconds": 44.77256153500002,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:sar_rec005": {
+        "ap": 0.17485605895978265,
+        "iou": 0.15732469732877227,
+        "miss": 0.4780860903593027,
+        "fpr": 0.021404123373284324,
+        "matched_recall": [
+          0.5077196727143365,
+          0.6678762006403415
+        ],
+        "tp": 14671,
+        "fp": 65143,
+        "fn": 13439,
+        "tn": 2978336,
+        "fdp": 0.8161851304282457,
+        "predicted_flood_fraction": 0.025984596246437917,
+        "mean_scored_entropy": 0.14021260394103366,
+        "parameter_delta_l2": 0.2303219437599182,
+        "parameter_relative_l2": 0.00609686001061693,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97255317,
+          "selected_pixels": 96873320,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97255317,
+          "selected_pixels": 96873320,
+          "recoveries": 10,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a21de91550078b566e11df55bc5fe3c9ebb37810b299201b243a004b0b7f2b62"
+        ],
+        "score_file": "EMSR853_2_sar_rec005.npz",
+        "score_sha256": "e2e776baceac53025e76f2ccd33a058feb461686e8166b3aaa5540228bf5130d",
+        "seconds": 44.78092312199988,
+        "variant": "sar_rec005",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.05,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:sar_rec002": {
+        "ap": 0.1885528987193684,
+        "iou": 0.18725895898432002,
+        "miss": 0.5267164710067591,
+        "fpr": 0.014107539431026139,
+        "matched_recall": [
+          0.5475631447883316,
+          0.7114194236926361
+        ],
+        "tp": 13304,
+        "fp": 42936,
+        "fn": 14806,
+        "tn": 3000543,
+        "fdp": 0.7634423897581792,
+        "predicted_flood_fraction": 0.01830974130979112,
+        "mean_scored_entropy": 0.06938510902886075,
+        "parameter_delta_l2": 1.9957911968231201,
+        "parameter_relative_l2": 0.05283065668348068,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 99440221,
+          "selected_pixels": 99168818,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 99440221,
+          "selected_pixels": 99168818,
+          "recoveries": 5,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "67f31ce78a3cac6cd1f6b2af74349f02ae7d97c68b6d440c775eb724e8f6bf21"
+        ],
+        "score_file": "EMSR853_2_sar_rec002.npz",
+        "score_sha256": "75b05f1bfb1ed597c31ec2eed2cd59d5cdedbce4d67cad85d8bcb7cd9d0beee2",
+        "seconds": 44.78119844400044,
+        "variant": "sar_rec002",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.05,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.02,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  }
+}

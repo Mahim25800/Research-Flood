@@ -1,0 +1,32 @@
+{
+  "cohort": "geoid",
+  "family": "tent",
+  "variants": [
+    {
+      "family": "tent",
+      "id": "tent_lr5e4",
+      "method": "tent_v2",
+      "overrides": {
+        "lr": 0.0005
+      }
+    },
+    {
+      "family": "tent",
+      "id": "tent_lr1e4",
+      "method": "tent_v2",
+      "overrides": {
+        "lr": 0.0001
+      }
+    }
+  ],
+  "status": "completed",
+  "spec_sha256": "703726ad72a901e7e9084d11894c6771033cd5f510832aa3c8e2a09e98946abd",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "threshold": 0.43,
+  "expected_rows": 54,
+  "results_sha256": "9465595ded28e8218d5d326ac4cbe7280f3afe3463264aa9383f95be50885d7b"
+}

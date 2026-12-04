@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "rows": 216,
+  "score_files_verified": 0,
+  "raw_access": "requires mahim2580 authentication",
+  "checks": [
+    "runner/protocol hashes",
+    "manifest hashes",
+    "truth support and hashes",
+    "seed/variant roster",
+    "hyperparameters",
+    "update counts",
+    "confusion matrix metrics",
+    "finite AP"
+  ]
+}

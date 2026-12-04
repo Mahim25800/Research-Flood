@@ -1,0 +1,13 @@
+{
+  "source_ledger_sha256": {
+    "H1": "1d46dfb0b4ed06b2c0cb9313904760c4875e9b7d22b877d235e59400d207ab85",
+    "H2": "0d2fddf5be19547c8b9f2b1d988ce57de9924869ed15d5f2967559be2a02407d",
+    "H3": "073b2a2c0752da8dec87590acfa08b82294a79364df87fa3dac088563e50cfe8"
+  },
+  "exported_ledger_sha256": {
+    "H1": "7aee863e8bd3ec6fc3c651775ccc4d58903b6d64838df18b3e601f99ef238bd6",
+    "H2": "9e02d7f1c47ab9868d5f793d1b7cca11cf3bb81cc38188c91ba1e58237ad0b16",
+    "H3": "948fe43bdc43bd9d54fbfa05d79b1cdd60b99390ae2a1db603c73b724d4e38cf"
+  },
+  "transformation": "Only file field replaced by portable relative locator; all numerical and hash fields preserved. Original ledger hashes in H4_CLOSEOUT refer to original local ledgers, not redacted exports."
+}

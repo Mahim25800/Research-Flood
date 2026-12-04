@@ -1,0 +1,1154 @@
+{
+  "EMSR857": {
+    "support": [
+      1581163,
+      5570035
+    ],
+    "truth_sha256": "72ae0c3a0fd8388c262461f5180282947433869c633f22104bbd4431f8ddfd0a",
+    "truth_file": "../truth/EMSR857_truth.npy",
+    "methods": {
+      "0:adabn": {
+        "ap": 0.893382882207832,
+        "iou": 0.6473148138011655,
+        "miss": 0.13988753847642527,
+        "fpr": 0.093318982735297,
+        "matched_recall": [
+          0.6652015004145683,
+          0.7737488165356766
+        ],
+        "tp": 1359978,
+        "fp": 519790,
+        "fn": 221185,
+        "tn": 5050245,
+        "fdp": 0.27651816607155777,
+        "mean_scored_entropy": 0.1480041743568533,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "cba3684e30e143be69242ac25f82264e582771ef70e668c7a3c6710e830b1139"
+        ],
+        "bn_sha256": [
+          "cba3684e30e143be69242ac25f82264e582771ef70e668c7a3c6710e830b1139"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.26286057245233596,
+        "adaptation_seed": 0,
+        "score_file": "EMSR857_0_adabn.npz",
+        "score_sha256": "059e9579faf0e198c66b02665da7411eae09e2ca51b8cbc55f6366e95b585ebc",
+        "seconds": 9.63185958400004
+      },
+      "1:adabn": {
+        "ap": 0.9456143607421534,
+        "iou": 0.6757170653165898,
+        "miss": 0.038644339641137566,
+        "fpr": 0.11999709158021449,
+        "matched_recall": [
+          0.8110163215304178,
+          0.8998673761022741
+        ],
+        "tp": 1520060,
+        "fp": 668388,
+        "fn": 61103,
+        "tn": 4901647,
+        "fdp": 0.3054164412405504,
+        "mean_scored_entropy": 0.14401651415977518,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "9b9fba757ecf02b27a72d6a6d5ad78a2a87797e83997977902061874c7c80198"
+        ],
+        "bn_sha256": [
+          "9b9fba757ecf02b27a72d6a6d5ad78a2a87797e83997977902061874c7c80198"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.30602536805721225,
+        "adaptation_seed": 0,
+        "score_file": "EMSR857_1_adabn.npz",
+        "score_sha256": "235fe42f9db52d4b72962511aa3378ab1555a2b2c018e9532695a6e5eaf5192e",
+        "seconds": 9.203247898000086
+      },
+      "2:adabn": {
+        "ap": 0.8992822919582718,
+        "iou": 0.692168205251169,
+        "miss": 0.0652551318238537,
+        "fpr": 0.09948465314849907,
+        "matched_recall": [
+          0.6744276206817387,
+          0.8420928139603571
+        ],
+        "tp": 1477984,
+        "fp": 554133,
+        "fn": 103179,
+        "tn": 5015902,
+        "fdp": 0.27268754702608167,
+        "mean_scored_entropy": 0.16449179303537645,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "9b9b920659cbaefaef69c0559c5ba5ce406eb8a7d3139616d673fb7a42e23a67"
+        ],
+        "bn_sha256": [
+          "9b9b920659cbaefaef69c0559c5ba5ce406eb8a7d3139616d673fb7a42e23a67"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.2841645553654087,
+        "adaptation_seed": 0,
+        "score_file": "EMSR857_2_adabn.npz",
+        "score_sha256": "7173e8e6d7efd905aac0b089f6736116bcb37e546f7bcaf7b11c9b01c4159eb0",
+        "seconds": 9.141673975999993
+      }
+    },
+    "dark_thresholds": [
+      -18.07279028418201,
+      -26.02289669541505
+    ]
+  },
+  "EMSR858": {
+    "support": [
+      31218,
+      1870943
+    ],
+    "truth_sha256": "2ca8f28ef1586118b935950824a19473e07ad05bb7b28866f4904fdaa87f9c06",
+    "truth_file": "../truth/EMSR858_truth.npy",
+    "methods": {
+      "0:adabn": {
+        "ap": 0.09228320471499078,
+        "iou": 0.09202628934575378,
+        "miss": 0.7829137036325197,
+        "fpr": 0.0226751964116491,
+        "matched_recall": [
+          0.19027484143763213,
+          0.4205266192581203
+        ],
+        "tp": 6777,
+        "fp": 42424,
+        "fn": 24441,
+        "tn": 1828519,
+        "fdp": 0.8622588971768866,
+        "mean_scored_entropy": 0.11742340604196908,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "22e4a973cd2621fdcb8de144443830829f8f63a4bfe3f89826a4389260dd7de0"
+        ],
+        "bn_sha256": [
+          "22e4a973cd2621fdcb8de144443830829f8f63a4bfe3f89826a4389260dd7de0"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.025865844163559235,
+        "adaptation_seed": 0,
+        "score_file": "EMSR858_0_adabn.npz",
+        "score_sha256": "2ae0998acabe36b7dc46a2b470fbd0c314d127eb3b5e12af9210b6f76ec811a6",
+        "seconds": 4.663653460999967
+      },
+      "1:adabn": {
+        "ap": 0.07931610964005474,
+        "iou": 0.08282808285282982,
+        "miss": 0.7855724261643924,
+        "fpr": 0.02651069540867894,
+        "matched_recall": [
+          0.1541418412454353,
+          0.38503427509770005
+        ],
+        "tp": 6694,
+        "fp": 49600,
+        "fn": 24524,
+        "tn": 1821343,
+        "fdp": 0.8810885707180162,
+        "mean_scored_entropy": 0.10443336124894557,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "0802f7c2d3b1834b37f6d9ed0f277b7a4649f4dbf89a93b046550c7161f58ab9"
+        ],
+        "bn_sha256": [
+          "0802f7c2d3b1834b37f6d9ed0f277b7a4649f4dbf89a93b046550c7161f58ab9"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.029594760906148324,
+        "adaptation_seed": 0,
+        "score_file": "EMSR858_1_adabn.npz",
+        "score_sha256": "a6f6445fde2b6dafdda511e3a82051f1659e3af7fb2cd9abc4b55096ffb3ddc7",
+        "seconds": 4.669064529000025
+      },
+      "2:adabn": {
+        "ap": 0.09168522668086942,
+        "iou": 0.0871110606404724,
+        "miss": 0.7542763790121084,
+        "fpr": 0.03038147073427678,
+        "matched_recall": [
+          0.1543340380549683,
+          0.3918252290345314
+        ],
+        "tp": 7671,
+        "fp": 56842,
+        "fn": 23547,
+        "tn": 1814101,
+        "fdp": 0.8810937330460528,
+        "mean_scored_entropy": 0.10274902350037869,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "f7203dba0632aa4690d55a5579d5b34a26acb88dad7090a7c6dcc5c4e9aa6f54"
+        ],
+        "bn_sha256": [
+          "f7203dba0632aa4690d55a5579d5b34a26acb88dad7090a7c6dcc5c4e9aa6f54"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.033915635953002926,
+        "adaptation_seed": 0,
+        "score_file": "EMSR858_2_adabn.npz",
+        "score_sha256": "6d469c84a28455950399c517b23e07ebf47055d7be9b5542fff41d62ddfb83a8",
+        "seconds": 4.65716757600012
+      }
+    },
+    "dark_thresholds": [
+      -16.4874545718041,
+      -27.517022908744167
+    ]
+  },
+  "EMSR861": {
+    "support": [
+      215943,
+      8942167
+    ],
+    "truth_sha256": "3bffa8554a3c61fb725062665e87cd029c97bca616c10479e50e665c7dcec9ec",
+    "truth_file": "../truth/EMSR861_truth.npy",
+    "methods": {
+      "0:adabn": {
+        "ap": 0.8499793108926337,
+        "iou": 0.3945837339908482,
+        "miss": 0.023260767887822248,
+        "fpr": 0.03562838851030181,
+        "matched_recall": [
+          0.9556086559879228,
+          0.9834956446840138
+        ],
+        "tp": 210920,
+        "fp": 318595,
+        "fn": 5023,
+        "tn": 8623572,
+        "fdp": 0.6016732292758468,
+        "mean_scored_entropy": 0.12138153435889443,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "0dee8bbe7c4e8605be6d3ea75934466226483f1005fbe2d85c4e264139ed6609"
+        ],
+        "bn_sha256": [
+          "0dee8bbe7c4e8605be6d3ea75934466226483f1005fbe2d85c4e264139ed6609"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.05781924436373881,
+        "adaptation_seed": 0,
+        "score_file": "EMSR861_0_adabn.npz",
+        "score_sha256": "ec7ab1dcc5dbdb8aedbfcf676c306e04232a5d114e6e24e414dc7c0171b2788a",
+        "seconds": 10.920385659999965
+      },
+      "1:adabn": {
+        "ap": 0.8757871053939873,
+        "iou": 0.4321195163793808,
+        "miss": 0.02019051323728947,
+        "fpr": 0.03060745790142367,
+        "matched_recall": [
+          0.9675238373089194,
+          0.9868344887308225
+        ],
+        "tp": 211583,
+        "fp": 273697,
+        "fn": 4360,
+        "tn": 8668470,
+        "fdp": 0.5639981041872734,
+        "mean_scored_entropy": 0.1328330860895484,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "0f096ba38901544413ee95ca5110bae79232919bcd3e2131264c9d8152c530a4"
+        ],
+        "bn_sha256": [
+          "0f096ba38901544413ee95ca5110bae79232919bcd3e2131264c9d8152c530a4"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.05298909927921809,
+        "adaptation_seed": 0,
+        "score_file": "EMSR861_1_adabn.npz",
+        "score_sha256": "6afc44693040dc18df60731b834383cdd1922535d303a7e0c95a67f7167d0039",
+        "seconds": 10.792645800999935
+      },
+      "2:adabn": {
+        "ap": 0.8829155930490767,
+        "iou": 0.4195298336645761,
+        "miss": 0.020523934556804343,
+        "fpr": 0.03223144904361549,
+        "matched_recall": [
+          0.9611564162765174,
+          0.9860796599102541
+        ],
+        "tp": 211511,
+        "fp": 288219,
+        "fn": 4432,
+        "tn": 8653948,
+        "fdp": 0.5767494447001381,
+        "mean_scored_entropy": 0.1439275638795374,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "f04767f524c98b934ffdb296f1304467a14eecbd4b28da3180a93006776c27be"
+        ],
+        "bn_sha256": [
+          "f04767f524c98b934ffdb296f1304467a14eecbd4b28da3180a93006776c27be"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.054566935754211295,
+        "adaptation_seed": 0,
+        "score_file": "EMSR861_2_adabn.npz",
+        "score_sha256": "ae3b755149abb193fb64d9758be20311313b7a14729865a805b2744c101e24e2",
+        "seconds": 10.81074842199996
+      }
+    },
+    "dark_thresholds": [
+      -15.0,
+      -22.0
+    ]
+  },
+  "EMSR864": {
+    "support": [
+      616069,
+      4406690
+    ],
+    "truth_sha256": "fa20a70d22a65a25d090d2d68315bd773dd512ac80d185dd236c7247a18b666b",
+    "truth_file": "../truth/EMSR864_truth.npy",
+    "methods": {
+      "0:adabn": {
+        "ap": 0.8971576588926753,
+        "iou": 0.7058537235648027,
+        "miss": 0.08896406084383406,
+        "fpr": 0.04063889222976883,
+        "matched_recall": [
+          0.8004054740621587,
+          0.9353741220545101
+        ],
+        "tp": 561261,
+        "fp": 179083,
+        "fn": 54808,
+        "tn": 4227607,
+        "fdp": 0.24189160714478675,
+        "mean_scored_entropy": 0.14861285580036016,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "cbb4cd71f2d2095761ea9cbd3466894a4d73f770415b21b02683d3f48137e3e6"
+        ],
+        "bn_sha256": [
+          "cbb4cd71f2d2095761ea9cbd3466894a4d73f770415b21b02683d3f48137e3e6"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.1473978743555086,
+        "adaptation_seed": 0,
+        "score_file": "EMSR864_0_adabn.npz",
+        "score_sha256": "3234ae0daeb67f10a877f98c37189f0d27f725b17460d308f8fa8d9e89f171bc",
+        "seconds": 7.353577786999722
+      },
+      "1:adabn": {
+        "ap": 0.9063240168009459,
+        "iou": 0.6935562817615133,
+        "miss": 0.06160186602474723,
+        "fpr": 0.04935382339125285,
+        "matched_recall": [
+          0.838274608850632,
+          0.9394499642085545
+        ],
+        "tp": 578118,
+        "fp": 217487,
+        "fn": 37951,
+        "tn": 4189203,
+        "fdp": 0.2733605243808171,
+        "mean_scored_entropy": 0.1419518824525812,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "d820aa1244cfce6609847120e026732633144ce8d57fbd2ce0cc59d23cb011fd"
+        ],
+        "bn_sha256": [
+          "d820aa1244cfce6609847120e026732633144ce8d57fbd2ce0cc59d23cb011fd"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.15839999490319961,
+        "adaptation_seed": 0,
+        "score_file": "EMSR864_1_adabn.npz",
+        "score_sha256": "afd2f475e131592a431b1e83882b55c889b56939a818a7d005d879c3a5a1dad2",
+        "seconds": 7.67217470300011
+      },
+      "2:adabn": {
+        "ap": 0.8862633411769484,
+        "iou": 0.7006623359445774,
+        "miss": 0.08855176936349662,
+        "fpr": 0.042058098028225264,
+        "matched_recall": [
+          0.8156261717437495,
+          0.9283018622913992
+        ],
+        "tp": 561515,
+        "fp": 185337,
+        "fn": 54554,
+        "tn": 4221353,
+        "fdp": 0.24815760016710137,
+        "mean_scored_entropy": 0.1606655213180358,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "2b9f60ecea00f4cab9095d6e46a17dfbd72351fd0ad984ef630aec764ceb3160"
+        ],
+        "bn_sha256": [
+          "2b9f60ecea00f4cab9095d6e46a17dfbd72351fd0ad984ef630aec764ceb3160"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.14869357657813165,
+        "adaptation_seed": 0,
+        "score_file": "EMSR864_2_adabn.npz",
+        "score_sha256": "e8f2e16a7f57c09444cf7abe441d74a7fdf4b99fe0487f6d7beb4ddbb2499e84",
+        "seconds": 7.46999064900001
+      }
+    },
+    "dark_thresholds": [
+      -15.0,
+      -23.6971657157197
+    ]
+  },
+  "EMSR865": {
+    "support": [
+      674899,
+      8367370
+    ],
+    "truth_sha256": "b6819e00a762464f7907649d9609f1d7178a767ad10ae18d52bc02d5c05f5974",
+    "truth_file": "../truth/EMSR865_truth.npy",
+    "methods": {
+      "0:adabn": {
+        "ap": 0.6810138172009235,
+        "iou": 0.3678566222976455,
+        "miss": 0.1623561451417175,
+        "fpr": 0.10300835268429626,
+        "matched_recall": [
+          0.5808157961413486,
+          0.7275933139625337
+        ],
+        "tp": 565325,
+        "fp": 861909,
+        "fn": 109574,
+        "tn": 7505461,
+        "fdp": 0.6039016727460248,
+        "mean_scored_entropy": 0.16605120397564008,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "dbd30733cae55743ca06f15d3cbe21d33d9a88eb5013f876a5bd4392c7fefd9f"
+        ],
+        "bn_sha256": [
+          "dbd30733cae55743ca06f15d3cbe21d33d9a88eb5013f876a5bd4392c7fefd9f"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.15784025005228222,
+        "adaptation_seed": 0,
+        "score_file": "EMSR865_0_adabn.npz",
+        "score_sha256": "6c99457e29dd4948ebd81d40b765d36eb1e6af9a82fd48b969c0a57f709ef088",
+        "seconds": 10.573652401000345
+      },
+      "1:adabn": {
+        "ap": 0.7341829957153936,
+        "iou": 0.386763992000802,
+        "miss": 0.13113962237312546,
+        "fpr": 0.10053971558566192,
+        "matched_recall": [
+          0.6309684856548906,
+          0.7744951466812071
+        ],
+        "tp": 586393,
+        "fp": 841253,
+        "fn": 88506,
+        "tn": 7526117,
+        "fdp": 0.589258821864804,
+        "mean_scored_entropy": 0.17334193827214336,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "75f41fed2e6a422ed8fdd03a0cac0e589376171c3f87fc4405362b4164f7f6a3"
+        ],
+        "bn_sha256": [
+          "75f41fed2e6a422ed8fdd03a0cac0e589376171c3f87fc4405362b4164f7f6a3"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.15788581383721276,
+        "adaptation_seed": 0,
+        "score_file": "EMSR865_1_adabn.npz",
+        "score_sha256": "4338798a8419f875ada8517102737e854bfd163f8ca18a5b636ac89ec55ff4db",
+        "seconds": 10.446853886000099
+      },
+      "2:adabn": {
+        "ap": 0.6450585827407513,
+        "iou": 0.36057040665785256,
+        "miss": 0.1978725705624101,
+        "fpr": 0.09877488386434446,
+        "matched_recall": [
+          0.5417536549913394,
+          0.691436792764547
+        ],
+        "tp": 541355,
+        "fp": 826486,
+        "fn": 133544,
+        "tn": 7540884,
+        "fdp": 0.6042266608472768,
+        "mean_scored_entropy": 0.19244488450041153,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "014503e435d75da181547014127cf8793d6c34d561377dd5801ce9327527d963"
+        ],
+        "bn_sha256": [
+          "014503e435d75da181547014127cf8793d6c34d561377dd5801ce9327527d963"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.15127187656107113,
+        "adaptation_seed": 0,
+        "score_file": "EMSR865_2_adabn.npz",
+        "score_sha256": "2da66842eba0c4eef5318ac99690f5edd25fc0a09ed1f658e1e92933b6d3a5d9",
+        "seconds": 10.660254045999864
+      }
+    },
+    "dark_thresholds": [
+      -15.0,
+      -22.053451547058927
+    ]
+  },
+  "EMSR866": {
+    "support": [
+      290909,
+      8191028
+    ],
+    "truth_sha256": "6f7c8a06dcd09ebcd9c0c4d687857473a5282a08adf905f1a589b856359a2889",
+    "truth_file": "../truth/EMSR866_truth.npy",
+    "methods": {
+      "0:adabn": {
+        "ap": 0.6756277947366186,
+        "iou": 0.4338697727521164,
+        "miss": 0.3860313706348033,
+        "fpr": 0.014742471885091835,
+        "matched_recall": [
+          0.6392858247768203,
+          0.7457417955443111
+        ],
+        "tp": 178609,
+        "fp": 120756,
+        "fn": 112300,
+        "tn": 8070272,
+        "fdp": 0.4033738078933743,
+        "mean_scored_entropy": 0.11983405644859675,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "785b38973b2609c1bd78bdff08fbca4e253420e1311363633a0037838cb0584b"
+        ],
+        "bn_sha256": [
+          "785b38973b2609c1bd78bdff08fbca4e253420e1311363633a0037838cb0584b"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.03529441447160006,
+        "adaptation_seed": 0,
+        "score_file": "EMSR866_0_adabn.npz",
+        "score_sha256": "e121122ef77d5c88ccc6b0cc41820fab097fc53b45e51dd80b911943e093942b",
+        "seconds": 10.408614853000017
+      },
+      "1:adabn": {
+        "ap": 0.6986108231735316,
+        "iou": 0.4328413426511209,
+        "miss": 0.34444792013997505,
+        "fpr": 0.018273896756304583,
+        "matched_recall": [
+          0.6650052078141274,
+          0.7770883678401149
+        ],
+        "tp": 190706,
+        "fp": 149682,
+        "fn": 100203,
+        "tn": 8041346,
+        "fdp": 0.4397393562640281,
+        "mean_scored_entropy": 0.14364895558930693,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "bcd645ed09509db22db501385c5aa8afd47056bddb74729ec9dd86370d371a87"
+        ],
+        "bn_sha256": [
+          "bcd645ed09509db22db501385c5aa8afd47056bddb74729ec9dd86370d371a87"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.04013092764070283,
+        "adaptation_seed": 0,
+        "score_file": "EMSR866_1_adabn.npz",
+        "score_sha256": "d568b2ad0383dd425d04987a3119cf5830378ba3551117e4f32eb3db3902cd08",
+        "seconds": 10.299712132999957
+      },
+      "2:adabn": {
+        "ap": 0.7175102321844965,
+        "iou": 0.46454202736665734,
+        "miss": 0.31379572306116343,
+        "fpr": 0.0169467129156438,
+        "matched_recall": [
+          0.7063445957326862,
+          0.8173483804213689
+        ],
+        "tp": 199623,
+        "fp": 138811,
+        "fn": 91286,
+        "tn": 8052217,
+        "fdp": 0.41015678093808544,
+        "mean_scored_entropy": 0.14225155521920826,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "9257f0741be1e8c9cd13eaa845e0592b55b975f4adadb460585d47e5b3c32325"
+        ],
+        "bn_sha256": [
+          "9257f0741be1e8c9cd13eaa845e0592b55b975f4adadb460585d47e5b3c32325"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.039900555733908424,
+        "adaptation_seed": 0,
+        "score_file": "EMSR866_2_adabn.npz",
+        "score_sha256": "322294fb95a749aeb224740b2d8efd65501745cd685a6a4a8411efe0f24df476",
+        "seconds": 10.236456525999984
+      }
+    },
+    "dark_thresholds": [
+      -15.0,
+      -22.0
+    ]
+  },
+  "EMSR868": {
+    "support": [
+      232059,
+      5889711
+    ],
+    "truth_sha256": "d0ed8f5e44e0c5e71b178a79fdb7dd603a6884f92241dd905e901790c6f98872",
+    "truth_file": "../truth/EMSR868_truth.npy",
+    "methods": {
+      "0:adabn": {
+        "ap": 0.8702130195321068,
+        "iou": 0.6031520721142589,
+        "miss": 0.11192843199358783,
+        "fpr": 0.018612288446750613,
+        "matched_recall": [
+          0.8947250483713194,
+          0.9506203163850573
+        ],
+        "tp": 206085,
+        "fp": 109621,
+        "fn": 25974,
+        "tn": 5780090,
+        "fdp": 0.3472249497950625,
+        "mean_scored_entropy": 0.1130241431752924,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "3337210bd55acf11494221ebc3012164c26c3acfa67cbc7fef5d8224d1242bbf"
+        ],
+        "bn_sha256": [
+          "3337210bd55acf11494221ebc3012164c26c3acfa67cbc7fef5d8224d1242bbf"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.05157103256084433,
+        "adaptation_seed": 0,
+        "score_file": "EMSR868_0_adabn.npz",
+        "score_sha256": "00676ce80cd8b7c2d0c86e0e6f4e8beeefd91aa2cadee8c5ac8d28c9f4187205",
+        "seconds": 8.236095385000226
+      },
+      "1:adabn": {
+        "ap": 0.8653088363223193,
+        "iou": 0.6039631057332852,
+        "miss": 0.10608078118064802,
+        "fpr": 0.018915868707310088,
+        "matched_recall": [
+          0.8994005834723066,
+          0.9642763262790928
+        ],
+        "tp": 207442,
+        "fp": 111409,
+        "fn": 24617,
+        "tn": 5778302,
+        "fdp": 0.3494077170841553,
+        "mean_scored_entropy": 0.11380888903651817,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "4fd47dd8e081b04ee36e1f6189fcd79a5f8459903f2985778731a78cc3d54467"
+        ],
+        "bn_sha256": [
+          "4fd47dd8e081b04ee36e1f6189fcd79a5f8459903f2985778731a78cc3d54467"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.052084772867977726,
+        "adaptation_seed": 0,
+        "score_file": "EMSR868_1_adabn.npz",
+        "score_sha256": "5628d7e18c8b4c8a82ce327c5295f5ae295a5976f59c15ff75232388523f9304",
+        "seconds": 8.335848650000116
+      },
+      "2:adabn": {
+        "ap": 0.8152895040712376,
+        "iou": 0.558619032036673,
+        "miss": 0.16872864228493617,
+        "fpr": 0.019230824738259652,
+        "matched_recall": [
+          0.8364553841910893,
+          0.929311080371802
+        ],
+        "tp": 192904,
+        "fp": 113264,
+        "fn": 39155,
+        "tn": 5776447,
+        "fdp": 0.3699406861592328,
+        "mean_scored_entropy": 0.09441022900037513,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "832a1821e545f027d15f87615b50084fa86ff21ec3672772528925fab74a28ef"
+        ],
+        "bn_sha256": [
+          "832a1821e545f027d15f87615b50084fa86ff21ec3672772528925fab74a28ef"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.050012986440196215,
+        "adaptation_seed": 0,
+        "score_file": "EMSR868_2_adabn.npz",
+        "score_sha256": "02f593cd3ec4cc8c63ef83c0ac4ab84da700d6530e67d44a61c28ee35b853709",
+        "seconds": 8.233508767999865
+      }
+    },
+    "dark_thresholds": [
+      -19.919786395343422,
+      -27.174361108786243
+    ]
+  },
+  "EMSR870": {
+    "support": [
+      174284,
+      5815852
+    ],
+    "truth_sha256": "a9fb8d3ee8389c43cfddb213a4315624ea89d5be5953a05b4c8a986eb04995d4",
+    "truth_file": "../truth/EMSR870_truth.npy",
+    "methods": {
+      "0:adabn": {
+        "ap": 0.6518256934738983,
+        "iou": 0.4547129433572704,
+        "miss": 0.30751531982281793,
+        "fpr": 0.015669931078026056,
+        "matched_recall": [
+          0.7290342200087214,
+          0.8334729521929723
+        ],
+        "tp": 120689,
+        "fp": 91134,
+        "fn": 53595,
+        "tn": 5724718,
+        "fdp": 0.43023656543434846,
+        "mean_scored_entropy": 0.10450957150674618,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "d5c3fa6d58c7b26a4289242ec859f8e5fe9cf8e38155e7baffd1094a8845cd09"
+        ],
+        "bn_sha256": [
+          "d5c3fa6d58c7b26a4289242ec859f8e5fe9cf8e38155e7baffd1094a8845cd09"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.035361968409398384,
+        "adaptation_seed": 0,
+        "score_file": "EMSR870_0_adabn.npz",
+        "score_sha256": "1385a8cc2b731e406d5af27bcf98b91b1f95a213d93871bb7f1e82d9c13931ca",
+        "seconds": 8.161111602999881
+      },
+      "1:adabn": {
+        "ap": 0.6940252208053277,
+        "iou": 0.45194724832733885,
+        "miss": 0.2624337288563494,
+        "fpr": 0.018938411775265257,
+        "matched_recall": [
+          0.744600766564917,
+          0.8339147598173097
+        ],
+        "tp": 128546,
+        "fp": 110143,
+        "fn": 45738,
+        "tn": 5705709,
+        "fdp": 0.4614498363979907,
+        "mean_scored_entropy": 0.1082378066951379,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "87976acc0649b4a61abdd5237447d6a80ed5ed0b15928086194030e13a2c9809"
+        ],
+        "bn_sha256": [
+          "87976acc0649b4a61abdd5237447d6a80ed5ed0b15928086194030e13a2c9809"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.039847008481944314,
+        "adaptation_seed": 0,
+        "score_file": "EMSR870_1_adabn.npz",
+        "score_sha256": "093f24d4109e15e39966d600e3a7bfc620d17bb39334f0ab93b1fded20cbeecd",
+        "seconds": 8.129306431999794
+      },
+      "2:adabn": {
+        "ap": 0.6464877656038134,
+        "iou": 0.3987425494978523,
+        "miss": 0.2580213903743315,
+        "fpr": 0.02579553262359496,
+        "matched_recall": [
+          0.7075004016432949,
+          0.8183137866929838
+        ],
+        "tp": 129315,
+        "fp": 150023,
+        "fn": 44969,
+        "tn": 5665829,
+        "fdp": 0.5370662065311558,
+        "mean_scored_entropy": 0.12646706176014139,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "2b63efcf9d30d8244c290da5b8b160d65cf54837d746a3741fad1fa7b7972865"
+        ],
+        "bn_sha256": [
+          "2b63efcf9d30d8244c290da5b8b160d65cf54837d746a3741fad1fa7b7972865"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.04663299798201577,
+        "adaptation_seed": 0,
+        "score_file": "EMSR870_2_adabn.npz",
+        "score_sha256": "67da5656df73d061424c928d2db2b3ca96627ec23e776a5fd0df0606a1d93eb0",
+        "seconds": 8.19702145500014
+      }
+    },
+    "dark_thresholds": [
+      -15.0,
+      -22.0
+    ]
+  },
+  "EMSR871": {
+    "support": [
+      61227,
+      4625599
+    ],
+    "truth_sha256": "f8c2ecf412dbf4ab5416e066d4b171ad79de1f82faeca5d7128097b7d856c303",
+    "truth_file": "../truth/EMSR871_truth.npy",
+    "methods": {
+      "0:adabn": {
+        "ap": 0.21559008798248017,
+        "iou": 0.15415938689850553,
+        "miss": 0.6382804971662829,
+        "fpr": 0.017821691850071743,
+        "matched_recall": [
+          0.36674996325150666,
+          0.4235876329070508
+        ],
+        "tp": 22147,
+        "fp": 82436,
+        "fn": 39080,
+        "tn": 4543163,
+        "fdp": 0.7882351816260769,
+        "mean_scored_entropy": 0.09188713382480565,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "a3e352f2e5affaa5fe48673b24d52ea12a7eb1628e323c6cdd58900c2cb86055"
+        ],
+        "bn_sha256": [
+          "a3e352f2e5affaa5fe48673b24d52ea12a7eb1628e323c6cdd58900c2cb86055"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.02231424849140975,
+        "adaptation_seed": 0,
+        "score_file": "EMSR871_0_adabn.npz",
+        "score_sha256": "9093d48277c57889f800c9d3640c28869841d1f843da6a3cbeca98acb9a9f47c",
+        "seconds": 7.091532419999567
+      },
+      "1:adabn": {
+        "ap": 0.18962122743361776,
+        "iou": 0.13955424932647564,
+        "miss": 0.6277459290835743,
+        "fpr": 0.022071303630081206,
+        "matched_recall": [
+          0.3668969572247538,
+          0.4259722018063926
+        ],
+        "tp": 22792,
+        "fp": 102093,
+        "fn": 38435,
+        "tn": 4523506,
+        "fdp": 0.817496096408696,
+        "mean_scored_entropy": 0.09577955429032065,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "023076f81c1ad482b21a3ede0c735cb181816c49379680ccc97a5f881b045ad4"
+        ],
+        "bn_sha256": [
+          "023076f81c1ad482b21a3ede0c735cb181816c49379680ccc97a5f881b045ad4"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.02664596466777303,
+        "adaptation_seed": 0,
+        "score_file": "EMSR871_1_adabn.npz",
+        "score_sha256": "d11bba90a1f987183dbc3bd1db534135fa3e923c8ef572262af786032c314e00",
+        "seconds": 7.099042416999509
+      },
+      "2:adabn": {
+        "ap": 0.30179879804242027,
+        "iou": 0.1391341595750757,
+        "miss": 0.602119979747497,
+        "fpr": 0.024615838943237406,
+        "matched_recall": [
+          0.3840299214398876,
+          0.48534143433452565
+        ],
+        "tp": 24361,
+        "fp": 113863,
+        "fn": 36866,
+        "tn": 4511736,
+        "fdp": 0.8237570899409654,
+        "mean_scored_entropy": 0.10170578893979407,
+        "adaptation_stats": {
+          "steps": 0,
+          "updates": 0,
+          "skipped": 0,
+          "pseudo_water": 0,
+          "pseudo_dry": 0,
+          "physical_additions": 0,
+          "physical_conflicts": 0,
+          "invalid_targets_removed": 0
+        },
+        "initial_bn_sha256": [
+          "ad0bd2b7f3870082cd2d4c70604cf0068be06fcc73a7f5b105bd56be2e54a32d"
+        ],
+        "bn_sha256": [
+          "ad0bd2b7f3870082cd2d4c70604cf0068be06fcc73a7f5b105bd56be2e54a32d"
+        ],
+        "parameter_delta_l2": 0.0,
+        "predicted_flood_fraction": 0.029492027226954872,
+        "adaptation_seed": 0,
+        "score_file": "EMSR871_2_adabn.npz",
+        "score_sha256": "d707127a31084399d1c2cab841a14f1be4506ffcd331d8cd4c422c941a2fe023",
+        "seconds": 7.132314366999708
+      }
+    },
+    "dark_thresholds": [
+      -15.0,
+      -26.304048545362264
+    ]
+  }
+}

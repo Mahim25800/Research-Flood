@@ -1,0 +1,4812 @@
+{
+  "EMSR788": {
+    "support": [
+      147532,
+      2667081
+    ],
+    "truth_file": "../truth/EMSR788_truth.npy",
+    "truth_sha256": "2ab44dab26fa5db68983e6c33538e985a74332e138cf2291f2272c9942d4e1d5",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.91170118705651,
+        "iou": 0.5840155771091292,
+        "miss": 0.02618414987934821,
+        "fpr": 0.03692051347521879,
+        "matched_recall": [
+          0.9309980207683757,
+          0.9831629748122441
+        ],
+        "tp": 143669,
+        "fp": 98470,
+        "fn": 3863,
+        "tn": 2568611,
+        "fdp": 0.4066672448469681,
+        "predicted_flood_fraction": 0.08602923385914867,
+        "mean_scored_entropy": 0.13921069802248412,
+        "parameter_delta_l2": 0.8147867918014526,
+        "parameter_relative_l2": 0.02156147762488415,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 88191243,
+          "selected_pixels": 486313,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 88191243,
+          "selected_pixels": 486313,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "60c2a33190fad1f0c696344bea6d6b04498d11b2469772700858c818e6fb8871"
+        ],
+        "score_file": "EMSR788_0_eata_div050.npz",
+        "score_sha256": "bd6156051f4799a60fe8f0db8fe6603cbcb2ff08d66cd634bafe79b2ef6e7ce2",
+        "seconds": 14.182534079000106,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.8085963048789997,
+        "iou": 0.27035286051844776,
+        "miss": 0.0003456877152075482,
+        "fpr": 0.1492196899906677,
+        "matched_recall": [
+          0.8384510268105714,
+          0.9660415503077298
+        ],
+        "tp": 147481,
+        "fp": 397981,
+        "fn": 51,
+        "tn": 2269100,
+        "fdp": 0.7296218618345549,
+        "predicted_flood_fraction": 0.19379644732686163,
+        "mean_scored_entropy": 0.04169739349416646,
+        "parameter_delta_l2": 10.164679527282715,
+        "parameter_relative_l2": 0.2689851043204325,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97501143,
+          "selected_pixels": 71052990,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97501143,
+          "selected_pixels": 71052990,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b7adba6973c6674b186ef5b967fe18b13bdf513546f037d8c3bfa442451a3777"
+        ],
+        "score_file": "EMSR788_0_eata_div090.npz",
+        "score_sha256": "f069717bca2371602c112bc1f0d10b7a7975de166b000fa5bd7c10f2066f07a3",
+        "seconds": 27.389039061999938,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.8852923059001744,
+        "iou": 0.5868093141364239,
+        "miss": 0.022591708917387415,
+        "fpr": 0.03682002908798045,
+        "matched_recall": [
+          0.9206816148361033,
+          0.9872976710137462
+        ],
+        "tp": 144199,
+        "fp": 98202,
+        "fn": 3333,
+        "tn": 2568879,
+        "fdp": 0.40512209108048236,
+        "predicted_flood_fraction": 0.08612231948051118,
+        "mean_scored_entropy": 0.14420544262650412,
+        "parameter_delta_l2": 0.8092352151870728,
+        "parameter_relative_l2": 0.021413363764871473,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 86882078,
+          "selected_pixels": 425460,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 86882078,
+          "selected_pixels": 425460,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "39934f6fc65bf34df232bc4a2e1d8ad28ec8762b27e86c9b7a4e2eb4ee4e7574"
+        ],
+        "score_file": "EMSR788_1_eata_div050.npz",
+        "score_sha256": "e7fb7629a6a06e1dab22f298f022a21e723c02d8505c8bf0db0408210a664b0b",
+        "seconds": 14.071922868000001,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.806985545984834,
+        "iou": 0.30671902722513306,
+        "miss": 0.0004812515250928612,
+        "fpr": 0.12494446175425493,
+        "matched_recall": [
+          0.8436586677405966,
+          0.9811972995689071
+        ],
+        "tp": 147461,
+        "fp": 333237,
+        "fn": 71,
+        "tn": 2333844,
+        "fdp": 0.6932356697968372,
+        "predicted_flood_fraction": 0.1707865344187638,
+        "mean_scored_entropy": 0.041656241467829834,
+        "parameter_delta_l2": 11.436286926269531,
+        "parameter_relative_l2": 0.3026182838756488,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96907462,
+          "selected_pixels": 69764960,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96907462,
+          "selected_pixels": 69764960,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5e675c46f2f4c427803923dbb23b23c316921c86586b87d20b6e57177199d234"
+        ],
+        "score_file": "EMSR788_1_eata_div090.npz",
+        "score_sha256": "81ab76ee182441c5c51f78ebc62d516f94a67e460e713ab3010a4d1d1e53c27e",
+        "seconds": 27.179957898999874,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.8181035614095634,
+        "iou": 0.5735118052940853,
+        "miss": 0.08111460564487705,
+        "fpr": 0.033311699194737615,
+        "matched_recall": [
+          0.8298945313559092,
+          0.9572702871241493
+        ],
+        "tp": 135565,
+        "fp": 88845,
+        "fn": 11967,
+        "tn": 2578236,
+        "fdp": 0.39590481707588787,
+        "predicted_flood_fraction": 0.0797303217174084,
+        "mean_scored_entropy": 0.1524941888195649,
+        "parameter_delta_l2": 0.7325519919395447,
+        "parameter_relative_l2": 0.019391408705761486,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 86223754,
+          "selected_pixels": 400752,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 86223754,
+          "selected_pixels": 400752,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "7ddaa035b6ef5579ea97f72d8aba8a65380161917ba68f2ce7fc2f5dbe92786b"
+        ],
+        "score_file": "EMSR788_2_eata_div050.npz",
+        "score_sha256": "933a9cd5d42bc6999bd8e37eb12566c3cb01a6729691dcd15b3842b0c91d271d",
+        "seconds": 13.983963210999718,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.7615047668349713,
+        "iou": 0.33387936171321503,
+        "miss": 0.0011387360030366293,
+        "fpr": 0.11017175706324629,
+        "matched_recall": [
+          0.7844450486882637,
+          0.972365317354879
+        ],
+        "tp": 147364,
+        "fp": 293837,
+        "fn": 168,
+        "tn": 2373244,
+        "fdp": 0.6659935040945056,
+        "predicted_flood_fraction": 0.15675369935404973,
+        "mean_scored_entropy": 0.03836335427402244,
+        "parameter_delta_l2": 10.7832612991333,
+        "parameter_relative_l2": 0.2854440767799742,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97418874,
+          "selected_pixels": 69910676,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 97418874,
+          "selected_pixels": 69910676,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0cb631356c2cb691fcf3d3c78c094d7f384bb3a2bff08323c987532825bde95f"
+        ],
+        "score_file": "EMSR788_2_eata_div090.npz",
+        "score_sha256": "b6229048d2b0f400e7a6dcca48c3a5ad4efa028ac0350e603df323b90733d82b",
+        "seconds": 27.34239412299985,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR789": {
+    "support": [
+      264847,
+      2774811
+    ],
+    "truth_file": "../truth/EMSR789_truth.npy",
+    "truth_sha256": "bfe830027c8c1d02306dbbec982bc02965cffa09d29600e4ec295890655ad794",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.6161004426773418,
+        "iou": 0.44812221141101866,
+        "miss": 0.13574629880648073,
+        "fpr": 0.08863306365730855,
+        "matched_recall": [
+          0.4627086582064362,
+          0.728960494172107
+        ],
+        "tp": 228895,
+        "fp": 245940,
+        "fn": 35952,
+        "tn": 2528871,
+        "fdp": 0.5179483399496667,
+        "predicted_flood_fraction": 0.15621329768019954,
+        "mean_scored_entropy": 0.16611817463174827,
+        "parameter_delta_l2": 0.6931605935096741,
+        "parameter_relative_l2": 0.018342917162864604,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 5,
+          "skipped": 195,
+          "reliable_pixels": 81290582,
+          "selected_pixels": 477373,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 5,
+          "skipped": 195,
+          "reliable_pixels": 81290582,
+          "selected_pixels": 477373,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ec95bcf9957e9178deef7048651d830e252404ee2befa961e208512f9d9bc33e"
+        ],
+        "score_file": "EMSR789_0_eata_div050.npz",
+        "score_sha256": "4de3f93aac30b31ff7635884d561ce3169a8c968cf1fcbffd26f360504e387a4",
+        "seconds": 14.029627547000018,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.6386908783336473,
+        "iou": 0.2751854295785236,
+        "miss": 0.004836754805604746,
+        "fpr": 0.24972115217937366,
+        "matched_recall": [
+          0.49759782210444364,
+          0.7436888764855912
+        ],
+        "tp": 263566,
+        "fp": 692929,
+        "fn": 1281,
+        "tn": 2081882,
+        "fdp": 0.724446024286588,
+        "predicted_flood_fraction": 0.3146719137481914,
+        "mean_scored_entropy": 0.03582937920512519,
+        "parameter_delta_l2": 10.404671669006348,
+        "parameter_relative_l2": 0.2753359500214059,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94838694,
+          "selected_pixels": 82345247,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94838694,
+          "selected_pixels": 82345247,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0b5b2d45af5661b78cf3f959682504b012ea80642eb6b764bd99b66a98930d62"
+        ],
+        "score_file": "EMSR789_0_eata_div090.npz",
+        "score_sha256": "27f79bc9563774cc833799cc006e9a5bbc6074765c01658f5f6ce4008e53590d",
+        "seconds": 27.36513469800002,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.613194700998156,
+        "iou": 0.4594233636588341,
+        "miss": 0.12976926300845393,
+        "fpr": 0.08534671370410453,
+        "matched_recall": [
+          0.43841916276189646,
+          0.7313526300090242
+        ],
+        "tp": 230478,
+        "fp": 236821,
+        "fn": 34369,
+        "tn": 2537990,
+        "fdp": 0.5067868752126583,
+        "predicted_flood_fraction": 0.15373407139882184,
+        "mean_scored_entropy": 0.16851301482067238,
+        "parameter_delta_l2": 0.8331067562103271,
+        "parameter_relative_l2": 0.02204503423838248,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 80302328,
+          "selected_pixels": 401810,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 80302328,
+          "selected_pixels": 401810,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2ba96bdecb0b565af7a053267b84ba20355f9af6df7cf0d4a4a9e138f8ea1e62"
+        ],
+        "score_file": "EMSR789_1_eata_div050.npz",
+        "score_sha256": "8efa2ad2786d032cd3e8869f937930cbbb1364a4958896d402e1ab8da7906381",
+        "seconds": 14.04642285700038,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.6445795194871109,
+        "iou": 0.32034190246111666,
+        "miss": 0.009171332882758725,
+        "fpr": 0.19977360620236836,
+        "matched_recall": [
+          0.5039002258281935,
+          0.7785182981656795
+        ],
+        "tp": 262418,
+        "fp": 554334,
+        "fn": 2429,
+        "tn": 2220477,
+        "fdp": 0.6787054087409642,
+        "predicted_flood_fraction": 0.26869864965071727,
+        "mean_scored_entropy": 0.04387659959192079,
+        "parameter_delta_l2": 11.0062837600708,
+        "parameter_relative_l2": 0.2912398687436142,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92053987,
+          "selected_pixels": 75732420,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92053987,
+          "selected_pixels": 75732420,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5f8b620b6ff21bae92f9f9bef33258278a52898132304965d659d43423fff3f1"
+        ],
+        "score_file": "EMSR789_1_eata_div090.npz",
+        "score_sha256": "52eb441f380455c5c8ce11bf4d822365bc77f923cc0b318a001005d8d5a0f6fa",
+        "seconds": 27.337207369000225,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.508414382058047,
+        "iou": 0.429778358761365,
+        "miss": 0.27876094499843307,
+        "fpr": 0.06472873287586073,
+        "matched_recall": [
+          0.29567637164098515,
+          0.6297635993611406
+        ],
+        "tp": 191018,
+        "fp": 179610,
+        "fn": 73829,
+        "tn": 2595201,
+        "fdp": 0.48460990534983867,
+        "predicted_flood_fraction": 0.12193082248068697,
+        "mean_scored_entropy": 0.1667840010440773,
+        "parameter_delta_l2": 0.7702124714851379,
+        "parameter_relative_l2": 0.020388320541316004,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 79380815,
+          "selected_pixels": 408918,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 79380815,
+          "selected_pixels": 408918,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ed7082da79e4f0536985b821dc10dc0e398c223792beb82b76d299507a3b17c7"
+        ],
+        "score_file": "EMSR789_2_eata_div050.npz",
+        "score_sha256": "67330c6601d9188126d36c07e28f79b00bb0238bc4ba6807692d613f80d3602c",
+        "seconds": 14.069241186999989,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.45921617220930944,
+        "iou": 0.29712746756717967,
+        "miss": 0.007324983858605157,
+        "fpr": 0.22343215447826897,
+        "matched_recall": [
+          0.22182740704152693,
+          0.43068465581046095
+        ],
+        "tp": 262907,
+        "fp": 619982,
+        "fn": 1940,
+        "tn": 2154829,
+        "fdp": 0.7022196448251139,
+        "predicted_flood_fraction": 0.2904566895354675,
+        "mean_scored_entropy": 0.03846380592518069,
+        "parameter_delta_l2": 11.12187671661377,
+        "parameter_relative_l2": 0.29440757701843606,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 93845840,
+          "selected_pixels": 78231688,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 93845840,
+          "selected_pixels": 78231688,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2a6c84c37a1d1c3e3913e27b076baec4e2913e2c3ed429289d21daccd6b2538a"
+        ],
+        "score_file": "EMSR789_2_eata_div090.npz",
+        "score_sha256": "bd737b6f123f0af9c30e80e9d552dd65349b65285eb88ce907feb5630ba5f568",
+        "seconds": 27.46464933900006,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR795": {
+    "support": [
+      126768,
+      2805885
+    ],
+    "truth_file": "../truth/EMSR795_truth.npy",
+    "truth_sha256": "7f6007d90d7283ab6fb44ec919f626f0d2380d7c532e794bb7d033ed1e009c70",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.24013664658111145,
+        "iou": 0.1520395421436004,
+        "miss": 0.769484412470024,
+        "fpr": 0.02331955871320457,
+        "matched_recall": [
+          0.2007288905717531,
+          0.4143316925407043
+        ],
+        "tp": 29222,
+        "fp": 65432,
+        "fn": 97546,
+        "tn": 2740453,
+        "fdp": 0.6912755932131764,
+        "predicted_flood_fraction": 0.03227589489789621,
+        "mean_scored_entropy": 0.13695795242543252,
+        "parameter_delta_l2": 0.7288439869880676,
+        "parameter_relative_l2": 0.019287196939863988,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 89330873,
+          "selected_pixels": 439896,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 89330873,
+          "selected_pixels": 439896,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e55dc6b25387d544fa58b9829cc6af8fa4949d86ccd9e1b95bcc6e3db685b9f7"
+        ],
+        "score_file": "EMSR795_0_eata_div050.npz",
+        "score_sha256": "66598595ccfafbb724d7e4aa7a86459c3f43f64b34601169a927d97bbfb38747",
+        "seconds": 14.12936713299996,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.5545392848629795,
+        "iou": 0.2090696743968298,
+        "miss": 0.006571058942319828,
+        "fpr": 0.1694976807673871,
+        "matched_recall": [
+          0.5897453279358119,
+          0.8748286458552456
+        ],
+        "tp": 125935,
+        "fp": 475591,
+        "fn": 833,
+        "tn": 2330294,
+        "fdp": 0.7906408035562885,
+        "predicted_flood_fraction": 0.2051132541081403,
+        "mean_scored_entropy": 0.040738192071552895,
+        "parameter_delta_l2": 9.437920570373535,
+        "parameter_relative_l2": 0.24975308295514276,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 192,
+          "skipped": 8,
+          "reliable_pixels": 96427870,
+          "selected_pixels": 68735438,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 192,
+          "skipped": 8,
+          "reliable_pixels": 96427870,
+          "selected_pixels": 68735438,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d7d084cd4edc6ee06d370477d5f3540b41d453ebf3d62145b2a0a4a4b79f068a"
+        ],
+        "score_file": "EMSR795_0_eata_div090.npz",
+        "score_sha256": "ab96e126b7a70687ba74d173399614ad1f569e621d36c6c8ef69f750f2120a78",
+        "seconds": 26.78981316499994,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.23559723584682404,
+        "iou": 0.15653357072766083,
+        "miss": 0.7558768774454121,
+        "fpr": 0.0252804373664637,
+        "matched_recall": [
+          0.2002634734317809,
+          0.4159882620219614
+        ],
+        "tp": 30947,
+        "fp": 70934,
+        "fn": 95821,
+        "tn": 2734951,
+        "fdp": 0.6962436568153041,
+        "predicted_flood_fraction": 0.034740216452474944,
+        "mean_scored_entropy": 0.15009420448695085,
+        "parameter_delta_l2": 0.7336546182632446,
+        "parameter_relative_l2": 0.019413407775410584,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 87306560,
+          "selected_pixels": 445314,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 87306560,
+          "selected_pixels": 445314,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "4548fae0cb21b9d1878abde0178b9ae9c336630803089d74216394ae461702a3"
+        ],
+        "score_file": "EMSR795_1_eata_div050.npz",
+        "score_sha256": "062f31be3a3eba2fa3a08b90ee2ce09a68044fb67cf7138362d283183ae27728",
+        "seconds": 14.077638719999868,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.5504300638133587,
+        "iou": 0.22632516039547748,
+        "miss": 0.006287075602675754,
+        "fpr": 0.15318696240223673,
+        "matched_recall": [
+          0.5824707213779764,
+          0.8966799000344533
+        ],
+        "tp": 125971,
+        "fp": 429825,
+        "fn": 797,
+        "tn": 2376060,
+        "fdp": 0.7733502939927599,
+        "predicted_flood_fraction": 0.18951986477772856,
+        "mean_scored_entropy": 0.04038907347365462,
+        "parameter_delta_l2": 11.180950164794922,
+        "parameter_relative_l2": 0.2958617576476892,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 198,
+          "skipped": 2,
+          "reliable_pixels": 95231485,
+          "selected_pixels": 67445684,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 198,
+          "skipped": 2,
+          "reliable_pixels": 95231485,
+          "selected_pixels": 67445684,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "707964502743fa6afb06720cbe5d26b9dbc608595a1704921c2d250b9307a1b9"
+        ],
+        "score_file": "EMSR795_1_eata_div090.npz",
+        "score_sha256": "07f2d322c37df8fc9e9eaa639d50e0d29850a3c93c6e34cbdf4be9a936044c73",
+        "seconds": 27.094739817000118,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.2613337707911072,
+        "iou": 0.18289097093544207,
+        "miss": 0.6683153477218226,
+        "fpr": 0.03675631752548661,
+        "matched_recall": [
+          0.17898049981067776,
+          0.44572762842357694
+        ],
+        "tp": 42047,
+        "fp": 103134,
+        "fn": 84721,
+        "tn": 2702751,
+        "fdp": 0.710382212548474,
+        "predicted_flood_fraction": 0.04950500451297852,
+        "mean_scored_entropy": 0.16577751746133687,
+        "parameter_delta_l2": 0.699536144733429,
+        "parameter_relative_l2": 0.018517445090911883,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 84070967,
+          "selected_pixels": 422919,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 84070967,
+          "selected_pixels": 422919,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "19764bdfb7786817f133b39b8bd4524e2c955c12c72ac58275e1bd6016ab8fca"
+        ],
+        "score_file": "EMSR795_2_eata_div050.npz",
+        "score_sha256": "d8a1a3dd8582bcd761e5c3691cca644bf3062772bb03dd2ab13cb12b72e0edca",
+        "seconds": 14.089277194999795,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.41120303264308816,
+        "iou": 0.2198937153016086,
+        "miss": 0.006736715890445538,
+        "fpr": 0.1588963909782475,
+        "matched_recall": [
+          0.34008183193618324,
+          0.7231121405931282
+        ],
+        "tp": 125914,
+        "fp": 445845,
+        "fn": 854,
+        "tn": 2360040,
+        "fdp": 0.7797778434620181,
+        "predicted_flood_fraction": 0.1949630590458537,
+        "mean_scored_entropy": 0.039685914399035085,
+        "parameter_delta_l2": 9.542952537536621,
+        "parameter_relative_l2": 0.25261182134677485,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 193,
+          "skipped": 7,
+          "reliable_pixels": 94680652,
+          "selected_pixels": 68096322,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 193,
+          "skipped": 7,
+          "reliable_pixels": 94680652,
+          "selected_pixels": 68096322,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "11ca3e6b9608040aa236cbd97126ef210fb99c67654610fcec86b0b6ad3a5e70"
+        ],
+        "score_file": "EMSR795_2_eata_div090.npz",
+        "score_sha256": "3b1f95e3b73ef949a33420eb0b6c284e6092d82fa3b1b71e524c778a221cf8dd",
+        "seconds": 26.965716031000284,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR797": {
+    "support": [
+      11187,
+      916078
+    ],
+    "truth_file": "../truth/EMSR797_truth.npy",
+    "truth_sha256": "53a9bc9da72e6d76a4c6dbe1339fdf1d049a47594c660122605131de5ee2ae0c",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.7191485976221395,
+        "iou": 0.35813323140007647,
+        "miss": 0.0787521229999106,
+        "fpr": 0.019201421712998237,
+        "matched_recall": [
+          0.9252704031465093,
+          0.9805130955573433
+        ],
+        "tp": 10306,
+        "fp": 17590,
+        "fn": 881,
+        "tn": 898488,
+        "fdp": 0.630556352165185,
+        "predicted_flood_fraction": 0.030084172270063034,
+        "mean_scored_entropy": 0.0895345053179735,
+        "parameter_delta_l2": 0.8141080737113953,
+        "parameter_relative_l2": 0.021543516895697536,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 96525649,
+          "selected_pixels": 505104,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 96525649,
+          "selected_pixels": 505104,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0029cfaacde4378afbb3965689d55dcc692c747fc2b03037ee0d3b42173e1946"
+        ],
+        "score_file": "EMSR797_0_eata_div050.npz",
+        "score_sha256": "1913676c5f6828125997ca3fb9b5fefb5291d2019647190fccdc0dbee2ae381e",
+        "seconds": 12.349932590999742,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.44940238301026353,
+        "iou": 0.04015809084839217,
+        "miss": 0.0,
+        "fpr": 0.29188235062953155,
+        "matched_recall": [
+          0.7443330127088275,
+          0.8781408567717781
+        ],
+        "tp": 11187,
+        "fp": 267387,
+        "fn": 0,
+        "tn": 648691,
+        "fdp": 0.9598419091516078,
+        "predicted_flood_fraction": 0.3004254447218433,
+        "mean_scored_entropy": 0.049070134236086804,
+        "parameter_delta_l2": 11.461747169494629,
+        "parameter_relative_l2": 0.303309046763928,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 199,
+          "skipped": 1,
+          "reliable_pixels": 97781713,
+          "selected_pixels": 70010734,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 199,
+          "skipped": 1,
+          "reliable_pixels": 97781713,
+          "selected_pixels": 70010734,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "7d7662e6c1db2131d646ad8edfca823edaca9c1f3f4fe4bfa56cc87334db7c63"
+        ],
+        "score_file": "EMSR797_0_eata_div090.npz",
+        "score_sha256": "4d842ff3471b0dea11327977eb0940c985b374309657f6b5050022ac1531003d",
+        "seconds": 25.471729791000143,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.7208869170680925,
+        "iou": 0.32463821550373306,
+        "miss": 0.05551086082059534,
+        "fpr": 0.023316791801571483,
+        "matched_recall": [
+          0.9316170555108608,
+          0.9831053901850362
+        ],
+        "tp": 10566,
+        "fp": 21360,
+        "fn": 621,
+        "tn": 894718,
+        "fdp": 0.6690471715842886,
+        "predicted_flood_fraction": 0.03443028691905766,
+        "mean_scored_entropy": 0.11049119787775728,
+        "parameter_delta_l2": 0.854404866695404,
+        "parameter_relative_l2": 0.02260860855986816,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 93734551,
+          "selected_pixels": 477949,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 93734551,
+          "selected_pixels": 477949,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3d331d0ef85a87b8e9d476ff7f5d3c23e96169c76a1108dcecb76e9cff454063"
+        ],
+        "score_file": "EMSR797_1_eata_div050.npz",
+        "score_sha256": "eb930e531289d6ccb3a0d1035d5bc6d03680786abb9973e547c18b479b13c87e",
+        "seconds": 12.283574752999812,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.4525249699985755,
+        "iou": 0.041249176127317023,
+        "miss": 0.0042013050862608385,
+        "fpr": 0.2825949318726135,
+        "matched_recall": [
+          0.746259039613926,
+          0.8711747509755517
+        ],
+        "tp": 11140,
+        "fp": 258879,
+        "fn": 47,
+        "tn": 657199,
+        "fdp": 0.958743643965795,
+        "predicted_flood_fraction": 0.29119938744587576,
+        "mean_scored_entropy": 0.0480125868608639,
+        "parameter_delta_l2": 13.58533000946045,
+        "parameter_relative_l2": 0.3594846194269384,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96784724,
+          "selected_pixels": 69494518,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96784724,
+          "selected_pixels": 69494518,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "73dfd5ff6bf85f02c52f7ad33e8ea7acbf23831b9aec80cf2ca4b058d454bc74"
+        ],
+        "score_file": "EMSR797_1_eata_div090.npz",
+        "score_sha256": "7bddac6c31e91c9dbb6daa751a8ead33fa16a90b3a78c939723da6979367d695",
+        "seconds": 25.475788576000014,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.6829940686213095,
+        "iou": 0.3040979800325052,
+        "miss": 0.06337713417359435,
+        "fpr": 0.02540067548833178,
+        "matched_recall": [
+          0.913113435237329,
+          0.9768481272906052
+        ],
+        "tp": 10478,
+        "fp": 23269,
+        "fn": 709,
+        "tn": 892809,
+        "fdp": 0.6895131419089104,
+        "predicted_flood_fraction": 0.03639412681380188,
+        "mean_scored_entropy": 0.12151094447540012,
+        "parameter_delta_l2": 0.8188037276268005,
+        "parameter_relative_l2": 0.02167458133609531,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 92777689,
+          "selected_pixels": 447920,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 92777689,
+          "selected_pixels": 447920,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "69ed4e63ef3e83b47729206bdd389b3f14c2181a9dd19a85aa356b1c01ee62a0"
+        ],
+        "score_file": "EMSR797_2_eata_div050.npz",
+        "score_sha256": "4ee3b8c2dd61ce0f5125aff5fa539e90937f444d3cc587de3475d8d1712e6b58",
+        "seconds": 12.298465427999872,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.5958553414070237,
+        "iou": 0.0687022427694081,
+        "miss": 0.00902833646196478,
+        "fpr": 0.16393363883861417,
+        "matched_recall": [
+          0.8666147473033156,
+          0.9539644229909716
+        ],
+        "tp": 11086,
+        "fp": 150176,
+        "fn": 101,
+        "tn": 765902,
+        "fdp": 0.9312547283302948,
+        "predicted_flood_fraction": 0.1739114492620772,
+        "mean_scored_entropy": 0.05554370477535082,
+        "parameter_delta_l2": 12.396843910217285,
+        "parameter_relative_l2": 0.32815727698463837,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98209857,
+          "selected_pixels": 66602198,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 98209857,
+          "selected_pixels": 66602198,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "40fd376a19b99618b68c05fa601a6ccd854740e4a22b702799419d6cf896c3cd"
+        ],
+        "score_file": "EMSR797_2_eata_div090.npz",
+        "score_sha256": "3b2600e1e7a5d9fee1f6b06fe6eed148e00a69ccc99b761ea45f9dbefb183069",
+        "seconds": 25.553243852999913,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR799": {
+    "support": [
+      5335,
+      3088399
+    ],
+    "truth_file": "../truth/EMSR799_truth.npy",
+    "truth_sha256": "77ee2b43bf0c8efd135745779d46e950c76f0526f66b616cedb28a4ac91b2a3f",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.004166644904689243,
+        "iou": 0.005107320812571867,
+        "miss": 0.8001874414245548,
+        "fpr": 0.06585450908383275,
+        "matched_recall": [
+          0.03786316776007498,
+          0.1450796626054358
+        ],
+        "tp": 1066,
+        "fp": 203385,
+        "fn": 4269,
+        "tn": 2885014,
+        "fdp": 0.9947860367520824,
+        "predicted_flood_fraction": 0.06608551349275665,
+        "mean_scored_entropy": 0.16982785575485765,
+        "parameter_delta_l2": 0.6889228820800781,
+        "parameter_relative_l2": 0.018230775776812026,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 83305735,
+          "selected_pixels": 448590,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 83305735,
+          "selected_pixels": 448590,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "872839ecd0226a0f6fa3d6fd737f511995bebb2fed6c25ded030791e55373bcd"
+        ],
+        "score_file": "EMSR799_0_eata_div050.npz",
+        "score_sha256": "3be251df02cf8a4a537f6fdbd56bca919a05a6420f1a9f60e3a7e072b59e6695",
+        "seconds": 14.094156124000165,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.001993946429812309,
+        "iou": 0.0024877551620919613,
+        "miss": 0.47703842549203374,
+        "fpr": 0.36140343265232244,
+        "matched_recall": [
+          0.003561387066541706,
+          0.013228951216753387
+        ],
+        "tp": 2790,
+        "fp": 1116158,
+        "fn": 2545,
+        "tn": 1972241,
+        "fdp": 0.9975065865437893,
+        "predicted_flood_fraction": 0.3616820321333379,
+        "mean_scored_entropy": 0.020337262489661532,
+        "parameter_delta_l2": 9.027132987976074,
+        "parameter_relative_l2": 0.23888252472375524,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 193,
+          "skipped": 7,
+          "reliable_pixels": 94153054,
+          "selected_pixels": 79866646,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 193,
+          "skipped": 7,
+          "reliable_pixels": 94153054,
+          "selected_pixels": 79866646,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "83ce63b3acd867c3c0c6fe84cf8f5cae16e3a536db5da2e1a6dbf2c133e73c99"
+        ],
+        "score_file": "EMSR799_0_eata_div090.npz",
+        "score_sha256": "369e9e90429fcbc0138b45d539b3ae59895cd465d63f09199bdfd3d3073b9ba8",
+        "seconds": 27.010361528999965,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.012218918217106122,
+        "iou": 0.011981020929768427,
+        "miss": 0.6511715089034676,
+        "fpr": 0.048566911205449814,
+        "matched_recall": [
+          0.23261480787253982,
+          0.353514526710403
+        ],
+        "tp": 1861,
+        "fp": 149994,
+        "fn": 3474,
+        "tn": 2938405,
+        "fdp": 0.9877448882157321,
+        "predicted_flood_fraction": 0.049084698296621494,
+        "mean_scored_entropy": 0.16552622810996473,
+        "parameter_delta_l2": 0.7164179086685181,
+        "parameter_relative_l2": 0.018957303140151965,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 83703847,
+          "selected_pixels": 395607,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 83703847,
+          "selected_pixels": 395607,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "086300f854fbfa34e36c9cd725fa3d177d57f63c207e1418db8d7c5e9aea9ada"
+        ],
+        "score_file": "EMSR799_1_eata_div050.npz",
+        "score_sha256": "5a13171a4b6cdd2b1251ce4fcb76dcaf33b9b6c35d30d3536139811086c04ca1",
+        "seconds": 14.195170522000353,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.036307602354041006,
+        "iou": 0.002623035410978048,
+        "miss": 0.40543580131208995,
+        "fpr": 0.38983013529016164,
+        "matched_recall": [
+          0.07000893282334189,
+          0.07941982855312993
+        ],
+        "tp": 3172,
+        "fp": 1203951,
+        "fn": 2163,
+        "tn": 1884448,
+        "fdp": 0.9973722644668356,
+        "predicted_flood_fraction": 0.3901831896342737,
+        "mean_scored_entropy": 0.021244057984717003,
+        "parameter_delta_l2": 10.426913261413574,
+        "parameter_relative_l2": 0.2759090094216874,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 192,
+          "skipped": 8,
+          "reliable_pixels": 93664253,
+          "selected_pixels": 75589578,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 192,
+          "skipped": 8,
+          "reliable_pixels": 93664253,
+          "selected_pixels": 75589578,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f5677278016be3ac8f22d89e2b5c8e91191c6a99d92d2e56ae1ed9dbb8ff017f"
+        ],
+        "score_file": "EMSR799_1_eata_div090.npz",
+        "score_sha256": "05c5a5f1b0c3ae1a26635b1afcc2107b53c1f34b9bf7df695737a2ccce82602a",
+        "seconds": 27.108808888999647,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.018237775778048283,
+        "iou": 0.010651212380319009,
+        "miss": 0.6217432052483599,
+        "fpr": 0.05961891582013853,
+        "matched_recall": [
+          0.2556701030927835,
+          0.3516401124648547
+        ],
+        "tp": 2018,
+        "fp": 184127,
+        "fn": 3317,
+        "tn": 2904272,
+        "fdp": 0.9891589889602191,
+        "predicted_flood_fraction": 0.06016839198198681,
+        "mean_scored_entropy": 0.16795102834071265,
+        "parameter_delta_l2": 0.6729873418807983,
+        "parameter_relative_l2": 0.017814670827202648,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 82156256,
+          "selected_pixels": 406629,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 82156256,
+          "selected_pixels": 406629,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d872b07653a51492ad70978e30a241e599d0c642ba7d7dae4373db92d9d7b339"
+        ],
+        "score_file": "EMSR799_2_eata_div050.npz",
+        "score_sha256": "7941e69ddeb75264bfa4c635934ebf0d42f6fd92ef56788e9ae5e442be5d345d",
+        "seconds": 14.117589226999826,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.0022113833444582214,
+        "iou": 0.0026313176447224705,
+        "miss": 0.4337394564198688,
+        "fpr": 0.37001663321351935,
+        "matched_recall": [
+          0.007310215557638238,
+          0.03370702056841805
+        ],
+        "tp": 3021,
+        "fp": 1142759,
+        "fn": 2314,
+        "tn": 1945640,
+        "fdp": 0.9973633681858647,
+        "predicted_flood_fraction": 0.3703550466846859,
+        "mean_scored_entropy": 0.024474117448100616,
+        "parameter_delta_l2": 9.811901092529297,
+        "parameter_relative_l2": 0.25973116769771254,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 181,
+          "skipped": 19,
+          "reliable_pixels": 90414166,
+          "selected_pixels": 67665585,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 181,
+          "skipped": 19,
+          "reliable_pixels": 90414166,
+          "selected_pixels": 67665585,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "feaf7f37f6183f64262f0d651eca669bc9b4f9296a1d9631bb1b0d02117de2a5"
+        ],
+        "score_file": "EMSR799_2_eata_div090.npz",
+        "score_sha256": "d3f32c08e4ff0d80e6e57b7cf059b99a784de362b58c1f5c189edb8331844991",
+        "seconds": 26.275141350000013,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR802": {
+    "support": [
+      183858,
+      2527449
+    ],
+    "truth_file": "../truth/EMSR802_truth.npy",
+    "truth_sha256": "2f084e22b7c408ac58f15eb301727f5b347b21c3a6482474cced96890fe7e915",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.7563906953541449,
+        "iou": 0.5248729624943332,
+        "miss": 0.15618031306769353,
+        "fpr": 0.044204254962216846,
+        "matched_recall": [
+          0.6837015522849156,
+          0.862763654559497
+        ],
+        "tp": 155143,
+        "fp": 111724,
+        "fn": 28715,
+        "tn": 2415725,
+        "fdp": 0.4186504888202738,
+        "predicted_flood_fraction": 0.09842743739458497,
+        "mean_scored_entropy": 0.18345072350369443,
+        "parameter_delta_l2": 0.713536262512207,
+        "parameter_relative_l2": 0.018882112858856222,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 80231263,
+          "selected_pixels": 410575,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 80231263,
+          "selected_pixels": 410575,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "4b3ea7695272f10a07b75341541662d6c02048f7993988ead09c437f24af62cf"
+        ],
+        "score_file": "EMSR802_0_eata_div050.npz",
+        "score_sha256": "a2c87e348472daacb39d87b3fe65b2b9aa7d5a0e284c08f29b6aaa9707dbd703",
+        "seconds": 13.870741324999926,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.8254594225403987,
+        "iou": 0.3217764147996706,
+        "miss": 0.013847643289930272,
+        "fpr": 0.15019650248135571,
+        "matched_recall": [
+          0.8326634123733052,
+          0.9496024105559725
+        ],
+        "tp": 181312,
+        "fp": 379614,
+        "fn": 2546,
+        "tn": 2147835,
+        "fdp": 0.6767630667859932,
+        "predicted_flood_fraction": 0.20688398621034063,
+        "mean_scored_entropy": 0.04624850750535674,
+        "parameter_delta_l2": 9.456854820251465,
+        "parameter_relative_l2": 0.2502541347753181,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95328143,
+          "selected_pixels": 70156850,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95328143,
+          "selected_pixels": 70156850,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "6bea6b28367f9fe512830a63902ef52004cc892330874b6048d41f3ef5cb5ff1"
+        ],
+        "score_file": "EMSR802_0_eata_div090.npz",
+        "score_sha256": "f1a4acbb32bc7cd9f83e99e85e1a871e8e28ed90d49a050e838cdfa6b40fd010",
+        "seconds": 27.220759928999996,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.7859324822611995,
+        "iou": 0.5563074881426738,
+        "miss": 0.10623415897050985,
+        "fpr": 0.04412710207011101,
+        "matched_recall": [
+          0.7428232657812007,
+          0.9107952876676566
+        ],
+        "tp": 164326,
+        "fp": 111529,
+        "fn": 19532,
+        "tn": 2415920,
+        "fdp": 0.4043029852639974,
+        "predicted_flood_fraction": 0.10174244377342735,
+        "mean_scored_entropy": 0.1815909313417706,
+        "parameter_delta_l2": 0.7287870645523071,
+        "parameter_relative_l2": 0.019284606289388675,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 80717213,
+          "selected_pixels": 377247,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 80717213,
+          "selected_pixels": 377247,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "395931ed0f229795b66a80ba7e32e046370cbb865e4e0bc66510635bd245e8f1"
+        ],
+        "score_file": "EMSR802_1_eata_div050.npz",
+        "score_sha256": "f8ff722c7f4ddfb2aeab86eb39b2fc2a9aa8e40052c81c5046909c6fdb711681",
+        "seconds": 13.826071375000083,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.8501127848747757,
+        "iou": 0.312557932785908,
+        "miss": 0.013298306301602324,
+        "fpr": 0.15689970400985342,
+        "matched_recall": [
+          0.8391142301325553,
+          0.9552970227023029
+        ],
+        "tp": 181413,
+        "fp": 396556,
+        "fn": 2445,
+        "tn": 2130893,
+        "fdp": 0.6861198437978507,
+        "predicted_flood_fraction": 0.21316988448744462,
+        "mean_scored_entropy": 0.05365306407554519,
+        "parameter_delta_l2": 11.38784122467041,
+        "parameter_relative_l2": 0.3013363507470385,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94382390,
+          "selected_pixels": 68439731,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94382390,
+          "selected_pixels": 68439731,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cdd661e31cd51033c4770dd96ba5b028947e0219a8ccc9eb4cac6e8ad2d8881d"
+        ],
+        "score_file": "EMSR802_1_eata_div090.npz",
+        "score_sha256": "1aab0ff4806e73375e1caad8f3e3eb05d7f8faf45c0ce4c046dce638b6c201c9",
+        "seconds": 27.008154812000157,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.7494631349050731,
+        "iou": 0.5724755840098865,
+        "miss": 0.09296848654940226,
+        "fpr": 0.04251203486202887,
+        "matched_recall": [
+          0.6842726451935733,
+          0.9291790403463542
+        ],
+        "tp": 166765,
+        "fp": 107447,
+        "fn": 17093,
+        "tn": 2420002,
+        "fdp": 0.3918391609411696,
+        "predicted_flood_fraction": 0.10113646296786015,
+        "mean_scored_entropy": 0.180653974626892,
+        "parameter_delta_l2": 0.702264130115509,
+        "parameter_relative_l2": 0.018589657684788253,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 82145099,
+          "selected_pixels": 405626,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 82145099,
+          "selected_pixels": 405626,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "dfe56cb85fa65e0aaac8c29afcb2562e82748e5baa124fe33028ba38f36b5b6c"
+        ],
+        "score_file": "EMSR802_2_eata_div050.npz",
+        "score_sha256": "a8fdc1ea5d571c1ee50931f85773e268626266956e36875efa677254ab2a13a4",
+        "seconds": 13.838031051000144,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.7073338214839487,
+        "iou": 0.3344414783219905,
+        "miss": 0.014005373712321465,
+        "fpr": 0.1417195757461377,
+        "matched_recall": [
+          0.5960446129869,
+          0.9061835764557431
+        ],
+        "tp": 181283,
+        "fp": 358189,
+        "fn": 2575,
+        "tn": 2169260,
+        "fdp": 0.6639621704184833,
+        "predicted_flood_fraction": 0.19897119728603216,
+        "mean_scored_entropy": 0.04780422309720961,
+        "parameter_delta_l2": 10.652711868286133,
+        "parameter_relative_l2": 0.28198829835370937,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95830527,
+          "selected_pixels": 68802054,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95830527,
+          "selected_pixels": 68802054,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ddd799fad9e73e07700353a33569d5fc2d5d790ab12672e599a101e82a61da1d"
+        ],
+        "score_file": "EMSR802_2_eata_div090.npz",
+        "score_sha256": "c0743ffc4cf42ad0ef441f20f617d6bc3d1e83419bb89163d8f3800c5a61d93c",
+        "seconds": 27.22547879600006,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR838": {
+    "support": [
+      873494,
+      1953776
+    ],
+    "truth_file": "../truth/EMSR838_truth.npy",
+    "truth_sha256": "a535153d3dfa8ae83afb70186cb500b048ba24b9c7ec68029707bd5e622945a8",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.711809702650767,
+        "iou": 0.4788486646066506,
+        "miss": 0.36345527273226835,
+        "fpr": 0.14723386918459436,
+        "matched_recall": [
+          0.23961584166576988,
+          0.3673854657272975
+        ],
+        "tp": 556018,
+        "fp": 287662,
+        "fn": 317476,
+        "tn": 1666114,
+        "fdp": 0.34096102787786836,
+        "predicted_flood_fraction": 0.29840800489518154,
+        "mean_scored_entropy": 0.2966863806362749,
+        "parameter_delta_l2": 0.7585554718971252,
+        "parameter_relative_l2": 0.020073443751317994,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 59463934,
+          "selected_pixels": 364477,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 59463934,
+          "selected_pixels": 364477,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9df479d47ae07955330cbb695ab15e72d42e618f870f7cae655295dac3f7754d"
+        ],
+        "score_file": "EMSR838_0_eata_div050.npz",
+        "score_sha256": "58e70c88d3ef300578c2ada8d1da3a9c19020fdef8e8b97b8f5f003dcf2dadfe",
+        "seconds": 13.940984414000013,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.8582009367274888,
+        "iou": 0.5690298619382765,
+        "miss": 0.02266186144381072,
+        "fpr": 0.3208028965449468,
+        "matched_recall": [
+          0.4718932743465339,
+          0.6730449589045069
+        ],
+        "tp": 853699,
+        "fp": 626777,
+        "fn": 19795,
+        "tn": 1326999,
+        "fdp": 0.42336181066089557,
+        "predicted_flood_fraction": 0.5236415340593576,
+        "mean_scored_entropy": 0.02714676701213658,
+        "parameter_delta_l2": 9.899876594543457,
+        "parameter_relative_l2": 0.26197769751571776,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92949650,
+          "selected_pixels": 90870889,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92949650,
+          "selected_pixels": 90870889,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e0759e316d50bce392903d59178013cb03743515c3fdefbf8f0aeeb9b0d3c676"
+        ],
+        "score_file": "EMSR838_0_eata_div090.npz",
+        "score_sha256": "5ab12a84147fa861e1a2f4b9b32ebd786c234c96a7321469a51bf8ff5d4d80eb",
+        "seconds": 27.360549728000024,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.494474199426663,
+        "iou": 0.20728242884342035,
+        "miss": 0.7639365582362329,
+        "fpr": 0.062076717085274874,
+        "matched_recall": [
+          0.1333792790791923,
+          0.21173471140042174
+        ],
+        "tp": 206200,
+        "fp": 121284,
+        "fn": 667294,
+        "tn": 1832492,
+        "fdp": 0.37035091790743974,
+        "predicted_flood_fraction": 0.11583046543131714,
+        "mean_scored_entropy": 0.2218575488392388,
+        "parameter_delta_l2": 0.7028059959411621,
+        "parameter_relative_l2": 0.018597115109161278,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 73721085,
+          "selected_pixels": 361627,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 73721085,
+          "selected_pixels": 361627,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a8f368829c30e7bf6ada047fbc5e12e48c95a39a835401f96d23565b4b0d4f9a"
+        ],
+        "score_file": "EMSR838_1_eata_div050.npz",
+        "score_sha256": "392c4dc8d369f3c244df0e2bc7516d23b6c76c101657407ddc0a9b5853f00cbd",
+        "seconds": 13.942540636000103,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.8340094952703345,
+        "iou": 0.6184798785907796,
+        "miss": 0.03376210941345905,
+        "fpr": 0.2513834748712237,
+        "matched_recall": [
+          0.37986855090017796,
+          0.6807746874941886
+        ],
+        "tp": 844003,
+        "fp": 491147,
+        "fn": 29491,
+        "tn": 1462629,
+        "fdp": 0.3678590420551998,
+        "predicted_flood_fraction": 0.47224000537621097,
+        "mean_scored_entropy": 0.03744923874183078,
+        "parameter_delta_l2": 10.06296157836914,
+        "parameter_relative_l2": 0.26627839815365695,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 199,
+          "skipped": 1,
+          "reliable_pixels": 89630958,
+          "selected_pixels": 82084030,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 199,
+          "skipped": 1,
+          "reliable_pixels": 89630958,
+          "selected_pixels": 82084030,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d57394f7d557e54d56a3c2314c43dfd155b0625a4971c45757b04a04691213b5"
+        ],
+        "score_file": "EMSR838_1_eata_div090.npz",
+        "score_sha256": "af4db9d53cc884f2861f224f2c08f8318a2b8b369ee18349632ea8322a5c180a",
+        "seconds": 27.34116975400002,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.5440807107606042,
+        "iou": 0.2641052623832687,
+        "miss": 0.6713062711363788,
+        "fpr": 0.10933597300816471,
+        "matched_recall": [
+          0.1004609075734922,
+          0.18056907088085322
+        ],
+        "tp": 287112,
+        "fp": 213618,
+        "fn": 586382,
+        "tn": 1740158,
+        "fdp": 0.4266131448085795,
+        "predicted_flood_fraction": 0.17710724479798534,
+        "mean_scored_entropy": 0.23103907800542461,
+        "parameter_delta_l2": 0.783618152141571,
+        "parameter_relative_l2": 0.020743182770138213,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 71442471,
+          "selected_pixels": 349424,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 71442471,
+          "selected_pixels": 349424,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5249f35d0ac1839c21a6c8439174baab5f280e553f7a21614dba08dda6125c0d"
+        ],
+        "score_file": "EMSR838_2_eata_div050.npz",
+        "score_sha256": "ef09cbd69ecc32fb3620dfff8e1e6c9b1896164e7ff5cf0b9af1af47d65ed1c1",
+        "seconds": 13.98361606699973,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.8164267211461593,
+        "iou": 0.5997988227294918,
+        "miss": 0.06886824637604838,
+        "fpr": 0.24696996994537757,
+        "matched_recall": [
+          0.36088980984913055,
+          0.542215437822778
+        ],
+        "tp": 813338,
+        "fp": 482524,
+        "fn": 60156,
+        "tn": 1471252,
+        "fdp": 0.37235755041817725,
+        "predicted_flood_fraction": 0.458343914801204,
+        "mean_scored_entropy": 0.03180228570141311,
+        "parameter_delta_l2": 10.335018157958984,
+        "parameter_relative_l2": 0.27357861733722266,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89382103,
+          "selected_pixels": 82375858,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89382103,
+          "selected_pixels": 82375858,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f0059f51989203d23768232f8c609494ec3bb0d680a14fd59abc3b6ca9f2adf7"
+        ],
+        "score_file": "EMSR838_2_eata_div090.npz",
+        "score_sha256": "df5c5c5214f7e99dbd36ca32a98ef9376670f88270c025732372dfc13c3207ef",
+        "seconds": 27.34905476599988,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR843": {
+    "support": [
+      1215,
+      796157
+    ],
+    "truth_file": "../truth/EMSR843_truth.npy",
+    "truth_sha256": "86212f57ca72a49203ad8215f2174cb558a4a6fa0f86fcbbaf80445a08cbf646",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.1354941118891914,
+        "iou": 0.08595327372368042,
+        "miss": 0.7547325102880659,
+        "fpr": 0.002828587828782514,
+        "matched_recall": [
+          0.3654320987654321,
+          0.41728395061728396
+        ],
+        "tp": 298,
+        "fp": 2252,
+        "fn": 917,
+        "tn": 793905,
+        "fdp": 0.8831372549019608,
+        "predicted_flood_fraction": 0.0031980054478963397,
+        "mean_scored_entropy": 0.07743048317570406,
+        "parameter_delta_l2": 0.8019008636474609,
+        "parameter_relative_l2": 0.021220480870440123,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 98926792,
+          "selected_pixels": 490047,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 98926792,
+          "selected_pixels": 490047,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "07956916f284a941ce4ccf5fa897d3d7b0a233e5d8c61d5929ec8f29cede8576"
+        ],
+        "score_file": "EMSR843_0_eata_div050.npz",
+        "score_sha256": "f38fbabe5f13c81dbb467deffe03b39f8cbfba26dc5a10b4520019b905bb45ab",
+        "seconds": 12.270243693000339,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.054274537745368265,
+        "iou": 0.009756737263130286,
+        "miss": 0.38765432098765434,
+        "fpr": 0.09425276672817044,
+        "matched_recall": [
+          0.4189300411522634,
+          0.5555555555555556
+        ],
+        "tp": 744,
+        "fp": 75040,
+        "fn": 471,
+        "tn": 721117,
+        "fdp": 0.990182624300644,
+        "predicted_flood_fraction": 0.09504221367191223,
+        "mean_scored_entropy": 0.05083978254788557,
+        "parameter_delta_l2": 10.095358848571777,
+        "parameter_relative_l2": 0.2671506903633002,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 195,
+          "skipped": 5,
+          "reliable_pixels": 100263877,
+          "selected_pixels": 63357754,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 195,
+          "skipped": 5,
+          "reliable_pixels": 100263877,
+          "selected_pixels": 63357754,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "aa13388764b143dd1e1f214a3b6f5fb96c4c916f130f1b23f7a6bf6c183f7fb0"
+        ],
+        "score_file": "EMSR843_0_eata_div090.npz",
+        "score_sha256": "829b263237170547ab669b542de80d99ecba649b8ad9b394ad10523050e2cba2",
+        "seconds": 25.096423721000065,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.16320419510329515,
+        "iou": 0.061632831897181245,
+        "miss": 0.6526748971193416,
+        "fpr": 0.007073981639299787,
+        "matched_recall": [
+          0.4148148148148148,
+          0.5423868312757202
+        ],
+        "tp": 422,
+        "fp": 5632,
+        "fn": 793,
+        "tn": 790525,
+        "fdp": 0.9302940204823258,
+        "predicted_flood_fraction": 0.0075924411692409564,
+        "mean_scored_entropy": 0.11503727182721629,
+        "parameter_delta_l2": 0.8119372725486755,
+        "parameter_relative_l2": 0.02148486354158865,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 94248266,
+          "selected_pixels": 454236,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 94248266,
+          "selected_pixels": 454236,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "87e38fdc3943962e1475460fbbb43e326bb7a68e4332cf07da29b34d9ecc80d9"
+        ],
+        "score_file": "EMSR843_1_eata_div050.npz",
+        "score_sha256": "e9171129de1c76d5c48b86d786f853f33e56785af7f9ad130879e46fb607b1fe",
+        "seconds": 12.177104278000115,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.056860688408512584,
+        "iou": 0.005941576962683637,
+        "miss": 0.339917695473251,
+        "fpr": 0.16801460013540043,
+        "matched_recall": [
+          0.460082304526749,
+          0.5308641975308642
+        ],
+        "tp": 802,
+        "fp": 133766,
+        "fn": 413,
+        "tn": 662391,
+        "fdp": 0.9940401878604126,
+        "predicted_flood_fraction": 0.16876439102451554,
+        "mean_scored_entropy": 0.07425897501663185,
+        "parameter_delta_l2": 12.552388191223145,
+        "parameter_relative_l2": 0.33215170251136655,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 198,
+          "skipped": 2,
+          "reliable_pixels": 97012550,
+          "selected_pixels": 62170322,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 198,
+          "skipped": 2,
+          "reliable_pixels": 97012550,
+          "selected_pixels": 62170322,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2cf66718776f935760f57d4d2dbbe33e87668568256fa58c2dcb4cdccbf7ad58"
+        ],
+        "score_file": "EMSR843_1_eata_div090.npz",
+        "score_sha256": "f626443686d785d49239f1fbd875d8a32aebed61809e7bcb92795b4fa00bd2b9",
+        "seconds": 25.270965053000054,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.07586850416203053,
+        "iou": 0.049689440993788817,
+        "miss": 0.7168724279835391,
+        "fpr": 0.007169440198352838,
+        "matched_recall": [
+          0.3448559670781893,
+          0.44609053497942386
+        ],
+        "tp": 344,
+        "fp": 5708,
+        "fn": 871,
+        "tn": 790449,
+        "fdp": 0.9431592861863847,
+        "predicted_flood_fraction": 0.007589932929673979,
+        "mean_scored_entropy": 0.12267330460575425,
+        "parameter_delta_l2": 0.7854577302932739,
+        "parameter_relative_l2": 0.02079187830598873,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 93688471,
+          "selected_pixels": 451372,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 93688471,
+          "selected_pixels": 451372,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c5f319672dca28d51e5b84145e8cc010e614b58f5eec9dc13abefa0e0bfa7f86"
+        ],
+        "score_file": "EMSR843_2_eata_div050.npz",
+        "score_sha256": "5dae85053dc933dd161cb6f445b5e4d745aa6d06e326e812ce27b02ae6ac7b95",
+        "seconds": 12.156475457999932,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.09349534914671467,
+        "iou": 0.01260951726507473,
+        "miss": 0.3958847736625514,
+        "fpr": 0.07158763912142957,
+        "matched_recall": [
+          0.45020576131687245,
+          0.5662551440329218
+        ],
+        "tp": 734,
+        "fp": 56995,
+        "fn": 481,
+        "tn": 739162,
+        "fdp": 0.9872854198063366,
+        "predicted_flood_fraction": 0.07239908098102266,
+        "mean_scored_entropy": 0.044495551844687675,
+        "parameter_delta_l2": 11.093155860900879,
+        "parameter_relative_l2": 0.2936473062695527,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 190,
+          "skipped": 10,
+          "reliable_pixels": 99701903,
+          "selected_pixels": 60630300,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 190,
+          "skipped": 10,
+          "reliable_pixels": 99701903,
+          "selected_pixels": 60630300,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a1cfd527e5d3b8a07172f25bfd8164ec1aa9da7cd60086af12f7f198c219e2da"
+        ],
+        "score_file": "EMSR843_2_eata_div090.npz",
+        "score_sha256": "59e8d3a8e6550967cd420c9b9cf2c2c9bc0fe463dfb01cd2754f837ec220f5b4",
+        "seconds": 24.75949347599999,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR845": {
+    "support": [
+      409488,
+      1429806
+    ],
+    "truth_file": "../truth/EMSR845_truth.npy",
+    "truth_sha256": "e5e103372d7a479dfcf5e058c105e24732ea85657e006d6d55562bd5b3057b9d",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.7843850957732457,
+        "iou": 0.5008309042437319,
+        "miss": 0.4104760090649787,
+        "fpr": 0.050718069444386164,
+        "matched_recall": [
+          0.442367053491189,
+          0.5868938772320557
+        ],
+        "tp": 241403,
+        "fp": 72517,
+        "fn": 168085,
+        "tn": 1357289,
+        "fdp": 0.23100471457696228,
+        "predicted_flood_fraction": 0.17067418259397354,
+        "mean_scored_entropy": 0.23224496047871318,
+        "parameter_delta_l2": 0.772624671459198,
+        "parameter_relative_l2": 0.020445753089920506,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 69956735,
+          "selected_pixels": 391842,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 69956735,
+          "selected_pixels": 391842,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "1f7c782d123eb9183b52048a6bdb86e3d3909ee1de4e949dc583ad08418b4486"
+        ],
+        "score_file": "EMSR845_0_eata_div050.npz",
+        "score_sha256": "0fd443429975a5427aa74464fec72706f6174b6be58e8dbc062d87681d0853b0",
+        "seconds": 12.99058454499982,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.8582857297167727,
+        "iou": 0.5626116009308665,
+        "miss": 0.08666432227562224,
+        "fpr": 0.17853401090777352,
+        "matched_recall": [
+          0.570967158988786,
+          0.6997550599773376
+        ],
+        "tp": 374000,
+        "fp": 255269,
+        "fn": 35488,
+        "tn": 1174537,
+        "fdp": 0.40565958278574027,
+        "predicted_flood_fraction": 0.34212529372683215,
+        "mean_scored_entropy": 0.04553675860074475,
+        "parameter_delta_l2": 10.143383026123047,
+        "parameter_relative_l2": 0.26842154089762926,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90749386,
+          "selected_pixels": 85211787,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90749386,
+          "selected_pixels": 85211787,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "55dda3f50c9ffd090152756af97c6a01020974998a431a3e01f822d6cdfa44ae"
+        ],
+        "score_file": "EMSR845_0_eata_div090.npz",
+        "score_sha256": "df71c30bfdd457376dd96268675b3bd76aabd865187f155f22335af515cfff39",
+        "seconds": 26.319442754999727,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.7770094091304054,
+        "iou": 0.44922306648874577,
+        "miss": 0.5026203454069472,
+        "fpr": 0.030701367877879936,
+        "matched_recall": [
+          0.4219097995545657,
+          0.5912798421443364
+        ],
+        "tp": 203671,
+        "fp": 43897,
+        "fn": 205817,
+        "tn": 1385909,
+        "fdp": 0.1773128998901312,
+        "predicted_flood_fraction": 0.1345994713188865,
+        "mean_scored_entropy": 0.21271503137648892,
+        "parameter_delta_l2": 0.6987711191177368,
+        "parameter_relative_l2": 0.01849034728252081,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 72062616,
+          "selected_pixels": 396331,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 72062616,
+          "selected_pixels": 396331,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "37b3af00a2ab16801366d89c9c38e1fb9749ce1658d016dd731fde854552ace8"
+        ],
+        "score_file": "EMSR845_1_eata_div050.npz",
+        "score_sha256": "e47bb89fc33c644b36e573e9413b7f67e5e14ca7e6bd9df7ea01bd262d76daf2",
+        "seconds": 13.01831954399995,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.8743347664204602,
+        "iou": 0.5633230534729976,
+        "miss": 0.06859541671550815,
+        "fpr": 0.18713307959261608,
+        "matched_recall": [
+          0.6195690478265792,
+          0.7510050529999832
+        ],
+        "tp": 381399,
+        "fp": 267564,
+        "fn": 28089,
+        "tn": 1162242,
+        "fdp": 0.4122946916850421,
+        "predicted_flood_fraction": 0.3528326629674212,
+        "mean_scored_entropy": 0.05077561121251868,
+        "parameter_delta_l2": 10.905571937561035,
+        "parameter_relative_l2": 0.28857490947052294,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 199,
+          "skipped": 1,
+          "reliable_pixels": 89725162,
+          "selected_pixels": 80612556,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 199,
+          "skipped": 1,
+          "reliable_pixels": 89725162,
+          "selected_pixels": 80612556,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a9816219c160c2cab4bfb5253e6fe62f4c4bff24b29ad8cf8ad61f423d8e4a3d"
+        ],
+        "score_file": "EMSR845_1_eata_div090.npz",
+        "score_sha256": "c3ff307a541d9be749e63cfe12b501e2ac974e75100c36fe4846f11aa067efb1",
+        "seconds": 26.345399733999784,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.6690467690119467,
+        "iou": 0.3168318335586431,
+        "miss": 0.6434303325127965,
+        "fpr": 0.03592025771328418,
+        "matched_recall": [
+          0.2666842495994999,
+          0.4210208846168874
+        ],
+        "tp": 146011,
+        "fp": 51359,
+        "fn": 263477,
+        "tn": 1378447,
+        "fdp": 0.26021685159852054,
+        "predicted_flood_fraction": 0.10730747776048853,
+        "mean_scored_entropy": 0.1981343761866428,
+        "parameter_delta_l2": 0.7185260653495789,
+        "parameter_relative_l2": 0.01902012792572713,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 72801247,
+          "selected_pixels": 378096,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 72801247,
+          "selected_pixels": 378096,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "effa0e3a74d3a4242198dc8e537e0e4166f468326de67d1fb919db8434fef05c"
+        ],
+        "score_file": "EMSR845_2_eata_div050.npz",
+        "score_sha256": "1e6ce075279657e9b17d774beac8fdc8ced115a58a6beea5caaeba37e6602d8e",
+        "seconds": 13.02961859700008,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.8244738094509216,
+        "iou": 0.5699215694564826,
+        "miss": 0.0782977767358262,
+        "fpr": 0.17677503101819408,
+        "matched_recall": [
+          0.4621336400578283,
+          0.6903734419567851
+        ],
+        "tp": 377426,
+        "fp": 252754,
+        "fn": 32062,
+        "tn": 1177052,
+        "fdp": 0.40108223047383285,
+        "predicted_flood_fraction": 0.34262059246645726,
+        "mean_scored_entropy": 0.04613783940667169,
+        "parameter_delta_l2": 10.459596633911133,
+        "parameter_relative_l2": 0.27687633841328296,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91358645,
+          "selected_pixels": 83204666,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91358645,
+          "selected_pixels": 83204666,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "6f917d36135a806ef7b830238089c19739b03c4ca67e63a23e18e338caacaaf8"
+        ],
+        "score_file": "EMSR845_2_eata_div090.npz",
+        "score_sha256": "260dd325ede2a35d1e1801e1573da43f4775cdd73171ab6904b258158e9d97b0",
+        "seconds": 26.438372036000146,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR848": {
+    "support": [
+      650325,
+      2302449
+    ],
+    "truth_file": "../truth/EMSR848_truth.npy",
+    "truth_sha256": "5f44e2a4612ebfac9caa0fd3d81595381627d1e946ee489c97b5ff455d6d19e9",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.7406995312938961,
+        "iou": 0.46548800345186253,
+        "miss": 0.40612155460731175,
+        "fpr": 0.07790487433163558,
+        "matched_recall": [
+          0.37383920347518546,
+          0.501184792219275
+        ],
+        "tp": 386214,
+        "fp": 179372,
+        "fn": 264111,
+        "tn": 2123077,
+        "fdp": 0.3171436350970498,
+        "predicted_flood_fraction": 0.19154395155199821,
+        "mean_scored_entropy": 0.24509283097568857,
+        "parameter_delta_l2": 0.7201672792434692,
+        "parameter_relative_l2": 0.019057587621481218,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 69226174,
+          "selected_pixels": 386331,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 69226174,
+          "selected_pixels": 386331,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "27e2770971491d400665f08563530e1efce11083c39c54eba359bd85c194f3bc"
+        ],
+        "score_file": "EMSR848_0_eata_div050.npz",
+        "score_sha256": "0af074ac8db7b4648c1810df8591c661ca9cee27acf0c2632875506e9cebc76c",
+        "seconds": 14.042049021999901,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.935943248759518,
+        "iou": 0.666858914433899,
+        "miss": 0.029236151155191636,
+        "fpr": 0.12871946349300245,
+        "matched_recall": [
+          0.7631647702775831,
+          0.8823410602391113
+        ],
+        "tp": 631312,
+        "fp": 296370,
+        "fn": 19013,
+        "tn": 2006079,
+        "fdp": 0.3194736989614976,
+        "predicted_flood_fraction": 0.31417304541424435,
+        "mean_scored_entropy": 0.046906503121875436,
+        "parameter_delta_l2": 8.622775077819824,
+        "parameter_relative_l2": 0.22818211313141387,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90616440,
+          "selected_pixels": 80491351,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90616440,
+          "selected_pixels": 80491351,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d05c047bd960224c61ae763dc4cb00c02813022739008aec12a25e0af78caeef"
+        ],
+        "score_file": "EMSR848_0_eata_div090.npz",
+        "score_sha256": "d8d5d21727f33ea53ca99463b80044861f948a80e24dcbba9595549344d2638b",
+        "seconds": 27.309863179999866,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.5095071063693642,
+        "iou": 0.21792847101819607,
+        "miss": 0.7527959097374389,
+        "fpr": 0.03794307713221878,
+        "matched_recall": [
+          0.17844308614923307,
+          0.2843501326259947
+        ],
+        "tp": 160763,
+        "fp": 87362,
+        "fn": 489562,
+        "tn": 2215087,
+        "fdp": 0.35208866498740554,
+        "predicted_flood_fraction": 0.0840311517237689,
+        "mean_scored_entropy": 0.18563960252451348,
+        "parameter_delta_l2": 0.6583648324012756,
+        "parameter_relative_l2": 0.01742114700600138,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 77039118,
+          "selected_pixels": 394598,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 77039118,
+          "selected_pixels": 394598,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "188e27e6ca6d15bd2ba22a098c61cd8320445870eeb76ad223ad1914790bf376"
+        ],
+        "score_file": "EMSR848_1_eata_div050.npz",
+        "score_sha256": "7cdc9b204724f276b44e5e4f90a7ba1b60aeeb6b2d83cc75020bedd560ebaef6",
+        "seconds": 13.97845175700013,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.9492138693985648,
+        "iou": 0.698357749682253,
+        "miss": 0.03681236304924461,
+        "fpr": 0.10710986432272766,
+        "matched_recall": [
+          0.8131617575827471,
+          0.9068942451850998
+        ],
+        "tp": 626385,
+        "fp": 246615,
+        "fn": 23940,
+        "tn": 2055834,
+        "fdp": 0.2824914089347079,
+        "predicted_flood_fraction": 0.29565418823113454,
+        "mean_scored_entropy": 0.04833820847586977,
+        "parameter_delta_l2": 9.839834213256836,
+        "parameter_relative_l2": 0.2603741723545578,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91238583,
+          "selected_pixels": 79310783,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91238583,
+          "selected_pixels": 79310783,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c26ad96e4ae4df6c75e0af8ba0a4bcc945e2bff1ea2635e6b3b048d77fee51b8"
+        ],
+        "score_file": "EMSR848_1_eata_div090.npz",
+        "score_sha256": "4a01f5fdc7472f96e41511d50f36eedd4ee5c1f1374214c5745d27dbc4bfd9a2",
+        "seconds": 27.282967525999993,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.7340373296104251,
+        "iou": 0.44051243514809657,
+        "miss": 0.49250759235766733,
+        "fpr": 0.04294644528499871,
+        "matched_recall": [
+          0.41782185830161844,
+          0.5245869373005805
+        ],
+        "tp": 330035,
+        "fp": 98882,
+        "fn": 320290,
+        "tn": 2203567,
+        "fdp": 0.2305387755673009,
+        "predicted_flood_fraction": 0.1452590005195115,
+        "mean_scored_entropy": 0.18533186875227223,
+        "parameter_delta_l2": 0.701117992401123,
+        "parameter_relative_l2": 0.0185593182343502,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 73974450,
+          "selected_pixels": 410004,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 73974450,
+          "selected_pixels": 410004,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f6a6d877a7fe2100bc48f89633f2d13d97b5e5cc145f4df8c33cda2ce914b8e8"
+        ],
+        "score_file": "EMSR848_2_eata_div050.npz",
+        "score_sha256": "c9735dba0eeb3b2d0015acb3374b46802ee9a34f11d6998479d3360818470dcb",
+        "seconds": 14.001923021000039,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.8381914050619504,
+        "iou": 0.6025132018740279,
+        "miss": 0.020140698881328568,
+        "fpr": 0.17689425476959533,
+        "matched_recall": [
+          0.40936024025773887,
+          0.7951514037852869
+        ],
+        "tp": 637227,
+        "fp": 407290,
+        "fn": 13098,
+        "tn": 1895159,
+        "fdp": 0.38993142284902976,
+        "predicted_flood_fraction": 0.35374092294229087,
+        "mean_scored_entropy": 0.04165067902545207,
+        "parameter_delta_l2": 10.75183391571045,
+        "parameter_relative_l2": 0.28461216144398327,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92780715,
+          "selected_pixels": 83458139,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92780715,
+          "selected_pixels": 83458139,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2ce3beda9e4f31baaa85c418b817f099f10072c70e833eb5c3abde5dc8ffb84e"
+        ],
+        "score_file": "EMSR848_2_eata_div090.npz",
+        "score_sha256": "a15d9181d1a178349b08bc035220ae07bb737f1901733b94a344574adf03b32d",
+        "seconds": 27.370567824999853,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR850": {
+    "support": [
+      168540,
+      2158273
+    ],
+    "truth_file": "../truth/EMSR850_truth.npy",
+    "truth_sha256": "e00fc8be9cb6264b0ccc364190cad58f70f28dcb5f49ada97c418c7ad1a00490",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.5946323017634924,
+        "iou": 0.44917090691409756,
+        "miss": 0.3322000711997152,
+        "fpr": 0.03800955671502169,
+        "matched_recall": [
+          0.495437284917527,
+          0.7243918357659903
+        ],
+        "tp": 112551,
+        "fp": 82035,
+        "fn": 55989,
+        "tn": 2076238,
+        "fdp": 0.42158737010884645,
+        "predicted_flood_fraction": 0.08362769161079983,
+        "mean_scored_entropy": 0.13143955586495742,
+        "parameter_delta_l2": 0.6660101413726807,
+        "parameter_relative_l2": 0.01762444225366416,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 5,
+          "skipped": 195,
+          "reliable_pixels": 86926393,
+          "selected_pixels": 429664,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 5,
+          "skipped": 195,
+          "reliable_pixels": 86926393,
+          "selected_pixels": 429664,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "adf1e7a4e19edb1780efc9634e2bc8570915f0b743ca1f5f4e8b9495611b01df"
+        ],
+        "score_file": "EMSR850_0_eata_div050.npz",
+        "score_sha256": "1138135cd5cd72b0ab6247ed4857f37af9b749480d804e89306e9b902d4d2c9a",
+        "seconds": 13.45457709099992,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.660931967067832,
+        "iou": 0.2739567994284071,
+        "miss": 0.06724813100747597,
+        "fpr": 0.1877867165089866,
+        "matched_recall": [
+          0.6065975960168792,
+          0.7754451132535606
+        ],
+        "tp": 157206,
+        "fp": 405295,
+        "fn": 11334,
+        "tn": 1752978,
+        "fdp": 0.720523163514376,
+        "predicted_flood_fraction": 0.24174740299284903,
+        "mean_scored_entropy": 0.04462959072418008,
+        "parameter_delta_l2": 9.666953086853027,
+        "parameter_relative_l2": 0.255813907123052,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96126986,
+          "selected_pixels": 75583636,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96126986,
+          "selected_pixels": 75583636,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e03093cbc0a3c16f5010984c56bf868e86bcfe21d62b470d35dfab7cdfee5643"
+        ],
+        "score_file": "EMSR850_0_eata_div090.npz",
+        "score_sha256": "d253a308550bc8965a772a1e5d27d89e22eaceb6776e734abbaadad379bc1532",
+        "seconds": 26.76096951699992,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.6288845833109274,
+        "iou": 0.4737647173299601,
+        "miss": 0.2777856888572446,
+        "fpr": 0.04095172390147122,
+        "matched_recall": [
+          0.5571081049009138,
+          0.7573988370713184
+        ],
+        "tp": 121722,
+        "fp": 88385,
+        "fn": 46818,
+        "tn": 2069888,
+        "fdp": 0.4206666127258968,
+        "predicted_flood_fraction": 0.09029818898209697,
+        "mean_scored_entropy": 0.14715119963561407,
+        "parameter_delta_l2": 0.7686998844146729,
+        "parameter_relative_l2": 0.020340748823172317,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 84847465,
+          "selected_pixels": 448131,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 84847465,
+          "selected_pixels": 448131,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "88cb47a77563d3653921fd899feb27631856ba3480c3b5b9fb1d3c87348e6a27"
+        ],
+        "score_file": "EMSR850_1_eata_div050.npz",
+        "score_sha256": "902a6518cfffd798fbea98482b097f7cb7c5a234391323ec3f7a2a387e8d9746",
+        "seconds": 13.464698667999983,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.6831441696208884,
+        "iou": 0.3242479410130299,
+        "miss": 0.07216684466595467,
+        "fpr": 0.14536437234770577,
+        "matched_recall": [
+          0.5924090028084332,
+          0.8061817804243934
+        ],
+        "tp": 156377,
+        "fp": 313736,
+        "fn": 12163,
+        "tn": 1844537,
+        "fdp": 0.6673629531623249,
+        "predicted_flood_fraction": 0.20204159079393144,
+        "mean_scored_entropy": 0.04215314065155665,
+        "parameter_delta_l2": 11.595877647399902,
+        "parameter_relative_l2": 0.3068412515628284,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95331496,
+          "selected_pixels": 73679867,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 95331496,
+          "selected_pixels": 73679867,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c7c5af26584f9bff35a68b939931fdbb6f7c13a950e1b13603fb3f29654898a8"
+        ],
+        "score_file": "EMSR850_1_eata_div090.npz",
+        "score_sha256": "359ec7064570d45fbf4aec59fced0cffea8125388f39018d93f6b06fc9c2c504",
+        "seconds": 26.65708654500031,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.571633872068007,
+        "iou": 0.46679551359229454,
+        "miss": 0.3006763972944108,
+        "fpr": 0.03889962020559957,
+        "matched_recall": [
+          0.48813931410941025,
+          0.7482437403583719
+        ],
+        "tp": 117864,
+        "fp": 83956,
+        "fn": 50676,
+        "tn": 2074317,
+        "fdp": 0.4159944505004459,
+        "predicted_flood_fraction": 0.08673666512951406,
+        "mean_scored_entropy": 0.14060734067388353,
+        "parameter_delta_l2": 0.8074297904968262,
+        "parameter_relative_l2": 0.021373501459297745,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 85399319,
+          "selected_pixels": 448797,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 85399319,
+          "selected_pixels": 448797,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "137e3287b2b6a70ef7cd5d0a44a27360400891a5bee71cb7e7c093ed58270eab"
+        ],
+        "score_file": "EMSR850_2_eata_div050.npz",
+        "score_sha256": "0b7d637eb752f1a2de5f4880ab3bf3a73998d42ac7c965589e68f24b0c3111c4",
+        "seconds": 13.42216332199996,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.539235714864082,
+        "iou": 0.28387669464170434,
+        "miss": 0.06075115699537202,
+        "fpr": 0.1802830318500023,
+        "matched_recall": [
+          0.37555781402577204,
+          0.6704304880994763
+        ],
+        "tp": 158301,
+        "fp": 389100,
+        "fn": 10239,
+        "tn": 1769173,
+        "fdp": 0.7108134621602811,
+        "predicted_flood_fraction": 0.23525783980061998,
+        "mean_scored_entropy": 0.043880881496543074,
+        "parameter_delta_l2": 11.313097953796387,
+        "parameter_relative_l2": 0.29946940089473434,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96154670,
+          "selected_pixels": 74682893,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96154670,
+          "selected_pixels": 74682893,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "841004af86f939e6abb74cdfbf113e5293e0577fe803af317bc07768dfc51d4b"
+        ],
+        "score_file": "EMSR850_2_eata_div090.npz",
+        "score_sha256": "dd791c05c2a027225d23d93e4e370a161e9895e03fa09a15aa46cd77c5409d40",
+        "seconds": 26.712992638000287,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR851": {
+    "support": [
+      258569,
+      1378671
+    ],
+    "truth_file": "../truth/EMSR851_truth.npy",
+    "truth_sha256": "e279f0b5c3143a9bb88538707496d9ddec866423cf4165c8d9ebeb05c1e070d2",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.6140811692153172,
+        "iou": 0.36771502724974503,
+        "miss": 0.5775363636012051,
+        "fpr": 0.02792399346907275,
+        "matched_recall": [
+          0.373513452888784,
+          0.5040627453407021
+        ],
+        "tp": 109236,
+        "fp": 38498,
+        "fn": 149333,
+        "tn": 1340173,
+        "fdp": 0.2605899792870971,
+        "predicted_flood_fraction": 0.09023356380249689,
+        "mean_scored_entropy": 0.16927538280160806,
+        "parameter_delta_l2": 0.7210390567779541,
+        "parameter_relative_l2": 0.01908065722937473,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 83067337,
+          "selected_pixels": 476224,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 83067337,
+          "selected_pixels": 476224,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "08c126201949332b0795df3ca18113d7f6d33452a510f7e0709d31a52aea6aa3"
+        ],
+        "score_file": "EMSR851_0_eata_div050.npz",
+        "score_sha256": "7df75fe804b3d8b3683046910ee7a5e0f5ede26eee4617031a4059595ff103d3",
+        "seconds": 12.984944103999624,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.5714605031211755,
+        "iou": 0.33365369520852595,
+        "miss": 0.26020907378688085,
+        "fpr": 0.22829304453346738,
+        "matched_recall": [
+          0.31703725021174234,
+          0.45177792893847407
+        ],
+        "tp": 191287,
+        "fp": 314741,
+        "fn": 67282,
+        "tn": 1063930,
+        "fdp": 0.6219833685092524,
+        "predicted_flood_fraction": 0.3090738071388434,
+        "mean_scored_entropy": 0.0679078522342795,
+        "parameter_delta_l2": 10.13524341583252,
+        "parameter_relative_l2": 0.2682061446406938,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92583990,
+          "selected_pixels": 72537201,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92583990,
+          "selected_pixels": 72537201,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3833df87e8af3fd5d61c8f1654ef2181af64a9fb4894bc2eceb1685fa281a49e"
+        ],
+        "score_file": "EMSR851_0_eata_div090.npz",
+        "score_sha256": "a0dc81ac87f7633617dce12225145ece8eb2cd1e446212474a44da7d683d322d",
+        "seconds": 26.231601327000135,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.6126681054966301,
+        "iou": 0.3686833592110994,
+        "miss": 0.5711396184384052,
+        "fpr": 0.030612089468771014,
+        "matched_recall": [
+          0.36129621106938575,
+          0.5020710139266501
+        ],
+        "tp": 110890,
+        "fp": 42204,
+        "fn": 147679,
+        "tn": 1336467,
+        "fdp": 0.27567376905691926,
+        "predicted_flood_fraction": 0.09350736605506829,
+        "mean_scored_entropy": 0.1772775351397848,
+        "parameter_delta_l2": 0.7842366099357605,
+        "parameter_relative_l2": 0.020751869779174092,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 81326975,
+          "selected_pixels": 410951,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 81326975,
+          "selected_pixels": 410951,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3518f7f2349ad96c1a308672ce9f897b4d81484375f731d822d088ee0ccaefdf"
+        ],
+        "score_file": "EMSR851_1_eata_div050.npz",
+        "score_sha256": "ddb8adb64750820d91448fa395055334b6aa8a846266327167ad15e963ff85b0",
+        "seconds": 12.90248782100025,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.5744247543614679,
+        "iou": 0.3502902743529503,
+        "miss": 0.30227521473958596,
+        "fpr": 0.18602045012914611,
+        "matched_recall": [
+          0.3136510971010283,
+          0.4480796504718552
+        ],
+        "tp": 180410,
+        "fp": 256461,
+        "fn": 78159,
+        "tn": 1122210,
+        "fdp": 0.5870405680395357,
+        "predicted_flood_fraction": 0.26683381788864186,
+        "mean_scored_entropy": 0.07389878582631607,
+        "parameter_delta_l2": 11.290617942810059,
+        "parameter_relative_l2": 0.2987637025703164,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90904941,
+          "selected_pixels": 70452194,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90904941,
+          "selected_pixels": 70452194,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "4bb39fedff9ff5b4c35eb1a84359c964b58203045aac64833a15f8745b944fdc"
+        ],
+        "score_file": "EMSR851_1_eata_div090.npz",
+        "score_sha256": "be47b4276d292cca1649ea5590bf01cc8efe87aa6b235b4fb631de067a47ea1d",
+        "seconds": 26.13522244500018,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.5893514427927168,
+        "iou": 0.3281163023396386,
+        "miss": 0.628416399491045,
+        "fpr": 0.02484566658760502,
+        "matched_recall": [
+          0.339762307159791,
+          0.4717889615537825
+        ],
+        "tp": 96080,
+        "fp": 34254,
+        "fn": 162489,
+        "tn": 1344417,
+        "fdp": 0.26281706998941184,
+        "predicted_flood_fraction": 0.07960592216168674,
+        "mean_scored_entropy": 0.16740115652511278,
+        "parameter_delta_l2": 0.7457550764083862,
+        "parameter_relative_l2": 0.01974090800400806,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 83634967,
+          "selected_pixels": 494488,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 83634967,
+          "selected_pixels": 494488,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c59dde8cebcb7ba6f7176ea0f2c553e644599e522238f5a4d7404b7dbdda577c"
+        ],
+        "score_file": "EMSR851_2_eata_div050.npz",
+        "score_sha256": "227a2982055ae22173b674a7ab16743128cb8ac004ebd84d9137fe8438226768",
+        "seconds": 12.904281187999914,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.5848602053624925,
+        "iou": 0.3499050601672722,
+        "miss": 0.3008597318317354,
+        "fpr": 0.18719041743824305,
+        "matched_recall": [
+          0.3166788049730514,
+          0.4512487962594124
+        ],
+        "tp": 180776,
+        "fp": 258074,
+        "fn": 77793,
+        "tn": 1120597,
+        "fdp": 0.5880688162242224,
+        "predicted_flood_fraction": 0.26804255942928346,
+        "mean_scored_entropy": 0.06273666755053478,
+        "parameter_delta_l2": 11.361090660095215,
+        "parameter_relative_l2": 0.30073981745625666,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 198,
+          "skipped": 2,
+          "reliable_pixels": 92980074,
+          "selected_pixels": 71321135,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 198,
+          "skipped": 2,
+          "reliable_pixels": 92980074,
+          "selected_pixels": 71321135,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d633866b433f0ea27d8e82e383acb60661b3f6fa9d1eeae192be26c88befade1"
+        ],
+        "score_file": "EMSR851_2_eata_div090.npz",
+        "score_sha256": "359340e2ed686ffb212209aac58496ad31b2c6d8c54c862d000bc53d42ff994b",
+        "seconds": 26.01040409799998,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  },
+  "EMSR853": {
+    "support": [
+      28110,
+      3043479
+    ],
+    "truth_file": "../truth/EMSR853_truth.npy",
+    "truth_sha256": "89c1059927e2e5a35d6b4d1de12fbb28d6cfa0f27b69052c9e246053ed8b707f",
+    "methods": {
+      "0:eata_div050": {
+        "ap": 0.1909939867855207,
+        "iou": 0.15448461845785058,
+        "miss": 0.44976876556385625,
+        "fpr": 0.023660422825325884,
+        "matched_recall": [
+          0.5254713625044468,
+          0.6463536108146567
+        ],
+        "tp": 15467,
+        "fp": 72010,
+        "fn": 12643,
+        "tn": 2971469,
+        "fdp": 0.8231878093670336,
+        "predicted_flood_fraction": 0.028479396169214046,
+        "mean_scored_entropy": 0.0983342092542239,
+        "parameter_delta_l2": 0.7856922149658203,
+        "parameter_relative_l2": 0.020791555881233912,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 94474554,
+          "selected_pixels": 484476,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 94474554,
+          "selected_pixels": 484476,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ffbd1c171a571a171ea6e8aa46e3175aef8c8f1bfd30e8bc5bb5424d297496f2"
+        ],
+        "score_file": "EMSR853_0_eata_div050.npz",
+        "score_sha256": "76f8ec72d369b9697752fde42d469a516ba392b1b1662c715fad49f58fb906b3",
+        "seconds": 14.152885647999938,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "0:eata_div090": {
+        "ap": 0.11270585071372982,
+        "iou": 0.029128943311839163,
+        "miss": 0.04542867307008182,
+        "fpr": 0.2934372144509622,
+        "matched_recall": [
+          0.35525345185830376,
+          0.6086006518132331
+        ],
+        "tp": 26833,
+        "fp": 893070,
+        "fn": 1277,
+        "tn": 2150409,
+        "fdp": 0.9708306201849543,
+        "predicted_flood_fraction": 0.29948765931900395,
+        "mean_scored_entropy": 0.060765321197230236,
+        "parameter_delta_l2": 10.641827583312988,
+        "parameter_relative_l2": 0.2816117414203141,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 199,
+          "skipped": 1,
+          "reliable_pixels": 95605769,
+          "selected_pixels": 70308505,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 199,
+          "skipped": 1,
+          "reliable_pixels": 95605769,
+          "selected_pixels": 70308505,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "df1a8a9303a69e3fc4984ee3b7a1c23f3df26a65c88b7c153fd4d714dc2e1e6d"
+        ],
+        "score_file": "EMSR853_0_eata_div090.npz",
+        "score_sha256": "e4062bcd617773f591a90a768d461c5cc2f06f92748233e3c33e83422a18165f",
+        "seconds": 27.321937453999908,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 0
+      },
+      "1:eata_div050": {
+        "ap": 0.17708265801784043,
+        "iou": 0.14946076313260023,
+        "miss": 0.39704731412308786,
+        "fpr": 0.028024178908413695,
+        "matched_recall": [
+          0.5558164354322305,
+          0.6685876912130915
+        ],
+        "tp": 16949,
+        "fp": 85291,
+        "fn": 11161,
+        "tn": 2958188,
+        "fdp": 0.8342233959311424,
+        "predicted_flood_fraction": 0.03328570326303421,
+        "mean_scored_entropy": 0.12122691013471601,
+        "parameter_delta_l2": 0.7696658372879028,
+        "parameter_relative_l2": 0.02036630912982483,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 90417083,
+          "selected_pixels": 472329,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 90417083,
+          "selected_pixels": 472329,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e649e4c1358927b7b8029bafc1e5b84f19ec0062971b4f13e02cfb9e91ede9a6"
+        ],
+        "score_file": "EMSR853_1_eata_div050.npz",
+        "score_sha256": "351dfd544048228cd6a2a3c2c08fded62cc5c90418c6f493a951d3cece737a2e",
+        "seconds": 14.162381210999683,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "1:eata_div090": {
+        "ap": 0.1392989281359763,
+        "iou": 0.030902580034701834,
+        "miss": 0.007790821771611526,
+        "fpr": 0.287314615937879,
+        "matched_recall": [
+          0.43960595138898817,
+          0.7046800824897494
+        ],
+        "tp": 27891,
+        "fp": 874436,
+        "fn": 219,
+        "tn": 2169043,
+        "fdp": 0.9690899197297653,
+        "predicted_flood_fraction": 0.29376553959530394,
+        "mean_scored_entropy": 0.056362508925477055,
+        "parameter_delta_l2": 12.808732986450195,
+        "parameter_relative_l2": 0.33893490255804193,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94299596,
+          "selected_pixels": 69702620,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94299596,
+          "selected_pixels": 69702620,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "38466619b3663778ef425ec10d27dbe26808543e176335abd4d75f3339a41037"
+        ],
+        "score_file": "EMSR853_1_eata_div090.npz",
+        "score_sha256": "01df6a32c3adc4cbca62e39fa4f0b0ba1c0116693ad69929a805636523d1f3f4",
+        "seconds": 27.37982517599994,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 1
+      },
+      "2:eata_div050": {
+        "ap": 0.1850091037381645,
+        "iou": 0.1587559947682023,
+        "miss": 0.41707577374599786,
+        "fpr": 0.02467735114978615,
+        "matched_recall": [
+          0.5452152258982569,
+          0.7010316613304873
+        ],
+        "tp": 16386,
+        "fp": 75105,
+        "fn": 11724,
+        "tn": 2968374,
+        "fdp": 0.8209004164344034,
+        "predicted_flood_fraction": 0.029786211631829648,
+        "mean_scored_entropy": 0.12781346227278645,
+        "parameter_delta_l2": 0.8234244585037231,
+        "parameter_relative_l2": 0.021796896860371617,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 92914816,
+          "selected_pixels": 456852,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 6,
+          "skipped": 194,
+          "reliable_pixels": 92914816,
+          "selected_pixels": 456852,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b4e2153e8aa4f79cddb7476c2e95955f08502c6ad52a04411ebe17ef1a3591e6"
+        ],
+        "score_file": "EMSR853_2_eata_div050.npz",
+        "score_sha256": "25a1b84a3a2240d4cb86e3638b36b0207602f26ec54dcc5d9d1b82c4f1bbab19",
+        "seconds": 14.12380813200025,
+        "variant": "eata_div050",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.5,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      },
+      "2:eata_div090": {
+        "ap": 0.15826014298083566,
+        "iou": 0.039252854483584496,
+        "miss": 0.057808609035930276,
+        "fpr": 0.21246014840253538,
+        "matched_recall": [
+          0.4700745398546893,
+          0.7310565635005336
+        ],
+        "tp": 26485,
+        "fp": 646618,
+        "fn": 1625,
+        "tn": 2396861,
+        "fdp": 0.9606523815820164,
+        "predicted_flood_fraction": 0.21913836779595186,
+        "mean_scored_entropy": 0.06391740870929355,
+        "parameter_delta_l2": 11.72494888305664,
+        "parameter_relative_l2": 0.310371520857562,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96878993,
+          "selected_pixels": 66647710,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 96878993,
+          "selected_pixels": 66647710,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f320adc386a9e8d7eefd3b048a6a54ee542d8b8d9d2c29e71d98b1acb7422914"
+        ],
+        "score_file": "EMSR853_2_eata_div090.npz",
+        "score_sha256": "a02a6221c6e5569eee03fee87d4c1192c11ac9f9a26846ee8919dc5a9dd81c6b",
+        "seconds": 27.368287795000015,
+        "variant": "eata_div090",
+        "adapter_config": {
+          "lr": 0.001,
+          "teacher_lr": 0.0001,
+          "entropy_margin": 0.2772588722239781,
+          "diversity_margin": 0.9,
+          "fisher_weight": 2000.0,
+          "rho": 0.05,
+          "recovery_entropy": 0.2,
+          "ema_decay": 0.99,
+          "restore_probability": 0.01,
+          "anchor_confidence": 0.9,
+          "views": 32
+        },
+        "adaptation_seed": 2
+      }
+    }
+  }
+}

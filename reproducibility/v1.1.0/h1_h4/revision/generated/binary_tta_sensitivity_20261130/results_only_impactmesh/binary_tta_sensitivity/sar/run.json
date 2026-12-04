@@ -1,0 +1,32 @@
+{
+  "cohort": "impactmesh",
+  "family": "sar",
+  "variants": [
+    {
+      "family": "sar",
+      "id": "sar_rec005",
+      "method": "sar_v2",
+      "overrides": {
+        "recovery_entropy": 0.05
+      }
+    },
+    {
+      "family": "sar",
+      "id": "sar_rec002",
+      "method": "sar_v2",
+      "overrides": {
+        "recovery_entropy": 0.02
+      }
+    }
+  ],
+  "status": "completed",
+  "spec_sha256": "be4ac9addfdd63abc5320a10c3c91ab7cc5033aa4e67e6f229835144aa43be80",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "threshold": 0.43,
+  "expected_rows": 78,
+  "results_sha256": "d4e344fb281c88559490429926084486afa2d2e5e97554150f5e6dd976b8e69a"
+}

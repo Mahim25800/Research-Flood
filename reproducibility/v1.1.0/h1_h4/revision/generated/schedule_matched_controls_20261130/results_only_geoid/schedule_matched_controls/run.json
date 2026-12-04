@@ -1,0 +1,30 @@
+{
+  "cohort": "geoid",
+  "spec_sha256": "d6f55f0f74e0a44fe466a4fdd14d83fc92506ea82b498b33ba41a180ead2259a",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "arms": [
+    "source",
+    "adabn",
+    "ordinary",
+    "darkness",
+    "joint"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "status": "completed",
+  "analysis_status": "post-hoc schedule-matched controls; native AdaBN initialization for self-training; same adaptation crops and post-adaptation BN as H1; all arms reported",
+  "parent_protocol_sha256": "b112a79a68e06d44d5f4c870daabe98139a4cbbfc1ac3c119b5bfe64514baf28",
+  "expected_rows": 135,
+  "arm_manifests": {
+    "source": "3910bb1e3800335fed489662dddb2a48a5896b96aad30b132a870ff34f54943b",
+    "adabn": "94954b3d25c2b9cd4aba9532078cd45e6c40d9673cf998b12b8091e5e650894f",
+    "ordinary": "51b84e6a3ad2da3efe9cac821886a1cb84469321f17c0cd2fec7fd8ada0c0b20",
+    "darkness": "956ba463ed7cdfc058791e5a76723d6bfbd3e3fea484bbf145b5340b48a66736",
+    "joint": "dc66ef70cbd2394989cfae5aa4b5a9abab0a41acb698915f2c0476664fb3f079"
+  }
+}

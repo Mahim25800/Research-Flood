@@ -1,0 +1,4538 @@
+{
+  "EMSR857": {
+    "support": [
+      1581163,
+      5570035
+    ],
+    "truth_sha256": "72ae0c3a0fd8388c262461f5180282947433869c633f22104bbd4431f8ddfd0a",
+    "methods": {
+      "0:tent_v2": {
+        "ap": 0.895305065669925,
+        "iou": 0.7109604263575504,
+        "miss": 0.23848205403237996,
+        "fpr": 0.02018640816440112,
+        "matched_recall": [
+          0.760530065527716,
+          0.8544830608861957
+        ],
+        "tp": 1204084,
+        "fp": 112439,
+        "fn": 377079,
+        "tn": 5457596,
+        "fdp": 0.08540602784759552,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cfee08b9703a0957d1cf21c57486740479a7238da1eefd8d454f2e301f34cedc"
+        ],
+        "score_file": "EMSR857_0_tent_v2.npz",
+        "score_sha256": "4775720d40771a4ced5372915b465f2e1aa9ef4e7e67443faef3db97a44f4241",
+        "seconds": 28.494518340000013
+      },
+      "0:eata_v2": {
+        "ap": 0.9008987773771173,
+        "iou": 0.6542413361934378,
+        "miss": 0.12406943496654045,
+        "fpr": 0.09618898265450755,
+        "matched_recall": [
+          0.6820966592312114,
+          0.784606647132522
+        ],
+        "tp": 1384989,
+        "fp": 535776,
+        "fn": 196174,
+        "tn": 5034259,
+        "fdp": 0.2789388602978501,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 90168432,
+          "selected_pixels": 437669,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 90168432,
+          "selected_pixels": 437669,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "418c89ac0715c904c8ab4b48efe52d0e0ab2ed48dcc43c5b6299ba5ff9f0f944"
+        ],
+        "score_file": "EMSR857_0_eata_v2.npz",
+        "score_sha256": "5850faec36ad3544118a150ec6d35b67a3f972149c1f5582fbf53551753f3cf4",
+        "seconds": 18.94513398500004
+      },
+      "0:sar_v2": {
+        "ap": 0.893382882207832,
+        "iou": 0.6473148138011655,
+        "miss": 0.13988753847642527,
+        "fpr": 0.093318982735297,
+        "matched_recall": [
+          0.6652015004145683,
+          0.7737488165356766
+        ],
+        "tp": 1359978,
+        "fp": 519790,
+        "fn": 221185,
+        "tn": 5050245,
+        "fdp": 0.27651816607155777,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89297265,
+          "selected_pixels": 88316882,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89297265,
+          "selected_pixels": 88316882,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cba3684e30e143be69242ac25f82264e582771ef70e668c7a3c6710e830b1139"
+        ],
+        "score_file": "EMSR857_0_sar_v2.npz",
+        "score_sha256": "059e9579faf0e198c66b02665da7411eae09e2ca51b8cbc55f6366e95b585ebc",
+        "seconds": 51.530013161000056
+      },
+      "0:cotta_v2": {
+        "ap": 0.9186748301526021,
+        "iou": 0.6789604006126102,
+        "miss": 0.09353874331741889,
+        "fpr": 0.09511681703974931,
+        "matched_recall": [
+          0.720443749316168,
+          0.8161435601516099
+        ],
+        "tp": 1433263,
+        "fp": 529804,
+        "fn": 147900,
+        "tn": 5040231,
+        "fdp": 0.2698858469935056,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 5,
+          "plain_calls": 243
+        },
+        "bn_sha256": [
+          "d616adb4db2779bf6111fcc8950d80a36ebf916106cc0baee728afc34d1b44e1",
+          "cba3684e30e143be69242ac25f82264e582771ef70e668c7a3c6710e830b1139"
+        ],
+        "score_file": "EMSR857_0_cotta_v2.npz",
+        "score_sha256": "98bd7441b81dfbd10f0d5064a7eb266622c436309955fd98296e783a5e58704e",
+        "seconds": 65.98276651999993
+      },
+      "1:tent_v2": {
+        "ap": 0.9246072804173916,
+        "iou": 0.7225566906399707,
+        "miss": 0.08960113536681544,
+        "fpr": 0.07379720235151126,
+        "matched_recall": [
+          0.7634417369361899,
+          0.874985295633657
+        ],
+        "tp": 1439489,
+        "fp": 411053,
+        "fn": 141674,
+        "tn": 5158982,
+        "fdp": 0.2221257339741546,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9872093454e79449d87d17612247ff4f3f0704846e891c3cb0235a30544ec94f"
+        ],
+        "score_file": "EMSR857_1_tent_v2.npz",
+        "score_sha256": "2bfe58100e96afd3b6ad5b47225d8e01de35c4f27abf5c2ca948952660aff1dd",
+        "seconds": 28.199823341999945
+      },
+      "1:eata_v2": {
+        "ap": 0.9456776377875473,
+        "iou": 0.6716450520260911,
+        "miss": 0.03762293957043012,
+        "fpr": 0.12287732482830001,
+        "matched_recall": [
+          0.8123520471956401,
+          0.9002783868582809
+        ],
+        "tp": 1521675,
+        "fp": 684431,
+        "fn": 59488,
+        "tn": 4885604,
+        "fdp": 0.3102439320685407,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 88721852,
+          "selected_pixels": 424314,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 88721852,
+          "selected_pixels": 424314,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9a9ff36eea74d1ebb836391bb82a7100af849cc6f7ae5ef32dbc5908faa2db56"
+        ],
+        "score_file": "EMSR857_1_eata_v2.npz",
+        "score_sha256": "6500527f4ad8ce413d1a3d81f0c75da8927c7b16a0ad4ea748fdb2c210ff372f",
+        "seconds": 18.389268084000037
+      },
+      "1:sar_v2": {
+        "ap": 0.9456143607421534,
+        "iou": 0.6757170653165898,
+        "miss": 0.038644339641137566,
+        "fpr": 0.11999709158021449,
+        "matched_recall": [
+          0.8110163215304178,
+          0.8998673761022741
+        ],
+        "tp": 1520060,
+        "fp": 668388,
+        "fn": 61103,
+        "tn": 4901647,
+        "fdp": 0.3054164412405504,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 87964628,
+          "selected_pixels": 87160295,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 87964628,
+          "selected_pixels": 87160295,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9b9fba757ecf02b27a72d6a6d5ad78a2a87797e83997977902061874c7c80198"
+        ],
+        "score_file": "EMSR857_1_sar_v2.npz",
+        "score_sha256": "235fe42f9db52d4b72962511aa3378ab1555a2b2c018e9532695a6e5eaf5192e",
+        "seconds": 52.085836503999985
+      },
+      "1:cotta_v2": {
+        "ap": 0.9471867546739321,
+        "iou": 0.6684062588455234,
+        "miss": 0.03672549888910884,
+        "fpr": 0.1252293746807695,
+        "matched_recall": [
+          0.8209834786166891,
+          0.904250225941285
+        ],
+        "tp": 1523094,
+        "fp": 697532,
+        "fn": 58069,
+        "tn": 4872503,
+        "fdp": 0.31411502882520514,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 6,
+          "plain_calls": 242
+        },
+        "bn_sha256": [
+          "39258f408500c9e1a6566b5ecb9e9eed0259a8229f80579c6207d4e327017f4c",
+          "9b9fba757ecf02b27a72d6a6d5ad78a2a87797e83997977902061874c7c80198"
+        ],
+        "score_file": "EMSR857_1_cotta_v2.npz",
+        "score_sha256": "c5146353407e88fece4f57443cfb4e916061b247a4bef57eed5187fe836d02ef",
+        "seconds": 65.763320023
+      },
+      "2:tent_v2": {
+        "ap": 0.9004183107478947,
+        "iou": 0.7509204830307605,
+        "miss": 0.13682776538535243,
+        "fpr": 0.0424343832668915,
+        "matched_recall": [
+          0.726705949987446,
+          0.8804569800836473
+        ],
+        "tp": 1364816,
+        "fp": 236361,
+        "fn": 216347,
+        "tn": 5333674,
+        "fdp": 0.1476170342192025,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "1edcb07366a6b420fd7c34002a4bd6acb188b44d29114922644bd976bbc7d7a4"
+        ],
+        "score_file": "EMSR857_2_tent_v2.npz",
+        "score_sha256": "d9f612f0f0cf264be201376a52ac774f0c79056b2ddee0dbf77c1567a0a75cad",
+        "seconds": 28.58686436200003
+      },
+      "2:eata_v2": {
+        "ap": 0.9030286736721678,
+        "iou": 0.6916913035149399,
+        "miss": 0.06143579124985849,
+        "fpr": 0.10131641901711569,
+        "matched_recall": [
+          0.6881156465209469,
+          0.8502646469718809
+        ],
+        "tp": 1484023,
+        "fp": 564336,
+        "fn": 97140,
+        "tn": 5005699,
+        "fdp": 0.2755063931664323,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 86699854,
+          "selected_pixels": 397604,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 86699854,
+          "selected_pixels": 397604,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3d13755787ea35b320d2412bc29e4ed4dd4cf57e862eb9c865203f09532ccb5f"
+        ],
+        "score_file": "EMSR857_2_eata_v2.npz",
+        "score_sha256": "97c89db2c9782b6bee1d771021947d79d83c752f685160bd92d7186da9a881a2",
+        "seconds": 18.471092381999938
+      },
+      "2:sar_v2": {
+        "ap": 0.8992822919582718,
+        "iou": 0.692168205251169,
+        "miss": 0.0652551318238537,
+        "fpr": 0.09948465314849907,
+        "matched_recall": [
+          0.6744276206817387,
+          0.8420928139603571
+        ],
+        "tp": 1477984,
+        "fp": 554133,
+        "fn": 103179,
+        "tn": 5015902,
+        "fdp": 0.27268754702608167,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 85480533,
+          "selected_pixels": 84399803,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 85480533,
+          "selected_pixels": 84399803,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9b9b920659cbaefaef69c0559c5ba5ce406eb8a7d3139616d673fb7a42e23a67"
+        ],
+        "score_file": "EMSR857_2_sar_v2.npz",
+        "score_sha256": "7173e8e6d7efd905aac0b089f6736116bcb37e546f7bcaf7b11c9b01c4159eb0",
+        "seconds": 51.4510341460001
+      },
+      "2:cotta_v2": {
+        "ap": 0.9053954292153292,
+        "iou": 0.6944936649095423,
+        "miss": 0.05111111251654637,
+        "fpr": 0.10398229095508377,
+        "matched_recall": [
+          0.6852316933801259,
+          0.8569198748010167
+        ],
+        "tp": 1500348,
+        "fp": 579185,
+        "fn": 80815,
+        "tn": 4990850,
+        "fdp": 0.2785168593140864,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 4,
+          "plain_calls": 196
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 10,
+          "plain_calls": 238
+        },
+        "bn_sha256": [
+          "b9a3669d30127ac0d32d8f42acdbdae6876b433a7a9be8b6da4c3d67f045448f",
+          "9b9b920659cbaefaef69c0559c5ba5ce406eb8a7d3139616d673fb7a42e23a67"
+        ],
+        "score_file": "EMSR857_2_cotta_v2.npz",
+        "score_sha256": "981b2d008add86599ebc4d9f45f8b2da24be3b4ae2b6c5f87e7ea613c9c8caf6",
+        "seconds": 71.06718938699998
+      }
+    }
+  },
+  "EMSR858": {
+    "support": [
+      31218,
+      1870943
+    ],
+    "truth_sha256": "2ca8f28ef1586118b935950824a19473e07ad05bb7b28866f4904fdaa87f9c06",
+    "methods": {
+      "0:tent_v2": {
+        "ap": 0.043619904394535156,
+        "iou": 0.00040575697543976895,
+        "miss": 0.9994554423729899,
+        "fpr": 0.00570781686026779,
+        "matched_recall": [
+          0.02203856749311295,
+          0.19770645140624
+        ],
+        "tp": 17,
+        "fp": 10679,
+        "fn": 31201,
+        "tn": 1860264,
+        "fdp": 0.9984106207928197,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "dc6ec0b843a71f02987080a52a3a6a76ba4522151030af06306f5a6613912fcb"
+        ],
+        "score_file": "EMSR858_0_tent_v2.npz",
+        "score_sha256": "de0908e4e0628fe1a87456e93bb2ee6e9cfb1eba7a1add474a26a4f342590949",
+        "seconds": 24.804715697000006
+      },
+      "0:eata_v2": {
+        "ap": 0.09161920203697671,
+        "iou": 0.08644783418392733,
+        "miss": 0.8052085335383433,
+        "fpr": 0.020911914473075877,
+        "matched_recall": [
+          0.1855980524056634,
+          0.4209750784803639
+        ],
+        "tp": 6081,
+        "fp": 39125,
+        "fn": 25137,
+        "tn": 1831818,
+        "fdp": 0.8654824580807857,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 95841800,
+          "selected_pixels": 481434,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 95841800,
+          "selected_pixels": 481434,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f5e1515af5fa81a8cce871d9fd54e4770ce916fde79867026ae7a5e120687413"
+        ],
+        "score_file": "EMSR858_0_eata_v2.npz",
+        "score_sha256": "1d7f48020c21714d75460eac7ac4856bcfab362b2bc6db260cd0f1f85c93b936",
+        "seconds": 14.34310910399995
+      },
+      "0:sar_v2": {
+        "ap": 0.09228320471499078,
+        "iou": 0.09202628934575378,
+        "miss": 0.7829137036325197,
+        "fpr": 0.0226751964116491,
+        "matched_recall": [
+          0.19027484143763213,
+          0.4205266192581203
+        ],
+        "tp": 6777,
+        "fp": 42424,
+        "fn": 24441,
+        "tn": 1828519,
+        "fdp": 0.8622588971768866,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94957245,
+          "selected_pixels": 93723030,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94957245,
+          "selected_pixels": 93723030,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "22e4a973cd2621fdcb8de144443830829f8f63a4bfe3f89826a4389260dd7de0"
+        ],
+        "score_file": "EMSR858_0_sar_v2.npz",
+        "score_sha256": "2ae0998acabe36b7dc46a2b470fbd0c314d127eb3b5e12af9210b6f76ec811a6",
+        "seconds": 46.965533804000074
+      },
+      "0:cotta_v2": {
+        "ap": 0.08647225511288888,
+        "iou": 0.08666100254885302,
+        "miss": 0.7876225254660773,
+        "fpr": 0.024205440785742806,
+        "matched_recall": [
+          0.17413030943686336,
+          0.4037734640271638
+        ],
+        "tp": 6630,
+        "fp": 45287,
+        "fn": 24588,
+        "tn": 1825656,
+        "fdp": 0.8722961650326483,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 5,
+          "plain_calls": 195
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 5,
+          "plain_calls": 235
+        },
+        "bn_sha256": [
+          "7e174f0e2c4a8e0b71015cfb882930804fb66482d47bfba176bbb6714c128625",
+          "22e4a973cd2621fdcb8de144443830829f8f63a4bfe3f89826a4389260dd7de0"
+        ],
+        "score_file": "EMSR858_0_cotta_v2.npz",
+        "score_sha256": "54ea059e19c050e0b9e1889523d5dde073fadf7af9d5232472d1fe0b2eb3f57c",
+        "seconds": 63.24240022999993
+      },
+      "1:tent_v2": {
+        "ap": 0.03697060421973546,
+        "iou": 0.0017416545718432512,
+        "miss": 0.9971170478570056,
+        "fpr": 0.010934058386599698,
+        "matched_recall": [
+          0.017842270484976615,
+          0.11137805112435134
+        ],
+        "tp": 90,
+        "fp": 20457,
+        "fn": 31128,
+        "tn": 1850486,
+        "fdp": 0.9956197985107315,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3db9f2236f3ed87c78bfeacd230d5f73ea7b1de205012f762a744e8017b2b3b5"
+        ],
+        "score_file": "EMSR858_1_tent_v2.npz",
+        "score_sha256": "6e443adf580647d7827d626078f1482e0bb9568f578b067c787dd89bf6d5f953",
+        "seconds": 24.84290317199998
+      },
+      "1:eata_v2": {
+        "ap": 0.0791958276803494,
+        "iou": 0.07977030227405842,
+        "miss": 0.7993144980459991,
+        "fpr": 0.02529205860360257,
+        "matched_recall": [
+          0.15250816836440514,
+          0.38375296303414697
+        ],
+        "tp": 6265,
+        "fp": 47320,
+        "fn": 24953,
+        "tn": 1823623,
+        "fdp": 0.8830829523187459,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 88414612,
+          "selected_pixels": 469658,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 88414612,
+          "selected_pixels": 469658,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "8be786878ea3219807d4af9871f9ce1b54b054427867fcf9fcef65bb3364caa8"
+        ],
+        "score_file": "EMSR858_1_eata_v2.npz",
+        "score_sha256": "a818f55994735b1e13eeccf0188dca40c53032391ed0ea53fa6b9670a989a66e",
+        "seconds": 13.919029848000037
+      },
+      "1:sar_v2": {
+        "ap": 0.07931610964005474,
+        "iou": 0.08282808285282982,
+        "miss": 0.7855724261643924,
+        "fpr": 0.02651069540867894,
+        "matched_recall": [
+          0.1541418412454353,
+          0.38503427509770005
+        ],
+        "tp": 6694,
+        "fp": 49600,
+        "fn": 24524,
+        "tn": 1821343,
+        "fdp": 0.8810885707180162,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 87489156,
+          "selected_pixels": 85651268,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 87489156,
+          "selected_pixels": 85651268,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0802f7c2d3b1834b37f6d9ed0f277b7a4649f4dbf89a93b046550c7161f58ab9"
+        ],
+        "score_file": "EMSR858_1_sar_v2.npz",
+        "score_sha256": "a6f6445fde2b6dafdda511e3a82051f1659e3af7fb2cd9abc4b55096ffb3ddc7",
+        "seconds": 47.086378620000005
+      },
+      "1:cotta_v2": {
+        "ap": 0.07765739639884048,
+        "iou": 0.07974241620508013,
+        "miss": 0.7929399705298226,
+        "fpr": 0.026640576436588393,
+        "matched_recall": [
+          0.14751105131654815,
+          0.37590492664488434
+        ],
+        "tp": 6464,
+        "fp": 49843,
+        "fn": 24754,
+        "tn": 1821100,
+        "fdp": 0.8852007743264603,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 32,
+          "plain_calls": 168
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 32,
+          "plain_calls": 208
+        },
+        "bn_sha256": [
+          "fd86fe293015abf746c1adba57b104212354f9dd1e808fd08be130efaa101157",
+          "0802f7c2d3b1834b37f6d9ed0f277b7a4649f4dbf89a93b046550c7161f58ab9"
+        ],
+        "score_file": "EMSR858_1_cotta_v2.npz",
+        "score_sha256": "d8486550664e7e7417ab305049b8e73bdedeea52f2172e3dac67db75e61d3993",
+        "seconds": 100.27186734100019
+      },
+      "2:tent_v2": {
+        "ap": 0.03958575099499629,
+        "iou": 0.001573130923821135,
+        "miss": 0.9974373758728938,
+        "fpr": 0.010495242238806848,
+        "matched_recall": [
+          0.013229547056185533,
+          0.11420174258440652
+        ],
+        "tp": 80,
+        "fp": 19636,
+        "fn": 31138,
+        "tn": 1851307,
+        "fdp": 0.9959423818218706,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "19ec9101140293ad79be4c80fe21977a6626b2061a1e672e02ccd0ee7f19ee4c"
+        ],
+        "score_file": "EMSR858_2_tent_v2.npz",
+        "score_sha256": "2b4936df20763f6c5451d8d5ad1c6f83c75acf05de9a693a0920e4f70c3db151",
+        "seconds": 24.83958362899989
+      },
+      "2:eata_v2": {
+        "ap": 0.09013860157657744,
+        "iou": 0.08331967884646894,
+        "miss": 0.7719584854891409,
+        "fpr": 0.028982176367746103,
+        "matched_recall": [
+          0.14808764174514702,
+          0.3865077839707861
+        ],
+        "tp": 7119,
+        "fp": 54224,
+        "fn": 24099,
+        "tn": 1816719,
+        "fdp": 0.8839476386873808,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 83040340,
+          "selected_pixels": 458051,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 83040340,
+          "selected_pixels": 458051,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "7eee71854816fdf71d2e88d5ee60fa935be886014c1ebe3f03ee415561a91b1b"
+        ],
+        "score_file": "EMSR858_2_eata_v2.npz",
+        "score_sha256": "99681f40ed1109d950507c498c4f6c4d58f0c51e35b2511a21329200c82d740a",
+        "seconds": 13.85289712000008
+      },
+      "2:sar_v2": {
+        "ap": 0.09168522668086942,
+        "iou": 0.0871110606404724,
+        "miss": 0.7542763790121084,
+        "fpr": 0.03038147073427678,
+        "matched_recall": [
+          0.1543340380549683,
+          0.3918252290345314
+        ],
+        "tp": 7671,
+        "fp": 56842,
+        "fn": 23547,
+        "tn": 1814101,
+        "fdp": 0.8810937330460528,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 81906730,
+          "selected_pixels": 80199705,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 81906730,
+          "selected_pixels": 80199705,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f7203dba0632aa4690d55a5579d5b34a26acb88dad7090a7c6dcc5c4e9aa6f54"
+        ],
+        "score_file": "EMSR858_2_sar_v2.npz",
+        "score_sha256": "6d469c84a28455950399c517b23e07ebf47055d7be9b5542fff41d62ddfb83a8",
+        "seconds": 46.983681768999986
+      },
+      "2:cotta_v2": {
+        "ap": 0.08722572969140893,
+        "iou": 0.08010350776308223,
+        "miss": 0.7768915369338202,
+        "fpr": 0.02978818702654223,
+        "matched_recall": [
+          0.13767698122877828,
+          0.3737907617400218
+        ],
+        "tp": 6965,
+        "fp": 55732,
+        "fn": 24253,
+        "tn": 1815211,
+        "fdp": 0.8889101551908385,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 39,
+          "plain_calls": 161
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 39,
+          "plain_calls": 201
+        },
+        "bn_sha256": [
+          "7c937f68288bb9e5feebaddc7e58c24aec8d589d5a59bf8206dda34b620812f8",
+          "f7203dba0632aa4690d55a5579d5b34a26acb88dad7090a7c6dcc5c4e9aa6f54"
+        ],
+        "score_file": "EMSR858_2_cotta_v2.npz",
+        "score_sha256": "a55332c0728a2d097ea8e1e2bb5c61c27a61380b9f5303075f2e4291be3022e2",
+        "seconds": 109.66117518800002
+      }
+    }
+  },
+  "EMSR861": {
+    "support": [
+      215943,
+      8942167
+    ],
+    "truth_sha256": "3bffa8554a3c61fb725062665e87cd029c97bca616c10479e50e665c7dcec9ec",
+    "methods": {
+      "0:tent_v2": {
+        "ap": 0.21689443234118108,
+        "iou": 0.014852699544097568,
+        "miss": 0.9851395970232886,
+        "fpr": 1.2524928241666702e-05,
+        "matched_recall": [
+          0.24706519776052013,
+          0.28874749355153906
+        ],
+        "tp": 3209,
+        "fp": 112,
+        "fn": 212734,
+        "tn": 8942055,
+        "fdp": 0.03372478169226137,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "bfca30c1b2a4da2c6f90cc8d961b1e4661da6fd64bbdf8e329c55d12c2ab80e3"
+        ],
+        "score_file": "EMSR861_0_tent_v2.npz",
+        "score_sha256": "bcf102539457331992372894a056b15775428bf0ba28462f5b539ad1d8a6871a",
+        "seconds": 30.5658848019998
+      },
+      "0:eata_v2": {
+        "ap": 0.8551572586785424,
+        "iou": 0.4270792597800737,
+        "miss": 0.023927610526851995,
+        "fpr": 0.031042363668672256,
+        "matched_recall": [
+          0.9609619205068004,
+          0.9847876522971339
+        ],
+        "tp": 210776,
+        "fp": 277586,
+        "fn": 5167,
+        "tn": 8664581,
+        "fdp": 0.5684021279296915,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 93226471,
+          "selected_pixels": 498524,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 93226471,
+          "selected_pixels": 498524,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "333f7e118c39bc7a082779c5a1a6451cbb0c828d2f1a185b11ec9f9585dd373b"
+        ],
+        "score_file": "EMSR861_0_eata_v2.npz",
+        "score_sha256": "48007b77dbce6e8c9b5d4e753f69a35c845c544cdd819832cce0b847e911fae3",
+        "seconds": 19.494516569000098
+      },
+      "0:sar_v2": {
+        "ap": 0.8499793108926337,
+        "iou": 0.3945837339908482,
+        "miss": 0.023260767887822248,
+        "fpr": 0.03562838851030181,
+        "matched_recall": [
+          0.9556086559879228,
+          0.9834956446840138
+        ],
+        "tp": 210920,
+        "fp": 318595,
+        "fn": 5023,
+        "tn": 8623572,
+        "fdp": 0.6016732292758468,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91036537,
+          "selected_pixels": 90070320,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 91036537,
+          "selected_pixels": 90070320,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0dee8bbe7c4e8605be6d3ea75934466226483f1005fbe2d85c4e264139ed6609"
+        ],
+        "score_file": "EMSR861_0_sar_v2.npz",
+        "score_sha256": "ec7ab1dcc5dbdb8aedbfcf676c306e04232a5d114e6e24e414dc7c0171b2788a",
+        "seconds": 53.43372233399987
+      },
+      "0:cotta_v2": {
+        "ap": 0.8517931548305021,
+        "iou": 0.3979630853963357,
+        "miss": 0.021598292141907817,
+        "fpr": 0.03522166383159697,
+        "matched_recall": [
+          0.9608183641053426,
+          0.9841763798780234
+        ],
+        "tp": 211279,
+        "fp": 314958,
+        "fn": 4664,
+        "tn": 8627209,
+        "fdp": 0.5985097969165984,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 5,
+          "plain_calls": 243
+        },
+        "bn_sha256": [
+          "9ffb1b4ae4a797c0b686c5b0471bc342d959fc5395ea5689889dde331b386e4a",
+          "0dee8bbe7c4e8605be6d3ea75934466226483f1005fbe2d85c4e264139ed6609"
+        ],
+        "score_file": "EMSR861_0_cotta_v2.npz",
+        "score_sha256": "4cda86707afdf2fe894cd491cc93dfe9cac07e6f4a7bba3dc9b2341e17d92c5d",
+        "seconds": 66.57531650700003
+      },
+      "1:tent_v2": {
+        "ap": 0.8010730415355305,
+        "iou": 0.6332241211369876,
+        "miss": 0.1390042742760821,
+        "fpr": 0.008686373224745188,
+        "matched_recall": [
+          0.942197709580769,
+          0.9641572081521512
+        ],
+        "tp": 185926,
+        "fp": 77675,
+        "fn": 30017,
+        "tn": 8864492,
+        "fdp": 0.29466883661291116,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f6bcb1e2d04682e749b3aad03fc0651b348e07ef52bc5e5c3f5fad746943ab85"
+        ],
+        "score_file": "EMSR861_1_tent_v2.npz",
+        "score_sha256": "5feef094ad61569e3c9c0107a4d1fffb1cc2cbddd5e4ce315b4fccf4494f7bc4",
+        "seconds": 29.970513042999983
+      },
+      "1:eata_v2": {
+        "ap": 0.8756283392271754,
+        "iou": 0.4514029468289558,
+        "miss": 0.021075005904335867,
+        "fpr": 0.02822101175252039,
+        "matched_recall": [
+          0.9684222225309457,
+          0.9872697887868558
+        ],
+        "tp": 211392,
+        "fp": 252357,
+        "fn": 4551,
+        "tn": 8689810,
+        "fdp": 0.5441672111422343,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 91781695,
+          "selected_pixels": 478977,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 91781695,
+          "selected_pixels": 478977,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0a0cf97181dbccba8653f9e74e8476ce8319a185b82c093bd516645deec83ab0"
+        ],
+        "score_file": "EMSR861_1_eata_v2.npz",
+        "score_sha256": "b1306c1764d55ff5cfb5d02f42adee426f82393eb12d8ed753f95aae0a9e4219",
+        "seconds": 19.889762531000088
+      },
+      "1:sar_v2": {
+        "ap": 0.8757871053939873,
+        "iou": 0.4321195163793808,
+        "miss": 0.02019051323728947,
+        "fpr": 0.03060745790142367,
+        "matched_recall": [
+          0.9675238373089194,
+          0.9868344887308225
+        ],
+        "tp": 211583,
+        "fp": 273697,
+        "fn": 4360,
+        "tn": 8668470,
+        "fdp": 0.5639981041872734,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89772398,
+          "selected_pixels": 88964308,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89772398,
+          "selected_pixels": 88964308,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "0f096ba38901544413ee95ca5110bae79232919bcd3e2131264c9d8152c530a4"
+        ],
+        "score_file": "EMSR861_1_sar_v2.npz",
+        "score_sha256": "6afc44693040dc18df60731b834383cdd1922535d303a7e0c95a67f7167d0039",
+        "seconds": 52.941486794999946
+      },
+      "1:cotta_v2": {
+        "ap": 0.8711118357260901,
+        "iou": 0.44079919730547773,
+        "miss": 0.019407899306761508,
+        "fpr": 0.029572138386590185,
+        "matched_recall": [
+          0.969251144978073,
+          0.9872836813418355
+        ],
+        "tp": 211752,
+        "fp": 264439,
+        "fn": 4191,
+        "tn": 8677728,
+        "fdp": 0.555321289146582,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 6,
+          "plain_calls": 242
+        },
+        "bn_sha256": [
+          "343c9da7e4391ae144aae4674f7b75ce53afad0a10ff3173380ac5825a4acf09",
+          "0f096ba38901544413ee95ca5110bae79232919bcd3e2131264c9d8152c530a4"
+        ],
+        "score_file": "EMSR861_1_cotta_v2.npz",
+        "score_sha256": "544e4e394b918e066af151ea14e503ec110ddb6c33ecb5fff105e2b3e6c888cf",
+        "seconds": 68.0219163549998
+      },
+      "2:tent_v2": {
+        "ap": 0.7701171744546749,
+        "iou": 0.6273749656521782,
+        "miss": 0.12243971788851687,
+        "fpr": 0.009630104201811485,
+        "matched_recall": [
+          0.9381410835266714,
+          0.952279073644434
+        ],
+        "tp": 189503,
+        "fp": 86114,
+        "fn": 26440,
+        "tn": 8856053,
+        "fdp": 0.312440814608678,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "4d1e4f11200522ba1bb2846850c3fcd34d01488b7136de2fabb5f8dbb2a435cb"
+        ],
+        "score_file": "EMSR861_2_tent_v2.npz",
+        "score_sha256": "ab9f5d4d0f01ea4369f86209212f1ec1eabe1416f26f29d7fa4e308b80133847",
+        "seconds": 30.000595713999928
+      },
+      "2:eata_v2": {
+        "ap": 0.8854756425301988,
+        "iou": 0.43487890952764846,
+        "miss": 0.020764738843120637,
+        "fpr": 0.03022813150324748,
+        "matched_recall": [
+          0.9641664698554712,
+          0.986473282301348
+        ],
+        "tp": 211459,
+        "fp": 270305,
+        "fn": 4484,
+        "tn": 8671862,
+        "fdp": 0.5610734716583223,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 90215969,
+          "selected_pixels": 450526,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 90215969,
+          "selected_pixels": 450526,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ab192cc49796d2ceb19ece20a2be9abf464f4a3e40c5ff72e3cdc042a8ee0ef7"
+        ],
+        "score_file": "EMSR861_2_eata_v2.npz",
+        "score_sha256": "2708bf7e7a303fc4d2ad2204a136980857b592ac75a5ec016967f9661dda9e3f",
+        "seconds": 20.055547787000023
+      },
+      "2:sar_v2": {
+        "ap": 0.8829155930490767,
+        "iou": 0.4195298336645761,
+        "miss": 0.020523934556804343,
+        "fpr": 0.03223144904361549,
+        "matched_recall": [
+          0.9611564162765174,
+          0.9860796599102541
+        ],
+        "tp": 211511,
+        "fp": 288219,
+        "fn": 4432,
+        "tn": 8653948,
+        "fdp": 0.5767494447001381,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 88015828,
+          "selected_pixels": 87169494,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 88015828,
+          "selected_pixels": 87169494,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f04767f524c98b934ffdb296f1304467a14eecbd4b28da3180a93006776c27be"
+        ],
+        "score_file": "EMSR861_2_sar_v2.npz",
+        "score_sha256": "ae3b755149abb193fb64d9758be20311313b7a14729865a805b2744c101e24e2",
+        "seconds": 52.70002624599988
+      },
+      "2:cotta_v2": {
+        "ap": 0.8867912087492049,
+        "iou": 0.4242594457528717,
+        "miss": 0.02064896755162242,
+        "fpr": 0.031595808935350904,
+        "matched_recall": [
+          0.9632449303751452,
+          0.9860472439486346
+        ],
+        "tp": 211484,
+        "fp": 282535,
+        "fn": 4459,
+        "tn": 8659632,
+        "fdp": 0.5719112017958824,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 4,
+          "plain_calls": 244
+        },
+        "bn_sha256": [
+          "104b3384f3d633dc9d8212f5a8fe251e43f96368229e2f3dc492f610b7466eed",
+          "f04767f524c98b934ffdb296f1304467a14eecbd4b28da3180a93006776c27be"
+        ],
+        "score_file": "EMSR861_2_cotta_v2.npz",
+        "score_sha256": "170188a0411fcd762327b0322028ad87f5a2b0fc0926eb78994b3e7bf6ef8d5d",
+        "seconds": 66.36873127800004
+      }
+    }
+  },
+  "EMSR864": {
+    "support": [
+      616069,
+      4406690
+    ],
+    "truth_sha256": "fa20a70d22a65a25d090d2d68315bd773dd512ac80d185dd236c7247a18b666b",
+    "methods": {
+      "0:tent_v2": {
+        "ap": 0.9034077583672436,
+        "iou": 0.7259566954389842,
+        "miss": 0.07237014035765474,
+        "fpr": 0.038837767122261835,
+        "matched_recall": [
+          0.8242378694594275,
+          0.9537827743320959
+        ],
+        "tp": 571484,
+        "fp": 171146,
+        "fn": 44585,
+        "tn": 4235544,
+        "fdp": 0.23045931352086504,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5808a4df56acf269dc867620884c7c40a6b148435d62ced2f3d7452d16414e97"
+        ],
+        "score_file": "EMSR864_0_tent_v2.npz",
+        "score_sha256": "713048eabadd3dbf96af7f6751bf82c71bc09afd279d5a0f9c721a798f7ab7a3",
+        "seconds": 27.02485965699998
+      },
+      "0:eata_v2": {
+        "ap": 0.8977613283656397,
+        "iou": 0.7112101420651022,
+        "miss": 0.09694855608706168,
+        "fpr": 0.0377103903383265,
+        "matched_recall": [
+          0.800267502503778,
+          0.9365379527293209
+        ],
+        "tp": 556342,
+        "fp": 166178,
+        "fn": 59727,
+        "tn": 4240512,
+        "fdp": 0.22999778552842828,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 92536990,
+          "selected_pixels": 462228,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 92536990,
+          "selected_pixels": 462228,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5f608b4c1b8a1ee893bd1f160275becb1bf54d4bfccadae6edd8ceb45c2f13d3"
+        ],
+        "score_file": "EMSR864_0_eata_v2.npz",
+        "score_sha256": "0164dba7c321ba97ad769d1a5d0550aa533bf0085f4503e348ed911ad0eb8d47",
+        "seconds": 17.035410232999993
+      },
+      "0:sar_v2": {
+        "ap": 0.8971576588926753,
+        "iou": 0.7058537235648027,
+        "miss": 0.08896406084383406,
+        "fpr": 0.04063889222976883,
+        "matched_recall": [
+          0.8004054740621587,
+          0.9353741220545101
+        ],
+        "tp": 561261,
+        "fp": 179083,
+        "fn": 54808,
+        "tn": 4227607,
+        "fdp": 0.24189160714478675,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90655041,
+          "selected_pixels": 89398469,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90655041,
+          "selected_pixels": 89398469,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "cbb4cd71f2d2095761ea9cbd3466894a4d73f770415b21b02683d3f48137e3e6"
+        ],
+        "score_file": "EMSR864_0_sar_v2.npz",
+        "score_sha256": "3234ae0daeb67f10a877f98c37189f0d27f725b17460d308f8fa8d9e89f171bc",
+        "seconds": 49.79754694900021
+      },
+      "0:cotta_v2": {
+        "ap": 0.9191656354389788,
+        "iou": 0.7138695046860005,
+        "miss": 0.057001731948856375,
+        "fpr": 0.044872228361877056,
+        "matched_recall": [
+          0.8655312960074277,
+          0.9503919203855412
+        ],
+        "tp": 580952,
+        "fp": 197738,
+        "fn": 35117,
+        "tn": 4208952,
+        "fdp": 0.2539367399093349,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 4,
+          "plain_calls": 244
+        },
+        "bn_sha256": [
+          "ce5d106e59571c4c0ba4da6505f855b16d0eccac0679f250a63897614c761b2e",
+          "cbb4cd71f2d2095761ea9cbd3466894a4d73f770415b21b02683d3f48137e3e6"
+        ],
+        "score_file": "EMSR864_0_cotta_v2.npz",
+        "score_sha256": "c96d76cb3464b645a8b0e266c1e67a06dbc1ed5bf6cde9cee38e492e30382503",
+        "seconds": 62.89733805200012
+      },
+      "1:tent_v2": {
+        "ap": 0.9043209986777292,
+        "iou": 0.7191659199925605,
+        "miss": 0.07108294687770364,
+        "fpr": 0.04077482191849211,
+        "matched_recall": [
+          0.8213213130347412,
+          0.9468273845949073
+        ],
+        "tp": 572277,
+        "fp": 179682,
+        "fn": 43792,
+        "tn": 4227008,
+        "fdp": 0.23895185774756336,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9d7d7452ae608a6e303038ad97b3cd48fdb0cc98dd8933facd9d300dc80ca051"
+        ],
+        "score_file": "EMSR864_1_tent_v2.npz",
+        "score_sha256": "ee9ea2a1ef443c7738acb64d5157c194717cd21775a59a044b10b63c7351f279",
+        "seconds": 27.233976238000196
+      },
+      "1:eata_v2": {
+        "ap": 0.9061013098278284,
+        "iou": 0.6981225458264038,
+        "miss": 0.06584327404884842,
+        "fpr": 0.047267223244657555,
+        "matched_recall": [
+          0.8375571567470527,
+          0.9392519344424083
+        ],
+        "tp": 575505,
+        "fp": 208292,
+        "fn": 40564,
+        "tn": 4198398,
+        "fdp": 0.26574738101829937,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 91106224,
+          "selected_pixels": 459975,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 91106224,
+          "selected_pixels": 459975,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d264c2dedf430156af4e143a0837c957f93b53e9171ffd014c40ada2ace6abea"
+        ],
+        "score_file": "EMSR864_1_eata_v2.npz",
+        "score_sha256": "ee28d119d39bbd6a57131b4c5868af74cddb3620679ca832c804fdfb983ba339",
+        "seconds": 16.718569040999682
+      },
+      "1:sar_v2": {
+        "ap": 0.9063240168009459,
+        "iou": 0.6935562817615133,
+        "miss": 0.06160186602474723,
+        "fpr": 0.04935382339125285,
+        "matched_recall": [
+          0.838274608850632,
+          0.9394499642085545
+        ],
+        "tp": 578118,
+        "fp": 217487,
+        "fn": 37951,
+        "tn": 4189203,
+        "fdp": 0.2733605243808171,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89641494,
+          "selected_pixels": 88743248,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89641494,
+          "selected_pixels": 88743248,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d820aa1244cfce6609847120e026732633144ce8d57fbd2ce0cc59d23cb011fd"
+        ],
+        "score_file": "EMSR864_1_sar_v2.npz",
+        "score_sha256": "afd2f475e131592a431b1e83882b55c889b56939a818a7d005d879c3a5a1dad2",
+        "seconds": 49.75795949500025
+      },
+      "1:cotta_v2": {
+        "ap": 0.9093918481134766,
+        "iou": 0.6942469326062474,
+        "miss": 0.049405180263899014,
+        "fpr": 0.051621738765377186,
+        "matched_recall": [
+          0.8487344761706886,
+          0.9485642030356989
+        ],
+        "tp": 585632,
+        "fp": 227481,
+        "fn": 30437,
+        "tn": 4179209,
+        "fdp": 0.2797655430426029,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 2,
+          "plain_calls": 198
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 3,
+          "plain_calls": 245
+        },
+        "bn_sha256": [
+          "07bb2ca579ae39cee14d91ec6d1edb7fdba99eb906a4ddf76fcd127c32cc23fb",
+          "d820aa1244cfce6609847120e026732633144ce8d57fbd2ce0cc59d23cb011fd"
+        ],
+        "score_file": "EMSR864_1_cotta_v2.npz",
+        "score_sha256": "4eb6e23e54bcb3a3ab3eab45bf7ebc72530a7c57f048725c8ad632f3cbf28c0a",
+        "seconds": 62.92658530000017
+      },
+      "2:tent_v2": {
+        "ap": 0.9021560397655471,
+        "iou": 0.7228912297451536,
+        "miss": 0.07577560305744974,
+        "fpr": 0.03893670759685841,
+        "matched_recall": [
+          0.8315081589886847,
+          0.946010917608255
+        ],
+        "tp": 569386,
+        "fp": 171582,
+        "fn": 46683,
+        "tn": 4235108,
+        "fdp": 0.2315646559635504,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c7331068d959571abe2153d488361b017920f728f8477c6980f2f0b8349a5421"
+        ],
+        "score_file": "EMSR864_2_tent_v2.npz",
+        "score_sha256": "9a92fba61e5c0f79b5edbfb9dbf48ee8eff610d1aa730484fa88c02e63b99349",
+        "seconds": 27.221959756999695
+      },
+      "2:eata_v2": {
+        "ap": 0.886797576921048,
+        "iou": 0.7028103265206109,
+        "miss": 0.0921357834917842,
+        "fpr": 0.04078934529090996,
+        "matched_recall": [
+          0.8159832746007346,
+          0.9273214526294944
+        ],
+        "tp": 559307,
+        "fp": 179746,
+        "fn": 56762,
+        "tn": 4226944,
+        "fdp": 0.24321124466039648,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 88738876,
+          "selected_pixels": 449575,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 88738876,
+          "selected_pixels": 449575,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "03a25837fe03cc855e903fdad7842021c76950661a1f3ac789353f63804f8140"
+        ],
+        "score_file": "EMSR864_2_eata_v2.npz",
+        "score_sha256": "2062edffaed2a71df11a70d79b653d93e0990c71d35a19d08e36a43cd0f6d3ad",
+        "seconds": 16.761592526000186
+      },
+      "2:sar_v2": {
+        "ap": 0.8862633411769484,
+        "iou": 0.7006623359445774,
+        "miss": 0.08855176936349662,
+        "fpr": 0.042058098028225264,
+        "matched_recall": [
+          0.8156261717437495,
+          0.9283018622913992
+        ],
+        "tp": 561515,
+        "fp": 185337,
+        "fn": 54554,
+        "tn": 4221353,
+        "fdp": 0.24815760016710137,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 86962686,
+          "selected_pixels": 86007024,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 86962686,
+          "selected_pixels": 86007024,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2b9f60ecea00f4cab9095d6e46a17dfbd72351fd0ad984ef630aec764ceb3160"
+        ],
+        "score_file": "EMSR864_2_sar_v2.npz",
+        "score_sha256": "e8f2e16a7f57c09444cf7abe441d74a7fdf4b99fe0487f6d7beb4ddbb2499e84",
+        "seconds": 49.54465081799981
+      },
+      "2:cotta_v2": {
+        "ap": 0.8946476273473695,
+        "iou": 0.7073393381788274,
+        "miss": 0.07304376620151314,
+        "fpr": 0.043406502386144706,
+        "matched_recall": [
+          0.828278975244656,
+          0.939824922208389
+        ],
+        "tp": 571069,
+        "fp": 191279,
+        "fn": 45000,
+        "tn": 4215411,
+        "fdp": 0.2509077219327656,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 3,
+          "plain_calls": 197
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 9,
+          "plain_calls": 239
+        },
+        "bn_sha256": [
+          "dadae3dafe556bbb822afbbe8dd5229e5786f659d5fe2c88a8ac77c1fd7b827e",
+          "2b9f60ecea00f4cab9095d6e46a17dfbd72351fd0ad984ef630aec764ceb3160"
+        ],
+        "score_file": "EMSR864_2_cotta_v2.npz",
+        "score_sha256": "a373429563a54939a82a81a37f06490854cc6542ae082480429d3cf0f5694557",
+        "seconds": 68.08984845800023
+      }
+    }
+  },
+  "EMSR865": {
+    "support": [
+      674899,
+      8367370
+    ],
+    "truth_sha256": "b6819e00a762464f7907649d9609f1d7178a767ad10ae18d52bc02d5c05f5974",
+    "methods": {
+      "0:tent_v2": {
+        "ap": 0.3209528826066429,
+        "iou": 0.12200254520980347,
+        "miss": 0.8769860379108577,
+        "fpr": 0.0006686688887906235,
+        "matched_recall": [
+          0.2516450609646777,
+          0.29536567693832705
+        ],
+        "tp": 83022,
+        "fp": 5595,
+        "fn": 591877,
+        "tn": 8361775,
+        "fdp": 0.0631368699008091,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c1036631aeaa3ed0e139c499c933fd8707b6138be06a2d2a4cb76047675ce2cc"
+        ],
+        "score_file": "EMSR865_0_tent_v2.npz",
+        "score_sha256": "66ac978ca71bbffcb1ab282f49272b9066155e59e325a94a34a8141ffeb3818a",
+        "seconds": 30.17445074399984
+      },
+      "0:eata_v2": {
+        "ap": 0.6921970941102203,
+        "iou": 0.37881286289362653,
+        "miss": 0.16536103920734807,
+        "fpr": 0.09705642274693244,
+        "matched_recall": [
+          0.5968463429342761,
+          0.7372110493570149
+        ],
+        "tp": 563297,
+        "fp": 812107,
+        "fn": 111602,
+        "tn": 7555263,
+        "fdp": 0.5904497878441535,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 86311110,
+          "selected_pixels": 476944,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 86311110,
+          "selected_pixels": 476944,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f1866d43b52f222c90d115f79d9397d3de7c59071ca805576ad06b4cc28b811b"
+        ],
+        "score_file": "EMSR865_0_eata_v2.npz",
+        "score_sha256": "d85c3055d2a719313934f6c5d96be011498216efdf8e4e0507e4318c1761100b",
+        "seconds": 19.882145107999804
+      },
+      "0:sar_v2": {
+        "ap": 0.6810138172009235,
+        "iou": 0.3678566222976455,
+        "miss": 0.1623561451417175,
+        "fpr": 0.10300835268429626,
+        "matched_recall": [
+          0.5808157961413486,
+          0.7275933139625337
+        ],
+        "tp": 565325,
+        "fp": 861909,
+        "fn": 109574,
+        "tn": 7505461,
+        "fdp": 0.6039016727460248,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 84569502,
+          "selected_pixels": 83744927,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 84569502,
+          "selected_pixels": 83744927,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "dbd30733cae55743ca06f15d3cbe21d33d9a88eb5013f876a5bd4392c7fefd9f"
+        ],
+        "score_file": "EMSR865_0_sar_v2.npz",
+        "score_sha256": "6c99457e29dd4948ebd81d40b765d36eb1e6af9a82fd48b969c0a57f709ef088",
+        "seconds": 52.756705324999984
+      },
+      "0:cotta_v2": {
+        "ap": 0.7147653154631324,
+        "iou": 0.3733209903199573,
+        "miss": 0.14433418926387503,
+        "fpr": 0.10421374936210542,
+        "matched_recall": [
+          0.6249483256013122,
+          0.7584008866511878
+        ],
+        "tp": 577488,
+        "fp": 871995,
+        "fn": 97411,
+        "tn": 7495375,
+        "fdp": 0.6015903601491014,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 3,
+          "plain_calls": 197
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 11,
+          "plain_calls": 237
+        },
+        "bn_sha256": [
+          "f6a9cbf11e249d4dde834bc71ad2d7c17def9fecc49423401733dc68adcf637c",
+          "dbd30733cae55743ca06f15d3cbe21d33d9a88eb5013f876a5bd4392c7fefd9f"
+        ],
+        "score_file": "EMSR865_0_cotta_v2.npz",
+        "score_sha256": "bcf1c94339f04020847448d1f9a462871636b95b30c4514d07065833f4b0409e",
+        "seconds": 72.86853681499997
+      },
+      "1:tent_v2": {
+        "ap": 0.35571635230696835,
+        "iou": 0.05974525794923486,
+        "miss": 0.9401036303209813,
+        "fpr": 0.00020400675481065139,
+        "matched_recall": [
+          0.23043596152905843,
+          0.3445552593795516
+        ],
+        "tp": 40424,
+        "fp": 1707,
+        "fn": 634475,
+        "tn": 8365663,
+        "fdp": 0.040516484298972255,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "f25973e170a062cee5401566d024a4b4bafd7798476f7d6bab695ffe25398990"
+        ],
+        "score_file": "EMSR865_1_tent_v2.npz",
+        "score_sha256": "2d64065ca04e0a558fa6d17df41cc38eda6324cdb38033f8697edcaaa345beb6",
+        "seconds": 30.11804984299988
+      },
+      "1:eata_v2": {
+        "ap": 0.7343769418497954,
+        "iou": 0.39434280489043927,
+        "miss": 0.13737018427942552,
+        "fpr": 0.09578290430565399,
+        "matched_recall": [
+          0.6315552401174102,
+          0.7745810854661216
+        ],
+        "tp": 582188,
+        "fp": 801451,
+        "fn": 92711,
+        "tn": 7565919,
+        "fdp": 0.5792341788573465,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 84900415,
+          "selected_pixels": 454697,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 84900415,
+          "selected_pixels": 454697,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "bd1dd88ae3a492152bc1c2b8177353365cb992e52888be28d6cd3c2abee599de"
+        ],
+        "score_file": "EMSR865_1_eata_v2.npz",
+        "score_sha256": "89171de5d718f52e78f3610596d58634647a04ab7aebee51ebd3b6225eba7c4e",
+        "seconds": 19.816313563999756
+      },
+      "1:sar_v2": {
+        "ap": 0.7341829957153936,
+        "iou": 0.386763992000802,
+        "miss": 0.13113962237312546,
+        "fpr": 0.10053971558566192,
+        "matched_recall": [
+          0.6309684856548906,
+          0.7744951466812071
+        ],
+        "tp": 586393,
+        "fp": 841253,
+        "fn": 88506,
+        "tn": 7526117,
+        "fdp": 0.589258821864804,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 83577292,
+          "selected_pixels": 82972839,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 83577292,
+          "selected_pixels": 82972839,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "75f41fed2e6a422ed8fdd03a0cac0e589376171c3f87fc4405362b4164f7f6a3"
+        ],
+        "score_file": "EMSR865_1_sar_v2.npz",
+        "score_sha256": "4338798a8419f875ada8517102737e854bfd163f8ca18a5b636ac89ec55ff4db",
+        "seconds": 52.57060525199995
+      },
+      "1:cotta_v2": {
+        "ap": 0.7456882678144355,
+        "iou": 0.3865526629745116,
+        "miss": 0.1252854130766233,
+        "fpr": 0.1018603217020402,
+        "matched_recall": [
+          0.6462818881047386,
+          0.7834475973441952
+        ],
+        "tp": 590344,
+        "fp": 852303,
+        "fn": 84555,
+        "tn": 7515067,
+        "fdp": 0.5907910944257327,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 3,
+          "plain_calls": 197
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 13,
+          "plain_calls": 235
+        },
+        "bn_sha256": [
+          "76e22f2d446b4df65f213bb20ed9502da5e164db20296438730258ac46ef4b48",
+          "75f41fed2e6a422ed8fdd03a0cac0e589376171c3f87fc4405362b4164f7f6a3"
+        ],
+        "score_file": "EMSR865_1_cotta_v2.npz",
+        "score_sha256": "fa4292423eba94d2779ad3346b92648b186c9457b37896d07cedb790c9e3d2f3",
+        "seconds": 74.47398220500008
+      },
+      "2:tent_v2": {
+        "ap": 0.23859392323752363,
+        "iou": 0.06729410513974877,
+        "miss": 0.9324713771986624,
+        "fpr": 0.00028109190821010664,
+        "matched_recall": [
+          0.18717763695012143,
+          0.22564413341848188
+        ],
+        "tp": 45575,
+        "fp": 2352,
+        "fn": 629324,
+        "tn": 8365018,
+        "fdp": 0.049074634339725,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c88f86cf859ff52e7842dc08221a41e3a84951ed2a1b002860b518a4da03329c"
+        ],
+        "score_file": "EMSR865_2_tent_v2.npz",
+        "score_sha256": "aefc51e3777cb1a03f0b4bdfd60fc44ed29df50930f53600e24d63440a98653b",
+        "seconds": 29.966688488999807
+      },
+      "2:eata_v2": {
+        "ap": 0.6585859446076405,
+        "iou": 0.3703040322375875,
+        "miss": 0.2004729596576673,
+        "fpr": 0.09349198135136846,
+        "matched_recall": [
+          0.554300717588854,
+          0.6988690159564617
+        ],
+        "tp": 539600,
+        "fp": 782282,
+        "fn": 135299,
+        "tn": 7585088,
+        "fdp": 0.5917941238325357,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 84765591,
+          "selected_pixels": 464875,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 84765591,
+          "selected_pixels": 464875,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "06fabc1f408f549ea97dbfaf92c945e1e1f9695db107a4da4a33b8075b989647"
+        ],
+        "score_file": "EMSR865_2_eata_v2.npz",
+        "score_sha256": "7876d824290da6967e22aa578b00f892b963bbb8a881c6b1233542cdcb3e792b",
+        "seconds": 20.276935996000248
+      },
+      "2:sar_v2": {
+        "ap": 0.6450585827407513,
+        "iou": 0.36057040665785256,
+        "miss": 0.1978725705624101,
+        "fpr": 0.09877488386434446,
+        "matched_recall": [
+          0.5417536549913394,
+          0.691436792764547
+        ],
+        "tp": 541355,
+        "fp": 826486,
+        "fn": 133544,
+        "tn": 7540884,
+        "fdp": 0.6042266608472768,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 83219492,
+          "selected_pixels": 82549010,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 83219492,
+          "selected_pixels": 82549010,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "014503e435d75da181547014127cf8793d6c34d561377dd5801ce9327527d963"
+        ],
+        "score_file": "EMSR865_2_sar_v2.npz",
+        "score_sha256": "2da66842eba0c4eef5318ac99690f5edd25fc0a09ed1f658e1e92933b6d3a5d9",
+        "seconds": 52.522445027999765
+      },
+      "2:cotta_v2": {
+        "ap": 0.6737681103314846,
+        "iou": 0.37395276941949185,
+        "miss": 0.1941846113270282,
+        "fpr": 0.09314910180857307,
+        "matched_recall": [
+          0.5644177869577522,
+          0.7048521334303355
+        ],
+        "tp": 543844,
+        "fp": 779413,
+        "fn": 131055,
+        "tn": 7587957,
+        "fdp": 0.589011053786226,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 11,
+          "plain_calls": 237
+        },
+        "bn_sha256": [
+          "ca2af8cd6805374173c7d93dce19345ed8bb8a3bf4dc2493f3dd438f9dc04d03",
+          "014503e435d75da181547014127cf8793d6c34d561377dd5801ce9327527d963"
+        ],
+        "score_file": "EMSR865_2_cotta_v2.npz",
+        "score_sha256": "0482c262ce7552ab385d43b377de0ec69438a864ad13df7c07cf9bc2afe01d40",
+        "seconds": 71.42652012799999
+      }
+    }
+  },
+  "EMSR866": {
+    "support": [
+      290909,
+      8191028
+    ],
+    "truth_sha256": "6f7c8a06dcd09ebcd9c0c4d687857473a5282a08adf905f1a589b856359a2889",
+    "methods": {
+      "0:tent_v2": {
+        "ap": 0.037331724563792,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.036595636436136385,
+          0.07792814935254667
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 290909,
+        "tn": 8191028,
+        "fdp": null,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "658b6d00dc344bd78a357aceb9d60626d704a09ddf9cbbf028a427e83447929a"
+        ],
+        "score_file": "EMSR866_0_tent_v2.npz",
+        "score_sha256": "816c3dd8d1ac75fae8860faf4fec467001aca818f555ff78520ce5ce3af29f21",
+        "seconds": 29.52020444400023
+      },
+      "0:eata_v2": {
+        "ap": 0.6822951675398073,
+        "iou": 0.4405719326256862,
+        "miss": 0.38535074542210795,
+        "fpr": 0.014032792953460787,
+        "matched_recall": [
+          0.6459580143618795,
+          0.7561161737863044
+        ],
+        "tp": 178807,
+        "fp": 114943,
+        "fn": 112102,
+        "tn": 8076085,
+        "fdp": 0.39129531914893617,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 93902405,
+          "selected_pixels": 408133,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 93902405,
+          "selected_pixels": 408133,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "123b291d92fe715aff088ef6884a83988b201a0ddbe1ac57c6d4b1ae48999ce7"
+        ],
+        "score_file": "EMSR866_0_eata_v2.npz",
+        "score_sha256": "45f5e528ebfae8d69d8f3ea13cab05f9eea0c385fd7089f647050f02086baaa2",
+        "seconds": 19.49170100099991
+      },
+      "0:sar_v2": {
+        "ap": 0.6756277947366186,
+        "iou": 0.4338697727521164,
+        "miss": 0.3860313706348033,
+        "fpr": 0.014742471885091835,
+        "matched_recall": [
+          0.6392858247768203,
+          0.7457417955443111
+        ],
+        "tp": 178609,
+        "fp": 120756,
+        "fn": 112300,
+        "tn": 8070272,
+        "fdp": 0.4033738078933743,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92381111,
+          "selected_pixels": 91328613,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 92381111,
+          "selected_pixels": 91328613,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "785b38973b2609c1bd78bdff08fbca4e253420e1311363633a0037838cb0584b"
+        ],
+        "score_file": "EMSR866_0_sar_v2.npz",
+        "score_sha256": "e121122ef77d5c88ccc6b0cc41820fab097fc53b45e51dd80b911943e093942b",
+        "seconds": 52.69807844800016
+      },
+      "0:cotta_v2": {
+        "ap": 0.6927707141234093,
+        "iou": 0.4467761726473841,
+        "miss": 0.36542698919593414,
+        "fpr": 0.014928529117468527,
+        "matched_recall": [
+          0.6641939575606117,
+          0.7683880526212664
+        ],
+        "tp": 184603,
+        "fp": 122280,
+        "fn": 106306,
+        "tn": 8068748,
+        "fdp": 0.39845804427094367,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 248
+        },
+        "bn_sha256": [
+          "afa9119a4469e32b4efed623db7e7f9e23575e7a66da3870f40a76037026ea5d",
+          "785b38973b2609c1bd78bdff08fbca4e253420e1311363633a0037838cb0584b"
+        ],
+        "score_file": "EMSR866_0_cotta_v2.npz",
+        "score_sha256": "cddea64367e2abe4f2675352cefa7a2699bbd3c0f898b144e2c87fcdb5f909be",
+        "seconds": 62.76319131400032
+      },
+      "1:tent_v2": {
+        "ap": 0.20535168121660316,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.2622572694553967,
+          0.3913182472869523
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 290909,
+        "tn": 8191028,
+        "fdp": null,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "c447b5a7ee28acc868dd21324c391cd7dadbbbc3e463951d34679d97e47a2c26"
+        ],
+        "score_file": "EMSR866_1_tent_v2.npz",
+        "score_sha256": "e02f9f23a08c1ed48cd5624de9823c67f4cc3e0666cb914c3f2d94d941aef947",
+        "seconds": 29.573493463999966
+      },
+      "1:eata_v2": {
+        "ap": 0.7019457358589991,
+        "iou": 0.4369421256247046,
+        "miss": 0.34542417044505325,
+        "fpr": 0.017689720997169096,
+        "matched_recall": [
+          0.6677895836842449,
+          0.7821586819245882
+        ],
+        "tp": 190422,
+        "fp": 144897,
+        "fn": 100487,
+        "tn": 8046131,
+        "fdp": 0.4321168797473451,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 91202583,
+          "selected_pixels": 429526,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 91202583,
+          "selected_pixels": 429526,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "004d199d8fa2becd96f3d2afd27b37f375d05792dccc70a84d11a436850d660a"
+        ],
+        "score_file": "EMSR866_1_eata_v2.npz",
+        "score_sha256": "cf570a5f98ed456eaa4b9f77e3df61caf3fc6f8484ffe80aad7e2f2a1257e55b",
+        "seconds": 19.4326517479999
+      },
+      "1:sar_v2": {
+        "ap": 0.6986108231735316,
+        "iou": 0.4328413426511209,
+        "miss": 0.34444792013997505,
+        "fpr": 0.018273896756304583,
+        "matched_recall": [
+          0.6650052078141274,
+          0.7770883678401149
+        ],
+        "tp": 190706,
+        "fp": 149682,
+        "fn": 100203,
+        "tn": 8041346,
+        "fdp": 0.4397393562640281,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89815524,
+          "selected_pixels": 88923403,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89815524,
+          "selected_pixels": 88923403,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "bcd645ed09509db22db501385c5aa8afd47056bddb74729ec9dd86370d371a87"
+        ],
+        "score_file": "EMSR866_1_sar_v2.npz",
+        "score_sha256": "d568b2ad0383dd425d04987a3119cf5830378ba3551117e4f32eb3db3902cd08",
+        "seconds": 52.65214018300003
+      },
+      "1:cotta_v2": {
+        "ap": 0.708073091296993,
+        "iou": 0.4425509846647954,
+        "miss": 0.3311860409956378,
+        "fpr": 0.018158038282862665,
+        "matched_recall": [
+          0.6799548999859062,
+          0.7893705591782998
+        ],
+        "tp": 194564,
+        "fp": 148733,
+        "fn": 96345,
+        "tn": 8042295,
+        "fdp": 0.4332487612766788,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 1,
+          "plain_calls": 247
+        },
+        "bn_sha256": [
+          "ecff824e7e8d457a92fb86341d3ab178fc1d05e70ac725c01bb8c6f5175d0cda",
+          "bcd645ed09509db22db501385c5aa8afd47056bddb74729ec9dd86370d371a87"
+        ],
+        "score_file": "EMSR866_1_cotta_v2.npz",
+        "score_sha256": "595ec725d3a5b4b4e6a3578fdf256e0e09720ccec98cc28d6bacebed9ed03db9",
+        "seconds": 63.47318412000004
+      },
+      "2:tent_v2": {
+        "ap": 0.16349955517048587,
+        "iou": 0.0,
+        "miss": 1.0,
+        "fpr": 0.0,
+        "matched_recall": [
+          0.21255100392218873,
+          0.3250542265794458
+        ],
+        "tp": 0,
+        "fp": 0,
+        "fn": 290909,
+        "tn": 8191028,
+        "fdp": null,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "42f556656ef686bf6b198bab41b83a208595a1809fd4d9196bddba9c68204cd3"
+        ],
+        "score_file": "EMSR866_2_tent_v2.npz",
+        "score_sha256": "47c55c031976b789d7dff44d17534ffd2e481b85c92ad3afbcbfd96f4c4756ac",
+        "seconds": 29.564510400000017
+      },
+      "2:eata_v2": {
+        "ap": 0.7298535663050857,
+        "iou": 0.4779022140749864,
+        "miss": 0.3117435349198547,
+        "fpr": 0.015632592148384795,
+        "matched_recall": [
+          0.7187470996084686,
+          0.8312736972730304
+        ],
+        "tp": 200220,
+        "fp": 128047,
+        "fn": 90689,
+        "tn": 8062981,
+        "fdp": 0.3900696688975742,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 91752621,
+          "selected_pixels": 400711,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 2,
+          "skipped": 198,
+          "reliable_pixels": 91752621,
+          "selected_pixels": 400711,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "bbac92ecda109c822e4415973191ffd33a17eb2383853357eed682c689869a02"
+        ],
+        "score_file": "EMSR866_2_eata_v2.npz",
+        "score_sha256": "2bb516d1bbb59fa1b13c99fe62524a59fd550ff631d484eece18ea33b608b923",
+        "seconds": 19.442168868999943
+      },
+      "2:sar_v2": {
+        "ap": 0.7175102321844965,
+        "iou": 0.46454202736665734,
+        "miss": 0.31379572306116343,
+        "fpr": 0.0169467129156438,
+        "matched_recall": [
+          0.7063445957326862,
+          0.8173483804213689
+        ],
+        "tp": 199623,
+        "fp": 138811,
+        "fn": 91286,
+        "tn": 8052217,
+        "fdp": 0.41015678093808544,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89416505,
+          "selected_pixels": 88664451,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 89416505,
+          "selected_pixels": 88664451,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "9257f0741be1e8c9cd13eaa845e0592b55b975f4adadb460585d47e5b3c32325"
+        ],
+        "score_file": "EMSR866_2_sar_v2.npz",
+        "score_sha256": "322294fb95a749aeb224740b2d8efd65501745cd685a6a4a8411efe0f24df476",
+        "seconds": 52.549360881999746
+      },
+      "2:cotta_v2": {
+        "ap": 0.7260211883870392,
+        "iou": 0.4736880420258646,
+        "miss": 0.3066147833171198,
+        "fpr": 0.016472169305244713,
+        "matched_recall": [
+          0.7183002244688201,
+          0.8243918201224438
+        ],
+        "tp": 201712,
+        "fp": 134924,
+        "fn": 89197,
+        "tn": 8056104,
+        "fdp": 0.4008008650292898,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 1,
+          "plain_calls": 247
+        },
+        "bn_sha256": [
+          "ae233809f6d5d3a7c273fcacf61f450c2c61ac436100f59fd18469eee2374911",
+          "9257f0741be1e8c9cd13eaa845e0592b55b975f4adadb460585d47e5b3c32325"
+        ],
+        "score_file": "EMSR866_2_cotta_v2.npz",
+        "score_sha256": "96f5e0c35675ecfb0a34559364afe79ba0f6bcdacca1158f409e2000d9afdb8f",
+        "seconds": 63.33169537799995
+      }
+    }
+  },
+  "EMSR868": {
+    "support": [
+      232059,
+      5889711
+    ],
+    "truth_sha256": "d0ed8f5e44e0c5e71b178a79fdb7dd603a6884f92241dd905e901790c6f98872",
+    "methods": {
+      "0:tent_v2": {
+        "ap": 0.7407404248446239,
+        "iou": 0.31175223029288135,
+        "miss": 0.683916590177498,
+        "fpr": 0.0005473952796665236,
+        "matched_recall": [
+          0.7265221344571855,
+          0.8143015353853977
+        ],
+        "tp": 73350,
+        "fp": 3224,
+        "fn": 158709,
+        "tn": 5886487,
+        "fdp": 0.0421030637030846,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e48023651e0c7ad37000cb14dd6ab31a76bf1500821c7e87904313f07c8432be"
+        ],
+        "score_file": "EMSR868_0_tent_v2.npz",
+        "score_sha256": "8649e82b2583156e7445ec709e280b0d7ad9e8965f11be8e10a7a4b294100211",
+        "seconds": 28.002780192000046
+      },
+      "0:eata_v2": {
+        "ap": 0.8713224997294812,
+        "iou": 0.6126966177851968,
+        "miss": 0.11741841514442448,
+        "fpr": 0.017355520500072073,
+        "matched_recall": [
+          0.8955825889105787,
+          0.9517967413459508
+        ],
+        "tp": 204811,
+        "fp": 102219,
+        "fn": 27248,
+        "tn": 5787492,
+        "fdp": 0.3329283783343647,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 85410081,
+          "selected_pixels": 436361,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 85410081,
+          "selected_pixels": 436361,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "457eef9fa9dd9111eaad629a4708ace28c2f960be85b7b6e5347a6bd94c1aa8f"
+        ],
+        "score_file": "EMSR868_0_eata_v2.npz",
+        "score_sha256": "f093f572eea6300e2dc5e791fb07515411047aac18bac16789bb1d87b48fb58e",
+        "seconds": 17.779841618999853
+      },
+      "0:sar_v2": {
+        "ap": 0.8702130195321068,
+        "iou": 0.6031520721142589,
+        "miss": 0.11192843199358783,
+        "fpr": 0.018612288446750613,
+        "matched_recall": [
+          0.8947250483713194,
+          0.9506203163850573
+        ],
+        "tp": 206085,
+        "fp": 109621,
+        "fn": 25974,
+        "tn": 5780090,
+        "fdp": 0.3472249497950625,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 83294119,
+          "selected_pixels": 81738447,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 83294119,
+          "selected_pixels": 81738447,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "3337210bd55acf11494221ebc3012164c26c3acfa67cbc7fef5d8224d1242bbf"
+        ],
+        "score_file": "EMSR868_0_sar_v2.npz",
+        "score_sha256": "00676ce80cd8b7c2d0c86e0e6f4e8beeefd91aa2cadee8c5ac8d28c9f4187205",
+        "seconds": 50.71068477600011
+      },
+      "0:cotta_v2": {
+        "ap": 0.8781448734401942,
+        "iou": 0.6043599915508526,
+        "miss": 0.09994871993760207,
+        "fpr": 0.019277346545526597,
+        "matched_recall": [
+          0.9032918352660315,
+          0.9573556724798434
+        ],
+        "tp": 208865,
+        "fp": 113538,
+        "fn": 23194,
+        "tn": 5776173,
+        "fdp": 0.35216173546772206,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 2,
+          "plain_calls": 198
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 7,
+          "plain_calls": 241
+        },
+        "bn_sha256": [
+          "c2ed22ff29f4877882db11a81ac7a60ef382bb5be3debe02702cffd96322763f",
+          "3337210bd55acf11494221ebc3012164c26c3acfa67cbc7fef5d8224d1242bbf"
+        ],
+        "score_file": "EMSR868_0_cotta_v2.npz",
+        "score_sha256": "d4db2b8c0f58b49ad628f687e6c654be031f2aa72acedbe97f6a94b68b0b406e",
+        "seconds": 67.27283488900002
+      },
+      "1:tent_v2": {
+        "ap": 0.7948047913124477,
+        "iou": 0.30198239655544323,
+        "miss": 0.692328244110334,
+        "fpr": 0.0007423114648579532,
+        "matched_recall": [
+          0.8052995143476444,
+          0.9238254064699064
+        ],
+        "tp": 71398,
+        "fp": 4372,
+        "fn": 160661,
+        "tn": 5885339,
+        "fdp": 0.0577009370463244,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "1f5b4a2733313bdc08a67a09babc09364d886b12428df9b1b2ea9f8179ed5497"
+        ],
+        "score_file": "EMSR868_1_tent_v2.npz",
+        "score_sha256": "cea4ea2e8a5eb1de05cd32f76239b532f6b89fed832cdfa54cf13891fe7a89b3",
+        "seconds": 28.094381017999694
+      },
+      "1:eata_v2": {
+        "ap": 0.8653475397048263,
+        "iou": 0.6094298271523257,
+        "miss": 0.11086835675410132,
+        "fpr": 0.018083230229802447,
+        "matched_recall": [
+          0.8990816990506725,
+          0.9643883667515589
+        ],
+        "tp": 206331,
+        "fp": 106505,
+        "fn": 25728,
+        "tn": 5783206,
+        "fdp": 0.3404499482156785,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 86384993,
+          "selected_pixels": 450027,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 86384993,
+          "selected_pixels": 450027,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "dda3770ade6a94db69f53dc5d6edae17e84886ad440d17eb66430ac36a08b1f9"
+        ],
+        "score_file": "EMSR868_1_eata_v2.npz",
+        "score_sha256": "ed5509b3e573b4afcaa691595c659e96cce98a7125f13805ee2d0b4a69b21099",
+        "seconds": 17.81977318600002
+      },
+      "1:sar_v2": {
+        "ap": 0.8653088363223193,
+        "iou": 0.6039631057332852,
+        "miss": 0.10608078118064802,
+        "fpr": 0.018915868707310088,
+        "matched_recall": [
+          0.8994005834723066,
+          0.9642763262790928
+        ],
+        "tp": 207442,
+        "fp": 111409,
+        "fn": 24617,
+        "tn": 5778302,
+        "fdp": 0.3494077170841553,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 84968661,
+          "selected_pixels": 83873302,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 84968661,
+          "selected_pixels": 83873302,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "4fd47dd8e081b04ee36e1f6189fcd79a5f8459903f2985778731a78cc3d54467"
+        ],
+        "score_file": "EMSR868_1_sar_v2.npz",
+        "score_sha256": "5628d7e18c8b4c8a82ce327c5295f5ae295a5976f59c15ff75232388523f9304",
+        "seconds": 50.52794113900018
+      },
+      "1:cotta_v2": {
+        "ap": 0.8714886304449164,
+        "iou": 0.6048983350757745,
+        "miss": 0.09991855519501507,
+        "fpr": 0.019227089410668877,
+        "matched_recall": [
+          0.904287271771403,
+          0.9703222025433187
+        ],
+        "tp": 208872,
+        "fp": 113242,
+        "fn": 23187,
+        "tn": 5776469,
+        "fdp": 0.3515587649093178,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 1,
+          "plain_calls": 199
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 6,
+          "plain_calls": 242
+        },
+        "bn_sha256": [
+          "8cdfdf9ce2bd26f5c636d09f80f1d1e233f5d16e3951b4aefd40110f474b5d77",
+          "4fd47dd8e081b04ee36e1f6189fcd79a5f8459903f2985778731a78cc3d54467"
+        ],
+        "score_file": "EMSR868_1_cotta_v2.npz",
+        "score_sha256": "f8a2e9a3aa07098ab7ce08440eb6bd0dac8594e16206b54603c8d50dd38c71a5",
+        "seconds": 65.58884682500002
+      },
+      "2:tent_v2": {
+        "ap": 0.1787371497741645,
+        "iou": 0.01765909335630451,
+        "miss": 0.9823320793418915,
+        "fpr": 1.9695363660458043e-05,
+        "matched_recall": [
+          0.174666787325637,
+          0.2690436483825234
+        ],
+        "tp": 4100,
+        "fp": 116,
+        "fn": 227959,
+        "tn": 5889595,
+        "fdp": 0.027514231499051234,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "1738badcc9defdc5dcc927ae1fbc38eaddadf9ef9e69fe1f5df92f613d420e7b"
+        ],
+        "score_file": "EMSR868_2_tent_v2.npz",
+        "score_sha256": "bf6ed30696233b5630341db581cef3a9dad4bbc0f19ab8290da8a6d26074beff",
+        "seconds": 28.010197238999808
+      },
+      "2:eata_v2": {
+        "ap": 0.8172171109499683,
+        "iou": 0.5654341700290058,
+        "miss": 0.17508047522397321,
+        "fpr": 0.01808153235362482,
+        "matched_recall": [
+          0.8381230635312571,
+          0.9310821816865539
+        ],
+        "tp": 191430,
+        "fp": 106495,
+        "fn": 40629,
+        "tn": 5783216,
+        "fdp": 0.357455735503902,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 83877692,
+          "selected_pixels": 449621,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 83877692,
+          "selected_pixels": 449621,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d6b7fcb42f76893954226a1183bc76b44083c206f439de133be369e72b984c66"
+        ],
+        "score_file": "EMSR868_2_eata_v2.npz",
+        "score_sha256": "e3d26d844f250213434962ddce913886c6a954343ea7d48bc8bdcbd802c89098",
+        "seconds": 17.653520827999728
+      },
+      "2:sar_v2": {
+        "ap": 0.8152895040712376,
+        "iou": 0.558619032036673,
+        "miss": 0.16872864228493617,
+        "fpr": 0.019230824738259652,
+        "matched_recall": [
+          0.8364553841910893,
+          0.929311080371802
+        ],
+        "tp": 192904,
+        "fp": 113264,
+        "fn": 39155,
+        "tn": 5776447,
+        "fdp": 0.3699406861592328,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 82218694,
+          "selected_pixels": 80917263,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 82218694,
+          "selected_pixels": 80917263,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "832a1821e545f027d15f87615b50084fa86ff21ec3672772528925fab74a28ef"
+        ],
+        "score_file": "EMSR868_2_sar_v2.npz",
+        "score_sha256": "02f593cd3ec4cc8c63ef83c0ac4ab84da700d6530e67d44a61c28ee35b853709",
+        "seconds": 50.39533495299975
+      },
+      "2:cotta_v2": {
+        "ap": 0.8324295447497905,
+        "iou": 0.5842855040470935,
+        "miss": 0.14456668347273754,
+        "fpr": 0.018284598344468855,
+        "matched_recall": [
+          0.8654350833193283,
+          0.9366497313183285
+        ],
+        "tp": 198511,
+        "fp": 107691,
+        "fn": 33548,
+        "tn": 5782020,
+        "fdp": 0.3516992050999014,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 2,
+          "plain_calls": 198
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 10,
+          "plain_calls": 238
+        },
+        "bn_sha256": [
+          "9ac6b3cad8dcb002d36f6ac1cd1b4ab7b289381bd3f9b8618a12e6dae665f5bf",
+          "832a1821e545f027d15f87615b50084fa86ff21ec3672772528925fab74a28ef"
+        ],
+        "score_file": "EMSR868_2_cotta_v2.npz",
+        "score_sha256": "e2fdba086771fc72a3865668be758fc58c38d390054f83e360e42cf7eeba5cf0",
+        "seconds": 69.20516061700027
+      }
+    }
+  },
+  "EMSR870": {
+    "support": [
+      174284,
+      5815852
+    ],
+    "truth_sha256": "a9fb8d3ee8389c43cfddb213a4315624ea89d5be5953a05b4c8a986eb04995d4",
+    "methods": {
+      "0:tent_v2": {
+        "ap": 0.6745159890181351,
+        "iou": 0.4796475159872306,
+        "miss": 0.46032911799132453,
+        "fpr": 0.0037500954288382854,
+        "matched_recall": [
+          0.7142594845195198,
+          0.7551869362649468
+        ],
+        "tp": 94056,
+        "fp": 21810,
+        "fn": 80228,
+        "tn": 5794042,
+        "fdp": 0.18823468489461964,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "120377f17c6b120d02f9ef8b1e21778ca6cd93aeac7a8198c061e33ebd79bcdc"
+        ],
+        "score_file": "EMSR870_0_tent_v2.npz",
+        "score_sha256": "1db8a3a79c8e40c64fc975d9b196a3765e80d0a1e5ff83ae3b47aae045fad4cc",
+        "seconds": 27.957066393999867
+      },
+      "0:eata_v2": {
+        "ap": 0.6693244370916459,
+        "iou": 0.46478420200117176,
+        "miss": 0.3035677400105575,
+        "fpr": 0.014935558882860155,
+        "matched_recall": [
+          0.7413359803539051,
+          0.8440533841316472
+        ],
+        "tp": 121377,
+        "fp": 86863,
+        "fn": 52907,
+        "tn": 5728989,
+        "fdp": 0.41712927391471377,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 90324518,
+          "selected_pixels": 420098,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 90324518,
+          "selected_pixels": 420098,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "6b080891432e155ced558a2ab2cb7285cd4dfacf80d18ed2436be30a83d18589"
+        ],
+        "score_file": "EMSR870_0_eata_v2.npz",
+        "score_sha256": "2e346e1ffc140d824ecbd5a7c933bf5b2e7927fccbc4d07c0e937693487f09f6",
+        "seconds": 17.840155458000027
+      },
+      "0:sar_v2": {
+        "ap": 0.6518256934738983,
+        "iou": 0.4547129433572704,
+        "miss": 0.30751531982281793,
+        "fpr": 0.015669931078026056,
+        "matched_recall": [
+          0.7290342200087214,
+          0.8334729521929723
+        ],
+        "tp": 120689,
+        "fp": 91134,
+        "fn": 53595,
+        "tn": 5724718,
+        "fdp": 0.43023656543434846,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 88598112,
+          "selected_pixels": 87099343,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 88598112,
+          "selected_pixels": 87099343,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "d5c3fa6d58c7b26a4289242ec859f8e5fe9cf8e38155e7baffd1094a8845cd09"
+        ],
+        "score_file": "EMSR870_0_sar_v2.npz",
+        "score_sha256": "1385a8cc2b731e406d5af27bcf98b91b1f95a213d93871bb7f1e82d9c13931ca",
+        "seconds": 50.2463494790004
+      },
+      "0:cotta_v2": {
+        "ap": 0.6762636438631928,
+        "iou": 0.4734881715876089,
+        "miss": 0.28155768745266346,
+        "fpr": 0.01550314554084251,
+        "matched_recall": [
+          0.7540336462325858,
+          0.8489132679993574
+        ],
+        "tp": 125213,
+        "fp": 90164,
+        "fn": 49071,
+        "tn": 5725688,
+        "fdp": 0.4186333731085492,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 8,
+          "plain_calls": 240
+        },
+        "bn_sha256": [
+          "477db3240f62f40087385e420fd7285580ab08675ad9c82b43e0217aa5748c6d",
+          "d5c3fa6d58c7b26a4289242ec859f8e5fe9cf8e38155e7baffd1094a8845cd09"
+        ],
+        "score_file": "EMSR870_0_cotta_v2.npz",
+        "score_sha256": "f573505f6ac838f499e01f423a2e82fe6afbc5ee5cc32be5c84f6ef4e4189fc8",
+        "seconds": 66.68718957000056
+      },
+      "1:tent_v2": {
+        "ap": 0.6993553189711765,
+        "iou": 0.4512985496717951,
+        "miss": 0.5009754194303551,
+        "fpr": 0.0031690971503401393,
+        "matched_recall": [
+          0.7317711321750706,
+          0.8069644947327351
+        ],
+        "tp": 86972,
+        "fp": 18431,
+        "fn": 87312,
+        "tn": 5797421,
+        "fdp": 0.17486219557318103,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "5385abf5750853dc6ddd9efbe8140aeb8da105c0a677da97b1f62dfa96a8afe7"
+        ],
+        "score_file": "EMSR870_1_tent_v2.npz",
+        "score_sha256": "63b89f08be8ba029948afafd67b40786ba9a5d491741f6cf88570c7f51a93687",
+        "seconds": 28.327469116999964
+      },
+      "1:eata_v2": {
+        "ap": 0.7017667603205497,
+        "iou": 0.45999277505749553,
+        "miss": 0.2620779876523376,
+        "fpr": 0.018106203527875193,
+        "matched_recall": [
+          0.7510155837598402,
+          0.8405820385118542
+        ],
+        "tp": 128608,
+        "fp": 105303,
+        "fn": 45676,
+        "tn": 5710549,
+        "fdp": 0.4501840443587518,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 88608655,
+          "selected_pixels": 422073,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 88608655,
+          "selected_pixels": 422073,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "88af2ea5e8bc62b68c9d8ecf8154101595dc32abe68d7fc6df80c2dbc5dfdf34"
+        ],
+        "score_file": "EMSR870_1_eata_v2.npz",
+        "score_sha256": "7da647ce65bb0294a48fbd2eaf9e6fc84b00c3afad65040aff2245b35b23699e",
+        "seconds": 17.693307096000353
+      },
+      "1:sar_v2": {
+        "ap": 0.6940252208053277,
+        "iou": 0.45194724832733885,
+        "miss": 0.2624337288563494,
+        "fpr": 0.018938411775265257,
+        "matched_recall": [
+          0.744600766564917,
+          0.8339147598173097
+        ],
+        "tp": 128546,
+        "fp": 110143,
+        "fn": 45738,
+        "tn": 5705709,
+        "fdp": 0.4614498363979907,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 87214397,
+          "selected_pixels": 86064735,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 87214397,
+          "selected_pixels": 86064735,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "87976acc0649b4a61abdd5237447d6a80ed5ed0b15928086194030e13a2c9809"
+        ],
+        "score_file": "EMSR870_1_sar_v2.npz",
+        "score_sha256": "093f24d4109e15e39966d600e3a7bfc620d17bb39334f0ab93b1fded20cbeecd",
+        "seconds": 50.88235309100037
+      },
+      "1:cotta_v2": {
+        "ap": 0.7030572953375068,
+        "iou": 0.45655569691829234,
+        "miss": 0.25875582382777534,
+        "fpr": 0.018686170143256742,
+        "matched_recall": [
+          0.749219664455716,
+          0.8400254756604163
+        ],
+        "tp": 129187,
+        "fp": 108676,
+        "fn": 45097,
+        "tn": 5707176,
+        "fdp": 0.4568848454782795,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 1,
+          "plain_calls": 199
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 9,
+          "plain_calls": 239
+        },
+        "bn_sha256": [
+          "9a5bc6e60ab6bfae8a5c1d492d46db44401ed6a8806b6f7e56f20c73925bcaa1",
+          "87976acc0649b4a61abdd5237447d6a80ed5ed0b15928086194030e13a2c9809"
+        ],
+        "score_file": "EMSR870_1_cotta_v2.npz",
+        "score_sha256": "a5ad4035eca2d2257579754a613f89d93814d377eb915b923a593e7d289ec2c0",
+        "seconds": 67.91843901999982
+      },
+      "2:tent_v2": {
+        "ap": 0.6272451246376929,
+        "iou": 0.430605775816754,
+        "miss": 0.5346732918684446,
+        "fpr": 0.0024163269629282175,
+        "matched_recall": [
+          0.6479826031075715,
+          0.7091356636294783
+        ],
+        "tp": 81099,
+        "fp": 14053,
+        "fn": 93185,
+        "tn": 5801799,
+        "fdp": 0.14769001177064067,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "926d9f6f916d795649eb03b69894caf5ae0b23b4a3facf04d5ae389d824d7c28"
+        ],
+        "score_file": "EMSR870_2_tent_v2.npz",
+        "score_sha256": "455540a636ecbd59a1d90aedf2bab0e53e8c4495c0475287f905ecf4f373a79a",
+        "seconds": 28.274093161000565
+      },
+      "2:eata_v2": {
+        "ap": 0.6645008661709069,
+        "iou": 0.42257037270011005,
+        "miss": 0.2599320649055564,
+        "fpr": 0.02251570363207317,
+        "matched_recall": [
+          0.7243923710725023,
+          0.8310114525716646
+        ],
+        "tp": 128982,
+        "fp": 130948,
+        "fn": 45302,
+        "tn": 5684904,
+        "fdp": 0.5037817874043011,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 86263124,
+          "selected_pixels": 404537,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 86263124,
+          "selected_pixels": 404537,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "b50e446ab2412e25449c4da2be4ec7dfc82d4cb9cc80406c9fa666a70de9e2ab"
+        ],
+        "score_file": "EMSR870_2_eata_v2.npz",
+        "score_sha256": "efadbe04c30cc1c77e2c4d0ba9567bbc4bdc94c53bbe7b40ec860c68d7af42d9",
+        "seconds": 17.528981282999666
+      },
+      "2:sar_v2": {
+        "ap": 0.6464877656038134,
+        "iou": 0.3987425494978523,
+        "miss": 0.2580213903743315,
+        "fpr": 0.02579553262359496,
+        "matched_recall": [
+          0.7075004016432949,
+          0.8183137866929838
+        ],
+        "tp": 129315,
+        "fp": 150023,
+        "fn": 44969,
+        "tn": 5665829,
+        "fdp": 0.5370662065311558,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 84576609,
+          "selected_pixels": 83538002,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 84576609,
+          "selected_pixels": 83538002,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "2b63efcf9d30d8244c290da5b8b160d65cf54837d746a3741fad1fa7b7972865"
+        ],
+        "score_file": "EMSR870_2_sar_v2.npz",
+        "score_sha256": "67da5656df73d061424c928d2db2b3ca96627ec23e776a5fd0df0606a1d93eb0",
+        "seconds": 50.96207595299984
+      },
+      "2:cotta_v2": {
+        "ap": 0.6686457763902441,
+        "iou": 0.44247274573433865,
+        "miss": 0.2599033760987813,
+        "fpr": 0.02015697785982174,
+        "matched_recall": [
+          0.7389949737210529,
+          0.8432041954511028
+        ],
+        "tp": 128987,
+        "fp": 117230,
+        "fn": 45297,
+        "tn": 5698622,
+        "fdp": 0.47612471925171695,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 3,
+          "plain_calls": 197
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 13,
+          "plain_calls": 235
+        },
+        "bn_sha256": [
+          "d8a94d6772819b195814ebd453f5882a5cf72bf233d4f7c2d1937d427c07412e",
+          "2b63efcf9d30d8244c290da5b8b160d65cf54837d746a3741fad1fa7b7972865"
+        ],
+        "score_file": "EMSR870_2_cotta_v2.npz",
+        "score_sha256": "c4fd9725bd29722f43dbe4ce519db9e83e46633979abc91e71f4db45b3f9f211",
+        "seconds": 72.2316761940001
+      }
+    }
+  },
+  "EMSR871": {
+    "support": [
+      61227,
+      4625599
+    ],
+    "truth_sha256": "f8c2ecf412dbf4ab5416e066d4b171ad79de1f82faeca5d7128097b7d856c303",
+    "methods": {
+      "0:tent_v2": {
+        "ap": 0.17692931342419024,
+        "iou": 0.2048575105258555,
+        "miss": 0.7321933134074836,
+        "fpr": 0.004067365113145346,
+        "matched_recall": [
+          0.3687915462132719,
+          0.42419194146373335
+        ],
+        "tp": 16397,
+        "fp": 18814,
+        "fn": 44830,
+        "tn": 4606785,
+        "fdp": 0.5343216608446224,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "073a4ef7e9ea9e7a64fc7648b59c1ddffd7f7660e589856ea62a2659bf17b146"
+        ],
+        "score_file": "EMSR871_0_tent_v2.npz",
+        "score_sha256": "4af366c9248c092ea76f632b36779d13896b966d54fd539fafa474bedf8ad8e7",
+        "seconds": 27.73903416400026
+      },
+      "0:eata_v2": {
+        "ap": 0.21703581901816263,
+        "iou": 0.16135566352067401,
+        "miss": 0.6409100560210365,
+        "fpr": 0.016220818103774237,
+        "matched_recall": [
+          0.36738693713557746,
+          0.4228363303771212
+        ],
+        "tp": 21986,
+        "fp": 75031,
+        "fn": 39241,
+        "tn": 4550568,
+        "fdp": 0.7733799231062597,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 96780558,
+          "selected_pixels": 464315,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 96780558,
+          "selected_pixels": 464315,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "959578c91f8b8a7de2590eefcee7a1703a63fd8a1d2d417c21ac09983fa8c317"
+        ],
+        "score_file": "EMSR871_0_eata_v2.npz",
+        "score_sha256": "af1dc9f229435ab24167f59a4a95ba5bc45c160fc3ac502005ccea97242c5298",
+        "seconds": 17.077909681000165
+      },
+      "0:sar_v2": {
+        "ap": 0.21559008798248017,
+        "iou": 0.15415938689850553,
+        "miss": 0.6382804971662829,
+        "fpr": 0.017821691850071743,
+        "matched_recall": [
+          0.36674996325150666,
+          0.4235876329070508
+        ],
+        "tp": 22147,
+        "fp": 82436,
+        "fn": 39080,
+        "tn": 4543163,
+        "fdp": 0.7882351816260769,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94846394,
+          "selected_pixels": 93554830,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94846394,
+          "selected_pixels": 93554830,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "a3e352f2e5affaa5fe48673b24d52ea12a7eb1628e323c6cdd58900c2cb86055"
+        ],
+        "score_file": "EMSR871_0_sar_v2.npz",
+        "score_sha256": "9093d48277c57889f800c9d3640c28869841d1f843da6a3cbeca98acb9a9f47c",
+        "seconds": 49.62397639699975
+      },
+      "0:cotta_v2": {
+        "ap": 0.20996816525989376,
+        "iou": 0.1540241956099684,
+        "miss": 0.6358959282669411,
+        "fpr": 0.018053877995044532,
+        "matched_recall": [
+          0.3686282195763307,
+          0.43631077792477174
+        ],
+        "tp": 22293,
+        "fp": 83510,
+        "fn": 38934,
+        "tn": 4542089,
+        "fdp": 0.7892970898745783,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 248
+        },
+        "bn_sha256": [
+          "ea7e34c3f749cb6a6a92c3182ca7464c7820dcbd46f354b6839cbbe50328ecf5",
+          "a3e352f2e5affaa5fe48673b24d52ea12a7eb1628e323c6cdd58900c2cb86055"
+        ],
+        "score_file": "EMSR871_0_cotta_v2.npz",
+        "score_sha256": "55501bada6deb56ae1ebc50874ab805adf692fe5c987d0d19c2e60f541cf0d47",
+        "seconds": 60.036891998999636
+      },
+      "1:tent_v2": {
+        "ap": 0.16580256507150432,
+        "iou": 0.2054434688239937,
+        "miss": 0.7279141555196237,
+        "fpr": 0.00429371417626128,
+        "matched_recall": [
+          0.346954774854231,
+          0.3842259134042171
+        ],
+        "tp": 16659,
+        "fp": 19861,
+        "fn": 44568,
+        "tn": 4605738,
+        "fdp": 0.5438389923329683,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "bd4bbb9ccda93bb9ed1f97da7f2d4fbdf8e3dffc43d2dd5ae6542520d0ad15df"
+        ],
+        "score_file": "EMSR871_1_tent_v2.npz",
+        "score_sha256": "fedbf3ff2f44c0dfef38c04df89f742c8a7f2463ce4c64fc5c1c85d3d3423168",
+        "seconds": 27.34627356100009
+      },
+      "1:eata_v2": {
+        "ap": 0.18873080918109944,
+        "iou": 0.14331218274111676,
+        "miss": 0.6311104578045633,
+        "fpr": 0.020834707029295015,
+        "matched_recall": [
+          0.3669132898884479,
+          0.42577620984206316
+        ],
+        "tp": 22586,
+        "fp": 96373,
+        "fn": 38641,
+        "tn": 4529226,
+        "fdp": 0.8101362654359906,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 95757465,
+          "selected_pixels": 474430,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 95757465,
+          "selected_pixels": 474430,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "7c8b533736f4b3f27e23cc6e198b5c3be2156d869a08e3e31f154733a40b54a7"
+        ],
+        "score_file": "EMSR871_1_eata_v2.npz",
+        "score_sha256": "a2c94ffef26d2902ba6565682e688bfb2a7ee70aa9bfdece554a4c080eba3b18",
+        "seconds": 16.93790152300062
+      },
+      "1:sar_v2": {
+        "ap": 0.18962122743361776,
+        "iou": 0.13955424932647564,
+        "miss": 0.6277459290835743,
+        "fpr": 0.022071303630081206,
+        "matched_recall": [
+          0.3668969572247538,
+          0.4259722018063926
+        ],
+        "tp": 22792,
+        "fp": 102093,
+        "fn": 38435,
+        "tn": 4523506,
+        "fdp": 0.817496096408696,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94435379,
+          "selected_pixels": 93610333,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 94435379,
+          "selected_pixels": 93610333,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "023076f81c1ad482b21a3ede0c735cb181816c49379680ccc97a5f881b045ad4"
+        ],
+        "score_file": "EMSR871_1_sar_v2.npz",
+        "score_sha256": "d11bba90a1f987183dbc3bd1db534135fa3e923c8ef572262af786032c314e00",
+        "seconds": 49.810345978999976
+      },
+      "1:cotta_v2": {
+        "ap": 0.18054298729702778,
+        "iou": 0.1462280263814804,
+        "miss": 0.6364349061688471,
+        "fpr": 0.019673343927997217,
+        "matched_recall": [
+          0.3642020677152237,
+          0.41868783379881425
+        ],
+        "tp": 22260,
+        "fp": 91001,
+        "fn": 38967,
+        "tn": 4534598,
+        "fdp": 0.8034627983153955,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 248
+        },
+        "bn_sha256": [
+          "ed1eba772be822261a4aac10631d763a13aab3ec955df7ceacfc8fa407b29758",
+          "023076f81c1ad482b21a3ede0c735cb181816c49379680ccc97a5f881b045ad4"
+        ],
+        "score_file": "EMSR871_1_cotta_v2.npz",
+        "score_sha256": "6b72e79544d51b09c83607264c6b1ac4a831d45d0f4204c672fb9440dc1e8c6b",
+        "seconds": 59.808352875999844
+      },
+      "2:tent_v2": {
+        "ap": 0.1814866215242779,
+        "iou": 0.1712632924402746,
+        "miss": 0.787724369967498,
+        "fpr": 0.0031697516364907552,
+        "matched_recall": [
+          0.3691508648145426,
+          0.4328319205579238
+        ],
+        "tp": 12997,
+        "fp": 14662,
+        "fn": 48230,
+        "tn": 4610937,
+        "fdp": 0.5300987020499657,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "e033c8ceb122c348b37e7b97465bfa36d8ef9e19dbc7b17791b4591e2cc5d982"
+        ],
+        "score_file": "EMSR871_2_tent_v2.npz",
+        "score_sha256": "6cf1c9a75ef4f04540f713a16e1935f0c240ef86d9a3e60cf65ffef45c63cb4b",
+        "seconds": 27.33322051899995
+      },
+      "2:eata_v2": {
+        "ap": 0.3034860399122267,
+        "iou": 0.14483487929419586,
+        "miss": 0.6085387165792869,
+        "fpr": 0.022539351119714442,
+        "matched_recall": [
+          0.3836706028386169,
+          0.48215656491417186
+        ],
+        "tp": 23968,
+        "fp": 104258,
+        "fn": 37259,
+        "tn": 4521341,
+        "fdp": 0.8130800305710231,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 91807471,
+          "selected_pixels": 461764,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 1,
+          "skipped": 199,
+          "reliable_pixels": 91807471,
+          "selected_pixels": 461764,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "6838c96cfbfc5104395d0bd8db2501efdefc913668e70d2686bebde9e1da6130"
+        ],
+        "score_file": "EMSR871_2_eata_v2.npz",
+        "score_sha256": "2f90197ebd1c56e61814002d10b64bc9c37acb69795376d9365c11c277850745",
+        "seconds": 16.773501178000515
+      },
+      "2:sar_v2": {
+        "ap": 0.30179879804242027,
+        "iou": 0.1391341595750757,
+        "miss": 0.602119979747497,
+        "fpr": 0.024615838943237406,
+        "matched_recall": [
+          0.3840299214398876,
+          0.48534143433452565
+        ],
+        "tp": 24361,
+        "fp": 113863,
+        "fn": 36866,
+        "tn": 4511736,
+        "fdp": 0.8237570899409654,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90094586,
+          "selected_pixels": 89105982,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 90094586,
+          "selected_pixels": 89105982,
+          "recoveries": 200,
+          "augmented_calls": 0,
+          "plain_calls": 0
+        },
+        "bn_sha256": [
+          "ad0bd2b7f3870082cd2d4c70604cf0068be06fcc73a7f5b105bd56be2e54a32d"
+        ],
+        "score_file": "EMSR871_2_sar_v2.npz",
+        "score_sha256": "d707127a31084399d1c2cab841a14f1be4506ffcd331d8cd4c422c941a2fe023",
+        "seconds": 49.73970222800017
+      },
+      "2:cotta_v2": {
+        "ap": 0.29719582797185273,
+        "iou": 0.1406731370596002,
+        "miss": 0.6032469335423915,
+        "fpr": 0.02409569009332629,
+        "matched_recall": [
+          0.3825926470348049,
+          0.4930831169255394
+        ],
+        "tp": 24292,
+        "fp": 111457,
+        "fn": 36935,
+        "tn": 4514142,
+        "fdp": 0.8210520887815012,
+        "adaptation_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 200
+        },
+        "final_stats": {
+          "steps": 200,
+          "updates": 200,
+          "skipped": 0,
+          "reliable_pixels": 0,
+          "selected_pixels": 0,
+          "recoveries": 0,
+          "augmented_calls": 0,
+          "plain_calls": 248
+        },
+        "bn_sha256": [
+          "77c23bb07d3497eae69b8f93387ca122987ae0a140913dcb6532386502aa22d3",
+          "ad0bd2b7f3870082cd2d4c70604cf0068be06fcc73a7f5b105bd56be2e54a32d"
+        ],
+        "score_file": "EMSR871_2_cotta_v2.npz",
+        "score_sha256": "cd94157ed502ee212d8ae243ac663b342db5339830a3bc64d9c7009bce072073",
+        "seconds": 59.394277901999885
+      }
+    }
+  }
+}
